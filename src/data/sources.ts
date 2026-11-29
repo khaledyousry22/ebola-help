@@ -220,6 +220,20 @@ export const SOURCES = {
     published: '2026-11-20',
     checked: '2026-11-27',
   },
+  // The ministry's latest daily report: the figures job (scripts/outbreak/)
+  // rewrites the title, address and dates each time it publishes figures
+  // from a new report. Situation updates cite numbered reports instead.
+  drcSitrep: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°197 (27 novembre 2026)',
+        url: 'https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/',
+      },
+    },
+    published: '2026-11-28',
+    checked: '2026-11-29',
+  },
   drcSitrep197: {
     publisher: 'drcMoh',
     versions: {

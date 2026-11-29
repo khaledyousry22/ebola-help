@@ -12,26 +12,19 @@
  * so a person can check the figure against the page. Anything else is left
  * out, and the caller decides what to do about it.
  */
+import { SOURCES } from '../../../src/data/sources';
 import { toPlainText } from '../../news/lib/text';
+import type { CountryReading, Reading } from './reading';
 
-export interface CountryReading {
-  iso: string;
-  /** The country's name as the page writes it. */
-  name: string;
-  confirmedCases: number;
-  confirmedDeaths: number;
-  /** The words the numbers were read from, for a person to check. */
-  quote: string;
-}
+export type { CountryReading } from './reading';
 
-export interface CdcReading {
-  /** Date the figures refer to, as the page states it (YYYY-MM-DD). */
-  asOf: string;
-  countries: CountryReading[];
+/** The source the figures are credited to (src/data/sources.ts). */
+export const CDC_SOURCE_ID = 'cdcSituation';
+export const CDC_URL = SOURCES[CDC_SOURCE_ID].versions.en.url;
+
+export interface CdcReading extends Reading {
   /** Countries named on the page whose two numbers could not both be read. */
   unreadable: string[];
-  /** Anything odd that a person should look at. */
-  notes: string[];
 }
 
 /**
@@ -215,5 +208,17 @@ export function parseCdcSituation(html: string): CdcReading {
   }
   countries.sort((a, b) => b.confirmedCases - a.confirmedCases || a.iso.localeCompare(b.iso));
 
-  return { asOf: dates[0]!, countries, unreadable: [...unreadable].sort(), notes };
+  const asOf = dates[0]!;
+  return {
+    sourceId: CDC_SOURCE_ID,
+    what: 'the CDC page',
+    label: 'CDC',
+    url: CDC_URL,
+    asOf,
+    countries,
+    unreadable: [...unreadable].sort(),
+    notes,
+    // The CDC updates the page with the figures, so its date is theirs.
+    entry: { published: asOf },
+  };
 }

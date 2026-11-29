@@ -79,16 +79,22 @@ through the free Make.com service. Setup: [SOCIAL.md](SOCIAL.md).
 
 The cases and deaths in the banner and on the map update themselves too.
 Every three hours a job on GitHub ("Outbreak figures", under the **Actions**
-tab) reads the CDC's current-situation page and saves the new numbers, with
-the date they refer to and the sentence they were read from. Each update
-reaches the website a couple of minutes later.
+tab) reads two official sources: the latest daily situation report of the
+DR Congo Ministry of Health (a PDF on insp.cd) and the CDC's
+current-situation page. It saves the newest numbers, with the date they
+refer to and the sentence they were read from, and the source shown under
+the figures links to the report they came from. Each update reaches the
+website a couple of minutes later.
 
 The job refuses to publish anything that looks wrong: a number lower than
 the one already shown, a jump too large for one update, more deaths than
-cases, a date in the future, a country it could not read, or wording on the
-page it does not recognise. When that happens it changes nothing and opens
-an issue titled "Outbreak figures need a check", so you can look at the page
-yourself and, if the figures are right, type them on the editing page.
+cases, a date in the future, a country it could not read, or wording it does
+not recognise. A mistake in one source does not hold back the other (in
+November 2026 a typo on the CDC page froze the banner for days; the
+ministry's report now keeps it current). When something needs a person, or
+the figures have not changed for five days, the job opens an issue titled
+"Outbreak figures need a check", so you can look at the sources yourself
+and, if needed, type the figures on the editing page.
 
 - **Run the job now:** Actions tab → "Outbreak figures" → "Run workflow".
 - **Type the figures yourself:** editing page → "Outbreak figures and map".

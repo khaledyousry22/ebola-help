@@ -1,7 +1,8 @@
 name: Outbreak figures (dry run)
 
-# Proves that the figures job can still read the official page, without
-# changing anything. It runs on pull requests that touch the job or the
+# Proves that the figures job can still read the official sources (the
+# DR Congo Ministry of Health's report and the CDC page), without changing
+# anything. It runs on pull requests that touch the job or the
 # figures, so a change to the reading script is tested against the real page
 # before it is merged. The report appears in the run's summary.
 on:

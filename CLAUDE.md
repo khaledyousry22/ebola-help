@@ -76,16 +76,26 @@ plain language.
 - Sources: `src/data/sources.ts`, with each publisher's own language versions.
   Outbreak banner: `src/data/outbreak.json`, validated by `src/data/outbreak.ts`.
 - Outbreak figures: `scripts/outbreak/` (run with `npm run outbreak`, every
-  three hours in `.github/workflows/outbreak.yml`). It reads the CDC
-  current-situation page (`cdcSituation` in `src/data/sources.ts`), and
-  `scripts/outbreak/lib/plan.ts` decides whether the reading may be
-  published: totals never fall, deaths never exceed cases, no jump over 25%,
-  no future date, every country with figures must be readable, countries
-  marked `ended` are left alone and a country not in `outbreak.json` is only
-  reported. A failed check writes nothing and opens an issue. Owner-typed
-  figures stand until the page shows something newer (`asOf`). `--dry` reports
-  without writing and `--page=FILE` reads a saved copy; a PR touching the job
-  runs the real page through it (`outbreak-check.yml`).
+  three hours in `.github/workflows/outbreak.yml`). It reads two sources, in
+  this order: the DR Congo Ministry of Health's latest daily report
+  (`lib/drc.ts`: RSS feed on insp.cd, PDF read with `unpdf`, DR Congo only;
+  the sentence "la RDC a enregistré … cas confirmés, dont … décès" must match
+  a "Total" row) and the CDC current-situation page (`lib/cdc.ts`, every
+  country). `scripts/outbreak/lib/plan.ts` checks each source on its own:
+  totals never fall, deaths never exceed cases, no jump over 25%, no future
+  date, every country a source covers must be readable, countries marked
+  `ended` are left alone and a country not in `outbreak.json` is only
+  reported. A source that fails a check writes nothing but does not stop the
+  other. Published figures (owner-typed included) stand until a source shows
+  a newer date (`asOf`); another source's different figures for the same
+  date are only reported. `drcSitrep` in `sources.ts` is rewritten by the job
+  (title, link, dates) to the report the figures came from; situation updates
+  cite numbered reports (`drcSitrepNNN`). An issue opens for any failed
+  check, a source it no longer understands, or headline figures over five
+  days old (an unreachable site alone is only noted). `--dry` reports without
+  writing, `--page=FILE` reads a saved CDC page, `--drc-pdf=FILE` a saved
+  report (never writes); a PR touching the job runs the real sources through
+  it (`outbreak-check.yml`).
 - Quote YAML front matter values that contain `: `.
 - News: `scripts/news/` (run with `npm run news`, hourly in
   `.github/workflows/news.yml`). Sources in `src/data/news-sources.ts`; output

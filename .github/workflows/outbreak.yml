@@ -1,15 +1,17 @@
 name: Outbreak figures
 
 # Keeps the figures in the banner and on the map current, the same way the
-# news updates itself. Every three hours this job reads the CDC page, checks
-# the reading (scripts/outbreak/lib/plan.ts) and commits the new numbers.
+# news updates itself. Every three hours this job reads the DR Congo Ministry
+# of Health's latest daily report and the CDC page, checks each reading
+# (scripts/outbreak/lib/plan.ts) and commits the newest numbers that pass.
 # Each commit rebuilds the site on Cloudflare, so the figures are live a
 # couple of minutes later.
 #
 # If anything is unexpected (a number lower than the one published, a jump
 # too large for one update, a country it could not read, wording it does not
-# recognise), nothing is changed and the job opens an issue instead. Figures
-# a few days old are better than wrong ones.
+# recognise, headline figures more than five days old), the figures concerned
+# are not published and the job opens an issue. Figures a few days old are
+# better than wrong ones.
 on:
   schedule:
     - cron: '25 */3 * * *'
@@ -59,9 +61,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           {
             printf '%s\n\n' "$SUMMARY"
-            printf 'Read automatically from the CDC page. The figures and the words they\n'
-            printf 'were read from are below; nothing is published unless every check in\n'
-            printf 'scripts/outbreak/lib/plan.ts passes.\n\n'
+            printf 'Read automatically from the official sources. The figures and the words\n'
+            printf 'they were read from are below; nothing is published unless every check\n'
+            printf 'in scripts/outbreak/lib/plan.ts passes.\n\n'
             cat outbreak-report.md
           } > outbreak-commit-message.txt
           git add src/data/outbreak.json src/data/sources.ts

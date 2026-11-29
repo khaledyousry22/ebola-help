@@ -22,6 +22,7 @@ components:
     required: true
     options:
       values:
+        - { name: drcSitrep, label: "DR Congo Ministry of Health: latest situation report (kept current automatically)" }
         - { name: drcSitrep197, label: "DR Congo Ministry of Health: situation report 197 (27 Nov 2026)" }
         - { name: drcSitrep194, label: "DR Congo Ministry of Health: situation report 194 (24 Nov 2026)" }
         - { name: drcSitrep187, label: "DR Congo Ministry of Health: situation report 187 (17 Nov 2026)" }

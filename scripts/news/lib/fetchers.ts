@@ -55,6 +55,27 @@ export async function fetchText(url: string, { timeoutMs = 20_000, retries = 1 }
   }
 }
 
+/** Downloads a file (a PDF report), with the same identification, timeout and size limit. */
+export async function fetchBytes(url: string, { timeoutMs = 30_000, retries = 1 } = {}): Promise<Uint8Array> {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const response = await fetch(url, {
+        headers: { 'user-agent': USER_AGENT, accept: 'application/pdf, */*;q=0.5' },
+        signal: AbortSignal.timeout(timeoutMs),
+        redirect: 'follow',
+      });
+      if (!response.ok) throw new HttpError(response.status, url);
+      const body = new Uint8Array(await response.arrayBuffer());
+      if (body.length > MAX_BYTES) throw new Error(`Response too large from ${url}`);
+      return body;
+    } catch (error) {
+      const retryable = !(error instanceof HttpError) || error.status >= 500;
+      if (attempt >= retries || !retryable) throw error;
+      await sleep(2_000);
+    }
+  }
+}
+
 async function fetchRss(source: NewsSource): Promise<RawEntry[]> {
   const body = await fetchText(source.url);
   // A blocking or error page arrives as HTML: report it instead of "0 items".

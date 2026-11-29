@@ -1,0 +1,14 @@
+Extract of the DR Congo Ministry of Health situation report 197 (https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/),
+as the figures job reads it from the PDF: the lines it uses, in order. Kept short on purpose.
+Rapport de Situation de la 17e Épidémie de la maladie à Virus EBOLA /RDC
+SitRep N°197/MVE-BDBV/27/11/2026
+Date de rapportage : 27 novembre 2026 Date de publication : 28 novembre 2026
+Depuis le début de l'épidémie, la RDC a enregistré 12254 cas confirmés, dont 6025 décès,
+soit une létalité globale de 49,2 %. L'Ituri demeure l'épicentre de l'épidémie, concentrant 67,1
+Province Nouveaux cas
+Ituri 32 8219 3 879 47,2% 28/36 (77,8 %)
+Nord-Kivu 43 3314 1 860 56,1% 18/34 (52,9 %)
+Haut-Uélé 3 576 244 42,4 % 8/13 (61,5 %)
+Total 78 12 254 6 025 49,2% 69/178 (38,8 %)
+Total 12254 6025 49,2% 78 32 15 47
+Total 37 674 29 250 77,6%
