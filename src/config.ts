@@ -12,6 +12,7 @@ export const PATREON_URL = 'https://www.patreon.com/c/ebolahelp/membership';
 export const SOCIAL_LINKS = [
   { name: 'X', url: 'https://x.com/ebolahelpx' },
   { name: 'Facebook', url: 'https://www.facebook.com/ebolahelpfb' },
+  { name: 'Instagram', url: 'https://www.instagram.com/ebola.help.ig/' },
 ] as const;
 
 /**
