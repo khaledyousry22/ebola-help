@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-11-29T18:53:09.916Z",
+  "updatedAt": "2026-11-30T01:21:47.225Z",
   "items": [
+    {
+      "id": "cb5f010973142059",
+      "url": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "title": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-11-29T23:37:40.000Z",
+      "firstSeenAt": "2026-11-30T01:21:47.225Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "90d5b22f4b092f7f",
+      "url": "https://insp.cd/lexpertise-de-linsp-rdc-au-coeur-du-dialogue-strategique-avec-loms/",
+      "title": "L’expertise de l’INSP-RDC au cœur du dialogue stratégique avec l’OMS",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-11-29T20:47:03.000Z",
+      "firstSeenAt": "2026-11-30T01:21:47.225Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "111d9873380d9410",
       "url": "https://www.rfi.fr/fr/afrique/20261129-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-franchit-le-seuil-des-6000-morts",
