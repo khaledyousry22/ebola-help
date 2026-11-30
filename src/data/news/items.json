@@ -1,6 +1,113 @@
 {
-  "updatedAt": "2026-11-30T01:21:47.225Z",
+  "updatedAt": "2026-11-30T10:37:52.713Z",
   "items": [
+    {
+      "id": "3e79b79ec7a7670a",
+      "url": "http://www.africanews.com/2026/11/30/health-centre-in-eastern-drc-attacked-as-ebola-deaths-top-6000/",
+      "title": "Health centre in eastern DRC attacked as Ebola deaths top 6,000",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-11-30T09:21:13.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "ad27ac5cf63442ee",
+      "url": "https://www.rfi.fr/fr/afrique/20261130-ebola-les-certitudes-des-scientifiques-sur-une-maladie-qui-n-a-pas-r%C3%A9v%C3%A9l%C3%A9-tous-ses-secrets",
+      "title": "Ebola: les certitudes des scientifiques sur une maladie qui n'a pas révélé tous ses secrets",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-11-30T08:29:28.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD",
+        "SD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "22e74bb76bf05f49",
+      "url": "http://www.africanews.com/2026/11/30/un-peacekeepers-patrol-in-eastern-drc-amid-increasing-violence-and-ebola/",
+      "title": "UN peacekeepers patrol in eastern DRC amid increasing violence and Ebola",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-11-30T08:00:59.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "9133be933465141b",
+      "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261130-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-%D9%85%D8%B1%D8%B6-%D9%88%D8%A8%D8%A7%D8%A1-%D8%B5%D8%AD%D8%A9-%D9%84%D9%82%D8%A7%D8%AD",
+      "title": "فيروس إيبولا يحصد أرواح أكثر من ستة آلاف شخص في جمهورية الكونغو الديمقراطية",
+      "lang": "ar",
+      "sourceId": "france24-ar",
+      "sourceName": "فرانس 24",
+      "official": false,
+      "publishedAt": "2026-11-30T07:38:57.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "baff3cb91989531d",
+      "url": "https://actualite.cd/2026/11/30/beni-le-centre-de-sante-de-ngongolio-vandalise-sur-fond-de-rumeurs-liees-ebola",
+      "title": "Beni : le centre de santé de Ngongolio vandalisé sur fond de rumeurs liées à Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-11-30T06:06:03.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a0ee0c9cd2928d08",
+      "url": "https://www.skynewsarabia.com/world/1907998-%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A3%D9%83%D8%AB%D8%B1-12-%D8%A3%D9%84%D9%81%D8%A7-%D9%88%D8%A7%D9%84%D9%88%D9%81%D9%8A%D8%A7%D8%AA-6025",
+      "title": "إيبولا في الكونغو.. الإصابات أكثر من 12 ألفا والوفيات 6025",
+      "lang": "ar",
+      "sourceId": "skynews-arabia",
+      "sourceName": "سكاي نيوز عربية",
+      "official": false,
+      "publishedAt": "2026-11-30T04:56:32.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD",
+        "CG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "8bb0c94f34dd31e7",
+      "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+      "lang": "en",
+      "sourceId": "france24-en-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-11-30T03:51:47.000Z",
+      "firstSeenAt": "2026-11-30T10:37:52.713Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "cb5f010973142059",
       "url": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
