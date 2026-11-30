@@ -194,6 +194,17 @@ export const SOURCES = {
     published: '2026-11-04',
     checked: '2026-11-19',
   },
+  africaCdcQatar: {
+    publisher: 'africaCdc',
+    versions: {
+      en: {
+        title: 'Africa CDC Welcomes Qatar’s Decision to Lift Ebola-Related Travel and Visa Restrictions on Uganda',
+        url: 'https://africacdc.org/news-item/africa-cdc-welcomes-qatars-decision-to-lift-ebola-related-travel-and-visa-restrictions-on-uganda/',
+      },
+    },
+    published: '2026-11-26',
+    checked: '2026-11-30',
+  },
   africaCdcKenya: {
     publisher: 'africaCdc',
     versions: {
