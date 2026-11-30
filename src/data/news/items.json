@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-11-30T10:37:52.713Z",
+  "updatedAt": "2026-11-30T23:43:14.810Z",
   "items": [
+    {
+      "id": "f7784c29a1555550",
+      "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+      "title": "Ebola deaths in DR Congo top 6,000",
+      "lang": "en",
+      "sourceId": "france24-en-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-11-30T21:25:48.000Z",
+      "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD",
+        "NE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "aa5e1f636d7d4af0",
+      "url": "https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/",
+      "title": "SitRep N°199/MVE-BDBV/29/11/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-11-30T18:56:00.000Z",
+      "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "57caebddbdeb1861",
+      "url": "https://insp.cd/sitrep-n198-mve-bdbv-28-11-2026/",
+      "title": "SitRep N°198/MVE-BDBV/28/11/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-11-30T18:49:17.000Z",
+      "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "47af8d06e3e22814",
+      "url": "http://www.africanews.com/2026/11/30/ebola-deaths-in-dr-congo-top-6000-health-authorities/",
+      "title": "Ebola deaths in DR Congo top 6,000: health authorities",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-11-30T15:15:11.000Z",
+      "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6226123a9f619277",
+      "url": "https://news.un.org/feed/view/fr/story/2026/11/1159918",
+      "title": "Ebola en RDC : la barre des 6 000 morts a été franchie",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6482f9115eb42150",
+      "url": "https://news.un.org/feed/view/es/story/2026/11/1542225",
+      "title": "Ébola en la República Democrática del Congo: se supera la barrera de los 6000 muertos",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "3e79b79ec7a7670a",
       "url": "http://www.africanews.com/2026/11/30/health-centre-in-eastern-drc-attacked-as-ebola-deaths-top-6000/",
