@@ -238,12 +238,12 @@ export const SOURCES = {
     publisher: 'drcMoh',
     versions: {
       fr: {
-        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°197 (27 novembre 2026)',
-        url: 'https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/',
+        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°199 (29 novembre 2026)',
+        url: 'https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/',
       },
     },
-    published: '2026-11-28',
-    checked: '2026-11-29',
+    published: '2026-11-30',
+    checked: '2026-12-01',
   },
   drcSitrep197: {
     publisher: 'drcMoh',
