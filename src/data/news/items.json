@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-01T12:16:54.672Z",
+  "updatedAt": "2026-12-02T10:59:07.217Z",
   "items": [
+    {
+      "id": "e1b0d69be4624138",
+      "url": "https://actualite.cd/2026/12/02/ebola-en-rdc-lessai-clinique-du-candidat-vaccin-chadox-contre-la-souche-bundibugyo",
+      "title": "Ebola en RDC: l’essai clinique du candidat vaccin ChAdOx contre la souche Bundibugyo officiellement lancé en Ituri",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-02T09:52:48.000Z",
+      "firstSeenAt": "2026-12-02T10:59:07.217Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "f031bb61dbae5d01",
+      "url": "https://insp.cd/sitrep-n200-mve-bdbv-30-11-2026/",
+      "title": "SitRep N°200/MVE-BDBV/30/11/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-02T08:14:48.000Z",
+      "firstSeenAt": "2026-12-02T10:59:07.217Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "988a8b5f572219b7",
+      "url": "https://www.france24.com/es/programas/%C3%A1frica-7-d%C3%ADas/20261201-cu%C3%A1l-es-el-balance-del-%C3%A9bola-a-m%C3%A1s-de-medio-a%C3%B1o-del-brote",
+      "title": "¿Cuál es el balance del ébola a más de medio año del brote?",
+      "lang": "es",
+      "sourceId": "france24-es-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-01T15:53:01.000Z",
+      "firstSeenAt": "2026-12-02T10:59:07.217Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "47b15b699a312450",
+      "url": "http://www.africanews.com/2026/12/01/pix-of-the-day-1st-december-2026-ebola-fight-ongoing-as-death-toll-tops-6000/",
+      "title": "Pix of the Day, 1st December 2026: Ebola fight ongoing as death toll tops 6,000",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-01T13:24:53.000Z",
+      "firstSeenAt": "2026-12-02T10:59:07.217Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "179d60f60ea7d449",
       "url": "http://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/",
@@ -389,6 +449,36 @@
       "official": true,
       "publishedAt": "2026-11-27T19:29:11.000Z",
       "firstSeenAt": "2026-11-27T20:13:48.934Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "5019737ddc9dae62",
+      "url": "https://www.who.int/fr/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+      "title": "L’OMS actualise ses recommandations relatives à la riposte à la maladie d’Ebola et appelle à renforcer la sécurité et à accélérer la recherche",
+      "lang": "fr",
+      "sourceId": "who-news-fr",
+      "sourceName": "Organisation mondiale de la Santé (OMS)",
+      "official": true,
+      "publishedAt": "2026-11-27T14:10:39.000Z",
+      "firstSeenAt": "2026-12-02T10:59:07.217Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "babc5e2fe5b59ab0",
+      "url": "https://www.who.int/ru/news-room/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+      "title": "ВОЗ обновила рекомендации по борьбе с эболавирусной инфекцией, подчеркнув необходимость укрепления безопасности и ускорения исследований",
+      "lang": "ru",
+      "sourceId": "who-news-ru",
+      "sourceName": "Всемирная организация здравоохранения (ВОЗ)",
+      "official": true,
+      "publishedAt": "2026-11-27T14:10:39.000Z",
+      "firstSeenAt": "2026-12-02T10:59:07.217Z",
       "countries": [
         "CD"
       ],
