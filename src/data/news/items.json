@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-02T10:59:07.217Z",
+  "updatedAt": "2026-12-03T13:27:50.997Z",
   "items": [
+    {
+      "id": "f110a4ecc94c7b99",
+      "url": "https://insp.cd/sitrep-n201-mve-bdbv-01-12-2026/",
+      "title": "SitRep N°201/MVE-BDBV/01/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-03T06:57:04.000Z",
+      "firstSeenAt": "2026-12-03T13:27:50.997Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "e1b0d69be4624138",
       "url": "https://actualite.cd/2026/12/02/ebola-en-rdc-lessai-clinique-du-candidat-vaccin-chadox-contre-la-souche-bundibugyo",
@@ -177,6 +192,21 @@
       "official": false,
       "publishedAt": "2026-11-30T12:00:00.000Z",
       "firstSeenAt": "2026-11-30T23:43:14.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e6414a4c6976534c",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:27:50.997Z",
       "countries": [
         "CD"
       ],
@@ -449,6 +479,21 @@
       "official": true,
       "publishedAt": "2026-11-27T19:29:11.000Z",
       "firstSeenAt": "2026-11-27T20:13:48.934Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2b25ffa4b714f520",
+      "url": "https://www.who.int/zh/news-room/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+      "title": "世卫组织发布最新埃博拉疫情应对建议，呼吁加强安全措施并加快相关研究",
+      "lang": "zh",
+      "sourceId": "who-news-zh",
+      "sourceName": "世界卫生组织",
+      "official": true,
+      "publishedAt": "2026-11-27T14:10:39.000Z",
+      "firstSeenAt": "2026-12-03T13:27:50.997Z",
       "countries": [
         "CD"
       ],
