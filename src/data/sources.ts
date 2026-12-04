@@ -220,6 +220,37 @@ export const SOURCES = {
     published: '2026-11-03',
     checked: '2026-11-19',
   },
+  whoUpdatedRecommendations: {
+    publisher: 'who',
+    versions: {
+      en: {
+        title: 'WHO issues updated Ebola response recommendations, calling for improved security and accelerated research',
+        url: 'https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research',
+      },
+      fr: {
+        title: 'L’OMS actualise ses recommandations relatives à la riposte à la maladie d’Ebola et appelle à renforcer la sécurité et à accélérer la recherche',
+        url: 'https://www.who.int/fr/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research',
+      },
+      es: {
+        title: 'La OMS publica recomendaciones actualizadas sobre la respuesta al ébola y pide reforzar la seguridad y acelerar la investigación',
+        url: 'https://www.who.int/es/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research',
+      },
+      ru: {
+        title: 'ВОЗ обновила рекомендации по борьбе с эболавирусной инфекцией, подчеркнув необходимость укрепления безопасности и ускорения исследований',
+        url: 'https://www.who.int/ru/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research',
+      },
+      zh: {
+        title: '世卫组织发布最新埃博拉疫情应对建议，呼吁加强安全措施并加快相关研究',
+        url: 'https://www.who.int/zh/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research',
+      },
+      ar: {
+        title: 'منظمة الصحة العالمية تصدر توصيات محدّثة بشأن الاستجابة لوباء الإيبولا، وتدعو إلى تحسين الوضع الأمني وتسريع وتيرة البحوث',
+        url: 'https://www.who.int/ar/news/item/17-06-1448-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research',
+      },
+    },
+    published: '2026-11-27',
+    checked: '2026-12-04',
+  },
   whoDon630: {
     publisher: 'who',
     versions: {
