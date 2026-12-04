@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import raw from '../../src/data/outbreak.json' with { type: 'json' };
 import { formatDate, formatNumber, LOCALE_CODES } from '../../src/i18n';
 import { NOINDEX_PAGES } from '../../src/lib/indexing';

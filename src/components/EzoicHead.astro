@@ -1,0 +1,23 @@
+---
+/**
+ * Ezoic's consent window and header scripts, exactly as Ezoic asks: at the
+ * top of the <head>, consent scripts first, never delayed or loaded
+ * conditionally. Only on pages that carry an <AdSlot> (see EZOIC in
+ * src/config.ts). Keep data-cfasync="false" before src (Ezoic's instruction).
+ */
+import { EZOIC } from '../config';
+---
+{
+  EZOIC.enabled && (
+    <Fragment>
+      <script is:inline data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+      <script is:inline data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+      <script is:inline async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+      <script is:inline>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+      </script>
+      <script is:inline src="//ezoicanalytics.com/analytics.js"></script>
+    </Fragment>
+  )
+}

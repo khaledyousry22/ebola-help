@@ -1,12 +1,12 @@
 ---
 title: Privacy policy
-description: What information Ebola.help and the services it uses (Google AdSense, Cloudflare) collect, what is stored on your device, and your choices.
-updated: 2026-11-05
+description: What information Ebola.help and the services it uses (Google AdSense, Ezoic, Cloudflare) collect, what is stored on your device, and your choices.
+updated: 2026-12-05
 ---
 
 ## In short
 
-You can use Ebola.help without registering or giving us any personal information. We do not use analytics or tracking tools of our own. Google, which shows the ads on some pages, uses cookies; you can turn off personalised ads.
+You can use Ebola.help without registering or giving us any personal information. We do not use analytics or tracking tools of our own. Google, which shows the ads on some pages, and Ezoic, whose tools run on the same pages, use cookies; you can turn off personalised ads.
 
 ## Who is responsible
 
@@ -20,15 +20,17 @@ Ebola.help is run by the Ebola.help Team. You can contact us at [wrongnumber@ebo
 
 You can delete all of this at any time by clearing your browser's data for ebola.help.
 
-## Advertising (Google AdSense)
+## Advertising (Google AdSense and Ezoic)
 
 The home page, the news pages and the map show ads from Google AdSense. Pages with health advice and helplines never show ads.
 
 Google and other advertising companies use cookies to show ads. These ads may be based on your previous visits to this website and to other websites. Google explains [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
-You can turn off personalised advertising in [Google's Ads Settings](https://adssettings.google.com/) or at [aboutads.info](https://www.aboutads.info/). Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for their consent before ads are personalised.
+The same pages also load tools from Ezoic, an advertising company: a consent window, shown where the law requires it, and measurement of visits and ads on these pages. Ezoic and its partners may use cookies and similar technologies for this and to choose ads. Ezoic explains what it collects in [its privacy information for Ebola.help](https://g.ezoic.net/privacy/ebola.help) and lists [its advertising partners](https://www.ezoic.com/privacy-policy/advertising-partners/).
 
-No ads are loaded when your browser asks to save data or when the connection is very slow.
+You can turn off personalised advertising in [Google's Ads Settings](https://adssettings.google.com/) or at [aboutads.info](https://www.aboutads.info/). Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for their consent, in Ezoic's consent window, before ads are personalised.
+
+No ads are loaded when your browser asks to save data or when the connection is very slow. Ezoic's consent window and measurement still load on these pages.
 
 ## Hosting
 

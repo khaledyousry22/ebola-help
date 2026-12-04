@@ -4,7 +4,7 @@
  */
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import { CONTACT_EMAIL, PATREON_URL } from '../../src/config';
 import { getMessages, LOCALE_CODES } from '../../src/i18n';
 

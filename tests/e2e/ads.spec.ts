@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Page } from './fixtures';
 import { getMessages } from '../../src/i18n';
 
 const CLIENT = 'ca-pub-6667226078449577';
@@ -133,3 +133,33 @@ test('news items show no extracts while ads are on', async ({ page }) => {
   expect(await cards.count()).toBeGreaterThan(0);
   await expect(page.locator('[data-news-item] p.text-muted[lang]')).toHaveCount(0);
 });
+
+/** Ezoic (see EZOIC in src/config.ts). Its scripts are blocked in tests (fixtures.ts). */
+const EZOIC_SCRIPTS = [
+  'https://cmp.gatekeeperconsent.com/min.js',
+  'https://the.gatekeeperconsent.com/cmp.min.js',
+  '//www.ezojs.com/ezoic/sa.min.js',
+  '//ezoicanalytics.com/analytics.js',
+];
+
+for (const path of ALLOWED) {
+  test(`${path} loads Ezoic's scripts first in the head, consent first`, async ({ request }) => {
+    const html = await (await request.get(path)).text();
+    const head = html.slice(0, html.indexOf('</head>'));
+    const positions = EZOIC_SCRIPTS.map((src) => head.indexOf(`src="${src}"`));
+    positions.forEach((position) => expect(position).toBeGreaterThan(-1));
+    expect([...positions].sort((a, b) => a - b)).toEqual(positions);
+    // Nothing else is loaded before the consent window, and Cloudflare must not delay it.
+    expect(head.indexOf('<script')).toBe(head.indexOf('<script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"'));
+    expect(head).toContain('ezstandalone.cmd = ezstandalone.cmd || []');
+    // No Ezoic ad spaces yet: AdSense fills the slot until Ezoic accepts the site.
+    expect(html).not.toContain('ezoic-pub-ad-placeholder');
+  });
+}
+
+for (const path of NEVER) {
+  test(`${path} loads nothing from Ezoic`, async ({ request }) => {
+    const html = await (await request.get(path)).text();
+    expect(html).not.toMatch(/gatekeeperconsent|ezojs|ezoicanalytics|ezstandalone/);
+  });
+}

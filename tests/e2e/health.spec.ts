@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import { readdirSync } from 'node:fs';
 import { getMessages, LOCALE_CODES, LOCALES } from '../../src/i18n';
 import raw from '../../src/data/outbreak.json' with { type: 'json' };

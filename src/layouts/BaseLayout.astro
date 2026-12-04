@@ -6,6 +6,7 @@ import LocaleScript from '../components/LocaleScript.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import AdLoader from '../components/AdLoader.astro';
+import EzoicHead from '../components/EzoicHead.astro';
 import OfflineScript from '../components/OfflineScript.astro';
 import { ADS, SITE_URL } from '../config';
 import { alternates } from '../lib/alternates';
@@ -22,9 +23,11 @@ interface Props {
   noindex?: boolean;
   /** Home page: dark heading band. The page shows the outbreak figures itself, as a card. */
   hero?: boolean;
+  /** The page carries an <AdSlot>: loads Ezoic's scripts at the top of <head> (see EZOIC in src/config.ts). */
+  ads?: boolean;
 }
 
-const { locale, title, description, fullEmergency = false, noindex = false, hero = false } = Astro.props;
+const { locale, title, description, fullEmergency = false, noindex = false, hero = false, ads = false } = Astro.props;
 const m = getMessages(locale);
 const info = LOCALES[locale];
 const rest = stripLocale(Astro.url.pathname);
@@ -36,6 +39,7 @@ const canonical = new URL(localePath(locale, rest), SITE_URL).href;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {ads && <EzoicHead />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}

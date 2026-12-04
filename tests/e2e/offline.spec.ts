@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import { getMessages } from '../../src/i18n';
 
 test.use({ serviceWorkers: 'allow' });

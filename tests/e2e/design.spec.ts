@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Page } from './fixtures';
 import raw from '../../src/data/outbreak.json' with { type: 'json' };
 import { SOCIAL_LINKS } from '../../src/config';
 import { getMessages, LOCALE_CODES } from '../../src/i18n';

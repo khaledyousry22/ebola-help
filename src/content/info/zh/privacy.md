@@ -1,12 +1,12 @@
 ---
 title: 隐私政策
-description: "Ebola.help 及其使用的服务（Google AdSense、Cloudflare）收集哪些信息、哪些内容保存在您的设备上，以及您可以做出的选择。"
-updated: 2026-11-05
+description: "Ebola.help 及其使用的服务（Google AdSense、Ezoic、Cloudflare）收集哪些信息、哪些内容保存在您的设备上，以及您可以做出的选择。"
+updated: 2026-12-05
 ---
 
 ## 概要
 
-您无需注册，也无需向我们提供任何个人信息即可使用 Ebola.help。我们不使用自己的分析或跟踪工具。在部分页面显示广告的 Google 会使用 Cookie；您可以关闭个性化广告。
+您无需注册，也无需向我们提供任何个人信息即可使用 Ebola.help。我们不使用自己的分析或跟踪工具。在部分页面显示广告的 Google，以及在这些页面上运行其工具的 Ezoic，都会使用 Cookie；您可以关闭个性化广告。
 
 ## 负责方
 
@@ -20,15 +20,17 @@ Ebola.help 由 Ebola.help 团队运营。您可以发送电子邮件至 [wrongnu
 
 您可以随时清除浏览器中 ebola.help 的数据，删除上述所有内容。
 
-## 广告（Google AdSense）
+## 广告（Google AdSense 和 Ezoic）
 
 首页、新闻页面和地图会显示 Google AdSense 广告。健康建议页面和求助热线页面从不显示广告。
 
 Google 和其他广告公司使用 Cookie 展示广告，这些广告可能基于您以前访问本网站和其他网站的情况。Google 说明了[它如何使用来自使用其服务的网站的信息](https://policies.google.com/technologies/partner-sites)。
 
-您可以在 [Google 广告设置](https://adssettings.google.com/)中或在 [aboutads.info](https://www.aboutads.info/) 关闭个性化广告。来自欧洲经济区、英国和瑞士的访问者在广告个性化之前会被征求同意。
+这些页面还会加载广告公司 Ezoic 的工具：在法律要求的地区显示的同意窗口，以及对这些页面上的访问和广告的统计。Ezoic 及其合作伙伴可能为此以及为选择广告而使用 Cookie 和类似技术。Ezoic 在其[针对 Ebola.help 的隐私信息](https://g.ezoic.net/privacy/ebola.help)中说明了收集哪些信息，并列出了[其广告合作伙伴](https://www.ezoic.com/privacy-policy/advertising-partners/)。
 
-当您的浏览器要求节省流量或网速很慢时，不会加载广告。
+您可以在 [Google 广告设置](https://adssettings.google.com/)中或在 [aboutads.info](https://www.aboutads.info/) 关闭个性化广告。来自欧洲经济区、英国和瑞士的访问者在广告个性化之前，会在 Ezoic 的同意窗口中被征求同意。
+
+当您的浏览器要求节省流量或网速很慢时，不会加载广告。不过，这些页面仍会加载 Ezoic 的同意窗口和统计工具。
 
 ## 网站托管
 

@@ -39,7 +39,7 @@ const sections: { title: string; text: string; href: string; icon: IconName }[] 
   { title: m.meta.aboutTitle, text: m.meta.aboutDescription, href: localePath(locale, '/about/'), icon: 'info' },
 ];
 ---
-<BaseLayout locale={locale} title={title} description={description} fullEmergency hero>
+<BaseLayout locale={locale} title={title} description={description} fullEmergency hero ads>
   <div slot="intro" class="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_26rem] lg:gap-14">
     <div>
       <h1 class="page-title">{m.home.heading}</h1>

@@ -1,12 +1,12 @@
 ---
 title: Política de privacidad
-description: "Qué información recopilan Ebola.help y los servicios que utiliza (Google AdSense, Cloudflare), qué se guarda en su dispositivo y qué opciones tiene."
-updated: 2026-11-05
+description: "Qué información recopilan Ebola.help y los servicios que utiliza (Google AdSense, Ezoic, Cloudflare), qué se guarda en su dispositivo y qué opciones tiene."
+updated: 2026-12-05
 ---
 
 ## En resumen
 
-Puede usar Ebola.help sin registrarse y sin darnos ningún dato personal. No usamos herramientas propias de análisis ni de seguimiento. Google, que muestra los anuncios en algunas páginas, usa cookies; puede desactivar los anuncios personalizados.
+Puede usar Ebola.help sin registrarse y sin darnos ningún dato personal. No usamos herramientas propias de análisis ni de seguimiento. Google, que muestra los anuncios en algunas páginas, y Ezoic, cuyas herramientas funcionan en esas mismas páginas, usan cookies; puede desactivar los anuncios personalizados.
 
 ## Quién es responsable
 
@@ -20,15 +20,17 @@ Ebola.help lo gestiona el equipo de Ebola.help. Puede escribirnos a [wrongnumber
 
 Puede borrar todo esto en cualquier momento eliminando los datos de su navegador para ebola.help.
 
-## Publicidad (Google AdSense)
+## Publicidad (Google AdSense y Ezoic)
 
 La página de inicio, las páginas de noticias y el mapa muestran anuncios de Google AdSense. Las páginas con consejos de salud y líneas de ayuda nunca muestran anuncios.
 
 Google y otras empresas de publicidad usan cookies para mostrar anuncios. Estos anuncios pueden basarse en sus visitas anteriores a este sitio y a otros sitios web. Google explica [cómo usa la información de los sitios que utilizan sus servicios](https://policies.google.com/technologies/partner-sites).
 
-Puede desactivar la publicidad personalizada en la [configuración de anuncios de Google](https://adssettings.google.com/) o en [aboutads.info](https://www.aboutads.info/). A los visitantes del Espacio Económico Europeo, el Reino Unido y Suiza se les pide su consentimiento antes de personalizar los anuncios.
+Esas mismas páginas cargan también herramientas de Ezoic, una empresa de publicidad: una ventana de consentimiento, que aparece donde la ley lo exige, y la medición de las visitas y los anuncios en esas páginas. Ezoic y sus socios pueden usar cookies y tecnologías similares para ello y para elegir los anuncios. Ezoic explica qué recopila en [su información de privacidad para Ebola.help](https://g.ezoic.net/privacy/ebola.help) y presenta [sus socios publicitarios](https://www.ezoic.com/privacy-policy/advertising-partners/).
 
-No se cargan anuncios cuando su navegador pide ahorrar datos ni cuando la conexión es muy lenta.
+Puede desactivar la publicidad personalizada en la [configuración de anuncios de Google](https://adssettings.google.com/) o en [aboutads.info](https://www.aboutads.info/). A los visitantes del Espacio Económico Europeo, el Reino Unido y Suiza se les pide su consentimiento, en la ventana de consentimiento de Ezoic, antes de personalizar los anuncios.
+
+No se cargan anuncios cuando su navegador pide ahorrar datos ni cuando la conexión es muy lenta. La ventana de consentimiento y la medición de Ezoic se cargan de todos modos en esas páginas.
 
 ## Alojamiento
 

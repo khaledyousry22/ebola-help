@@ -13,6 +13,7 @@ export default defineConfig({
     trace: 'retain-on-failure',
     // The service worker would serve saved copies between steps; tests/e2e/offline.spec.ts turns it on.
     serviceWorkers: 'block',
+    // Ezoic's scripts are blocked in every test by tests/e2e/fixtures.ts.
     launchOptions: process.env['PW_CHROMIUM_PATH']
       ? { executablePath: process.env['PW_CHROMIUM_PATH'] }
       : {},

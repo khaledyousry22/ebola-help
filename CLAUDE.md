@@ -137,6 +137,15 @@ plain language.
   country, About or picker pages (browser tests enforce this). `AdLoader`
   loads Google's script after page load, near the slot, and never on
   Save-Data or 2G. About page carries Google's required privacy disclosures.
+- Ezoic (`EZOIC` in `src/config.ts`, Incubator application from Dec 2026):
+  `<EzoicHead>` puts Ezoic's consent window and scripts at the top of the
+  `<head>`, only on pages whose `BaseLayout` has `ads` (the same pages as
+  `<AdSlot>`). Ezoic requires them static, never delayed. No Ezoic ad
+  spaces yet: AdSense fills the slots until Ezoic accepts the site. Ezoic's
+  consent window is Google-certified, so AdSense reads its answers. Browser
+  tests import `test` from `tests/e2e/fixtures.ts`, which blocks Ezoic's
+  scripts. The privacy page
+  describes Ezoic and links to its privacy information for ebola.help.
 - Search engines: one `/sitemap.xml` (every page in every language plus the
   root, with last-changed dates), built from `localePages()` in
   `src/lib/site-pages.ts` (a browser test checks it matches the built pages);

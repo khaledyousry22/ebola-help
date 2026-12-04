@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import { getMessages, LOCALE_CODES, LOCALES } from '../../src/i18n';
 import { PATREON_URL, SOCIAL_LINKS } from '../../src/config';
 
