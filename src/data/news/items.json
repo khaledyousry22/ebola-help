@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-04T08:24:20.123Z",
+  "updatedAt": "2026-12-04T17:26:56.107Z",
   "items": [
+    {
+      "id": "666f12dab837d312",
+      "url": "https://insp.cd/sitrep-n202-mve-bdbv-02-12-2026/",
+      "title": "SitRep N°202/MVE-BDBV/02/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-04T10:53:36.000Z",
+      "firstSeenAt": "2026-12-04T17:26:56.107Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2dcc591f36a7041f",
+      "url": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
+      "title": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-04T09:52:16.000Z",
+      "firstSeenAt": "2026-12-04T17:26:56.107Z",
+      "countries": [
+        "CD",
+        "SN"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "5bf353284fd09f15",
       "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf",
