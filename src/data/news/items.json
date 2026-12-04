@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-03T13:27:50.997Z",
+  "updatedAt": "2026-12-04T17:26:56.107Z",
   "items": [
+    {
+      "id": "666f12dab837d312",
+      "url": "https://insp.cd/sitrep-n202-mve-bdbv-02-12-2026/",
+      "title": "SitRep N°202/MVE-BDBV/02/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-04T10:53:36.000Z",
+      "firstSeenAt": "2026-12-04T17:26:56.107Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2dcc591f36a7041f",
+      "url": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
+      "title": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-04T09:52:16.000Z",
+      "firstSeenAt": "2026-12-04T17:26:56.107Z",
+      "countries": [
+        "CD",
+        "SN"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "5bf353284fd09f15",
+      "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf",
+      "title": "New hope in DRC after introduction of trial Ebola vaccine",
+      "lang": "en",
+      "sourceId": "dw-en",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-04T08:21:00.000Z",
+      "firstSeenAt": "2026-12-04T08:24:20.123Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "c1e2a4de169a6454",
+      "url": "https://actualite.cd/2026/12/04/est-de-la-rdc-une-avancee-vaccinale-bunia-sur-fond-de-violences-de-deplacements-de",
+      "title": "Est de la RDC: une avancée vaccinale à Bunia sur fond de violences, de déplacements de populations et d’aggravation des besoins humanitaires (ONU)",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-04T07:56:59.000Z",
+      "firstSeenAt": "2026-12-04T08:24:20.123Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "7ebc9118d2b8d204",
+      "url": "https://www.france24.com/es/video/20261204-%C3%A9bola-y-guerra-la-crisis-sanitaria-en-rd-congo-se-agrava-por-la-violencia-del-m23",
+      "title": "Ébola y guerra: la crisis sanitaria en RD Congo se agrava por la violencia del M23",
+      "lang": "es",
+      "sourceId": "france24-es-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-04T03:29:27.000Z",
+      "firstSeenAt": "2026-12-04T08:24:20.123Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "f110a4ecc94c7b99",
       "url": "https://insp.cd/sitrep-n201-mve-bdbv-01-12-2026/",
@@ -539,6 +615,21 @@
       "official": true,
       "publishedAt": "2026-11-27T14:10:39.000Z",
       "firstSeenAt": "2026-12-01T12:16:54.672Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "f38e66524a590d08",
+      "url": "https://www.who.int/es/news-room/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+      "title": "La OMS publica recomendaciones actualizadas sobre la respuesta al ébola y pide reforzar la seguridad y acelerar la investigación",
+      "lang": "es",
+      "sourceId": "who-news-es",
+      "sourceName": "Organización Mundial de la Salud (OMS)",
+      "official": true,
+      "publishedAt": "2026-11-27T14:10:39.000Z",
+      "firstSeenAt": "2026-12-04T08:24:20.123Z",
       "countries": [
         "CD"
       ],
