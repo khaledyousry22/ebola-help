@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-05T07:48:58.516Z",
+  "updatedAt": "2026-12-05T17:14:10.549Z",
   "items": [
+    {
+      "id": "ddb564a62abcca83",
+      "url": "https://insp.cd/sitrep-n203-mve-bdbv-03-12-2026/",
+      "title": "SitRep N°203/MVE-BDBV/03/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-05T10:34:11.000Z",
+      "firstSeenAt": "2026-12-05T17:14:10.549Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "08332fc684f31632",
       "url": "https://tass.ru/obschestvo/28386979",
@@ -7777,22 +7792,6 @@
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "KE"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "16a4f2cb402981fc",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON606",
-      "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (2026-DON606)",
-      "lang": "en",
-      "sourceId": "who-don",
-      "sourceName": "World Health Organization (WHO): Disease Outbreak News",
-      "official": true,
-      "publishedAt": "2026-06-08T12:35:09.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD",
-        "UG"
       ],
       "alsoReportedBy": []
     }
