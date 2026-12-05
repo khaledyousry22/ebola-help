@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-05T00:12:41.539Z",
+  "updatedAt": "2026-12-05T07:48:58.516Z",
   "items": [
+    {
+      "id": "08332fc684f31632",
+      "url": "https://tass.ru/obschestvo/28386979",
+      "title": "В ДР Конго число умерших от Эболы превысило 6,2 тыс.",
+      "lang": "ru",
+      "sourceId": "tass",
+      "sourceName": "ТАСС",
+      "official": false,
+      "publishedAt": "2026-12-05T07:10:28.000Z",
+      "firstSeenAt": "2026-12-05T07:48:58.516Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "66b4c450ff628d2a",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
