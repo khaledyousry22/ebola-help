@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-05T17:14:10.549Z",
+  "updatedAt": "2026-12-05T23:16:29.800Z",
   "items": [
+    {
+      "id": "e542bbb5afb369a4",
+      "url": "https://insp.cd/sitrep-n204-mve-bdbv-04-12-2026/",
+      "title": "SitRep N°204/MVE-BDBV/04/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-05T19:36:39.000Z",
+      "firstSeenAt": "2026-12-05T23:16:29.800Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "ddb564a62abcca83",
       "url": "https://insp.cd/sitrep-n203-mve-bdbv-03-12-2026/",
