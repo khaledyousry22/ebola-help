@@ -257,3 +257,10 @@ The type checker and unit tests fail until every text is translated.
   updates the cookie.
 - Each page lists all language versions with `hreflang` links; `x-default`
   points to `/`.
+
+## License
+
+The source code is under the MIT License (see `LICENSE`). The license does not
+cover the site's written content (health guides, situation updates, policy
+pages and other texts), the Ebola.help name and logo, or third-party files and
+data (icons, fonts, map data, news headlines), which keep their own terms.
