@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-04T17:26:56.107Z",
+  "updatedAt": "2026-12-05T00:12:41.539Z",
   "items": [
+    {
+      "id": "66b4c450ff628d2a",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (2026-DON632)",
+      "lang": "en",
+      "sourceId": "who-don",
+      "sourceName": "World Health Organization (WHO): Disease Outbreak News",
+      "official": true,
+      "publishedAt": "2026-12-04T20:00:00.000Z",
+      "firstSeenAt": "2026-12-05T00:12:41.539Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "18e5623b334f2d02",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-ebola-en-rdc-la-r%C3%A9sistance-communautaire-envers-la-riposte-reste-forte-%C3%A0-beni",
+      "title": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-04T17:53:58.000Z",
+      "firstSeenAt": "2026-12-05T00:12:41.539Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "666f12dab837d312",
       "url": "https://insp.cd/sitrep-n202-mve-bdbv-02-12-2026/",
