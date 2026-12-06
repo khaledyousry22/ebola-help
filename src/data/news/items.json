@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-06T13:30:29.847Z",
+  "updatedAt": "2026-12-06T21:30:20.182Z",
   "items": [
+    {
+      "id": "08738ef013ddaf4f",
+      "url": "https://www.rfi.fr/es/africa/20261206-la-lucha-contra-el-%C3%A9bola-es-casi-imposible-debido-a-la-escalada-de-violencia-en-rdc",
+      "title": "La lucha contra el ébola es “casi imposible” debido a la escalada de violencia en RDC",
+      "lang": "fr",
+      "sourceId": "rfi-es-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-06T14:56:02.000Z",
+      "firstSeenAt": "2026-12-06T21:30:20.182Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "2d02917cf9ee98f1",
       "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
@@ -11,6 +26,21 @@
       "official": false,
       "publishedAt": "2026-12-06T12:06:06.000Z",
       "firstSeenAt": "2026-12-06T13:30:29.847Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "12661377ccabb069",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "firstSeenAt": "2026-12-06T21:30:20.182Z",
       "countries": [
         "CD"
       ],
@@ -7820,21 +7850,6 @@
       "countries": [
         "CD",
         "UG"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "c658ca77fc37b70c",
-      "url": "https://www.rfi.fr/es/africa/20260609-no-al-%C3%A9bola-aqu%C3%AD-protestas-en-kenia-contra-un-futuro-centro-de-cuarentena-estadounidense",
-      "title": "“No al ébola aquí”: protestas en Kenia contra un futuro centro de cuarentena estadounidense",
-      "lang": "es",
-      "sourceId": "rfi-es-ebola",
-      "sourceName": "RFI",
-      "official": false,
-      "publishedAt": "2026-06-09T14:26:59.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "KE"
       ],
       "alsoReportedBy": []
     }
