@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-06T04:00:19.656Z",
+  "updatedAt": "2026-12-06T13:30:29.847Z",
   "items": [
+    {
+      "id": "2d02917cf9ee98f1",
+      "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+      "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-06T12:06:06.000Z",
+      "firstSeenAt": "2026-12-06T13:30:29.847Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "29006c855c9feb01",
       "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212818.shtml",
