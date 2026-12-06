@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-05T23:16:29.800Z",
+  "updatedAt": "2026-12-06T04:00:19.656Z",
   "items": [
+    {
+      "id": "29006c855c9feb01",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212818.shtml",
+      "title": "埃博拉病毒发现50周年纪念展在比利时开展",
+      "lang": "zh",
+      "sourceId": "chinanews",
+      "sourceName": "中国新闻网",
+      "official": false,
+      "publishedAt": "2026-12-06T03:52:07.000Z",
+      "firstSeenAt": "2026-12-06T04:00:19.656Z",
+      "countries": [],
+      "alsoReportedBy": []
+    },
     {
       "id": "e542bbb5afb369a4",
       "url": "https://insp.cd/sitrep-n204-mve-bdbv-04-12-2026/",
