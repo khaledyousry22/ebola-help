@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:30:20.182Z",
+  "updatedAt": "2026-12-07T02:53:55.908Z",
   "items": [
     {
       "id": "08738ef013ddaf4f",
@@ -41,6 +41,21 @@
       "official": false,
       "publishedAt": "2026-12-06T12:00:00.000Z",
       "firstSeenAt": "2026-12-06T21:30:20.182Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "456a9bd20bfa7c4b",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143316",
+      "title": "刚果（金）东部冲突升级，两名援助人员遇害冲击埃博拉防控",
+      "lang": "zh",
+      "sourceId": "un-news-zh",
+      "sourceName": "联合国新闻",
+      "official": false,
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "firstSeenAt": "2026-12-07T02:53:55.908Z",
       "countries": [
         "CD"
       ],
