@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-07T02:53:55.908Z",
+  "updatedAt": "2026-12-07T13:27:36.636Z",
   "items": [
+    {
+      "id": "b8d18106d9d5b636",
+      "url": "https://tass.ru/obschestvo/28392057",
+      "title": "Bloomberg: показатель смертности от Эболы в ДРК достиг максимума с сентября",
+      "lang": "ru",
+      "sourceId": "tass",
+      "sourceName": "ТАСС",
+      "official": false,
+      "publishedAt": "2026-12-07T13:00:15.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "1ab26ad0294e6bf3",
+      "url": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
+      "title": "Nigeria is declared free of Ebola virus, WHO confirms",
+      "lang": "en",
+      "sourceId": "dw-en",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-07T12:50:00.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "ffba0bcab5d6ef24",
+      "url": "https://actualite.cd/2026/12/07/rdc-quatre-provinces-sans-nouveaux-cas-debola-depuis-plus-de-42-jours",
+      "title": "RDC: quatre provinces sans nouveaux cas d’Ebola depuis plus de 42 jours",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-07T11:58:35.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6260af4af9b299b2",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "lang": "en",
+      "sourceId": "bbc-africa",
+      "sourceName": "BBC News",
+      "official": false,
+      "publishedAt": "2026-12-07T11:52:50.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "f82b93d72c544eb4",
+      "url": "https://actualite.cd/2026/12/07/les-deux-chauffeurs-dune-compagnie-facilitant-le-transport-de-la-logistique-de-loms",
+      "title": "Les deux chauffeurs d’une compagnie facilitant le transport de la logistique de l’OMS destiné au CTE-Biakato sont parmi les civils tués par les ADF sur l’axe Beni-Mambasa",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-07T10:03:06.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "b28d1e41bb736a5f",
+      "url": "https://insp.cd/sitrep-n205-mve-bdbv-05-12-2026/",
+      "title": "SitRep N°205/MVE-BDBV/05/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-07T08:59:11.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "debbf8f6e7b51d73",
+      "url": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs",
+      "title": "UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs",
+      "lang": "en",
+      "sourceId": "france24-en-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-07T06:56:25.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "SD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "bb73934af5b1231f",
+      "url": "https://www.dw.com/es/australia-investiga-posible-caso-de-%C3%A9bola-en-persona-llegada-del-congo/a-80154366?maca=spa-rss-sp-all-1122-rdf",
+      "title": "Australia investiga posible caso de ébola en persona llegada del Congo",
+      "lang": "es",
+      "sourceId": "dw-es",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-07T05:24:00.000Z",
+      "firstSeenAt": "2026-12-07T13:27:36.636Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "08738ef013ddaf4f",
       "url": "https://www.rfi.fr/es/africa/20261206-la-lucha-contra-el-%C3%A9bola-es-casi-imposible-debido-a-la-escalada-de-violencia-en-rdc",
