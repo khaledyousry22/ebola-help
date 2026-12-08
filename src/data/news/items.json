@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-08T03:11:56.843Z",
+  "updatedAt": "2026-12-08T14:27:23.527Z",
   "items": [
+    {
+      "id": "94a6243cc8f9f6e2",
+      "url": "https://actualite.cd/2026/12/08/rdc-lonu-condamne-le-meurtre-de-deux-chauffeurs-engages-en-soutien-loms-dans-la-riposte",
+      "title": "RDC : l’ONU condamne le meurtre de deux chauffeurs engagés en soutien à l’OMS dans la riposte contre Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-08T13:06:20.000Z",
+      "firstSeenAt": "2026-12-08T14:27:23.527Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6b3940621427c9a2",
+      "url": "http://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
+      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-08T09:32:15.000Z",
+      "firstSeenAt": "2026-12-08T14:27:23.527Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "78671a11c38025c5",
       "url": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
