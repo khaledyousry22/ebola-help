@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-07T13:27:36.636Z",
+  "updatedAt": "2026-12-08T03:11:56.843Z",
   "items": [
+    {
+      "id": "78671a11c38025c5",
+      "url": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
+      "title": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-08T00:42:07.000Z",
+      "firstSeenAt": "2026-12-08T03:11:56.843Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "77f53363ed37f710",
+      "url": "http://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
+      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-07T17:34:25.000Z",
+      "firstSeenAt": "2026-12-08T03:11:56.843Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "5a3c2af38dce7bf4",
+      "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november",
+      "title": "Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026",
+      "lang": "en",
+      "sourceId": "who-afro-en",
+      "sourceName": "WHO Regional Office for Africa",
+      "official": true,
+      "publishedAt": "2026-12-07T15:40:54.000Z",
+      "firstSeenAt": "2026-12-08T03:11:56.843Z",
+      "countries": [
+        "CD",
+        "KE",
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "76728e56d2b83454",
+      "url": "http://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections/",
+      "title": "Nigeria declares Ebola-free status after 42 days with no new infections",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-07T14:55:04.000Z",
+      "firstSeenAt": "2026-12-08T03:11:56.843Z",
+      "countries": [
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "7f193560cbf1a965",
+      "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/",
+      "title": "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity",
+      "lang": "en",
+      "sourceId": "africa-cdc",
+      "sourceName": "Africa CDC",
+      "official": true,
+      "publishedAt": "2026-12-07T14:22:02.000Z",
+      "firstSeenAt": "2026-12-08T03:11:56.843Z",
+      "countries": [
+        "ET",
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "b8d18106d9d5b636",
       "url": "https://tass.ru/obschestvo/28392057",
