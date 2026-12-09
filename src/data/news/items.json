@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-08T14:27:23.527Z",
+  "updatedAt": "2026-12-09T00:59:32.919Z",
   "items": [
+    {
+      "id": "7b1b43fe7eb68539",
+      "url": "https://insp.cd/sitrep-n206-mve-bdbv-06-12-2026/",
+      "title": "SitRep N°206/MVE-BDBV/06/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-08T16:01:19.000Z",
+      "firstSeenAt": "2026-12-09T00:59:32.919Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "08d7c33fe6a60bb6",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261208-ebola-dans-l-est-de-la-rdc-difficile-d-assurer-un-suivi-correct-des-malades-quand-les-populations-sont-en-fuite",
+      "title": "Ebola dans l’est de la RDC: «Difficile d’assurer un suivi correct des malades quand les populations sont en fuite»",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-08T15:42:01.000Z",
+      "firstSeenAt": "2026-12-09T00:59:32.919Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "94a6243cc8f9f6e2",
       "url": "https://actualite.cd/2026/12/08/rdc-lonu-condamne-le-meurtre-de-deux-chauffeurs-engages-en-soutien-loms-dans-la-riposte",
@@ -11,6 +41,51 @@
       "official": false,
       "publishedAt": "2026-12-08T13:06:20.000Z",
       "firstSeenAt": "2026-12-08T14:27:23.527Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6edf8d1764c820c1",
+      "url": "https://news.un.org/feed/view/ru/story/2026/12/1469260",
+      "title": "ДР Конго: медики лечат больных Эболой под обстрелами",
+      "lang": "ru",
+      "sourceId": "un-news-ru",
+      "sourceName": "Новости ООН",
+      "official": false,
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "firstSeenAt": "2026-12-09T00:59:32.919Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "7b0e32efbc9df7c9",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542265",
+      "title": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "firstSeenAt": "2026-12-09T00:59:32.919Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "f3b2a6f7a8371c6d",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "firstSeenAt": "2026-12-09T00:59:32.919Z",
       "countries": [
         "CD"
       ],
@@ -136,6 +211,21 @@
       "firstSeenAt": "2026-12-07T13:27:36.636Z",
       "countries": [
         "NG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "8176dfb4c32ab508",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1159963",
+      "title": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "firstSeenAt": "2026-12-09T00:59:32.919Z",
+      "countries": [
+        "CD"
       ],
       "alsoReportedBy": []
     },
