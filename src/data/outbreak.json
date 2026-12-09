@@ -5,10 +5,10 @@
   "lastReviewed": "2026-11-29",
   "headline": {
     "country": "CD",
-    "confirmedCases": 12840,
-    "confirmedDeaths": 6384,
-    "asOf": "2026-12-06",
-    "source": "drcSitrep"
+    "confirmedCases": 12888,
+    "confirmedDeaths": 6416,
+    "asOf": "2026-12-07",
+    "source": "cdcSituation"
   },
   "moreInformation": "whoDon630",
   "countries": [
@@ -24,7 +24,7 @@
       "figures": {
         "confirmedCases": 9,
         "confirmedDeaths": 2,
-        "asOf": "2026-12-06",
+        "asOf": "2026-12-07",
         "source": "cdcSituation"
       }
     },
@@ -35,7 +35,7 @@
       "figures": {
         "confirmedCases": 1,
         "confirmedDeaths": 0,
-        "asOf": "2026-12-06",
+        "asOf": "2026-12-07",
         "source": "cdcSituation"
       }
     },
