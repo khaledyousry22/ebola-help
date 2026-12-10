@@ -1,6 +1,81 @@
 {
-  "updatedAt": "2026-12-09T12:47:19.890Z",
+  "updatedAt": "2026-12-10T04:09:28.719Z",
   "items": [
+    {
+      "id": "8482e5dc7b9e1d00",
+      "url": "https://actualite.cd/2026/12/09/ebola-en-rdc-tedros-demande-au-conseil-de-securite-une-treve-dau-moins-six-mois",
+      "title": "Ebola en RDC : Tedros demande au Conseil de sécurité une trêve d'au moins six mois",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-09T18:23:59.000Z",
+      "firstSeenAt": "2026-12-10T04:09:28.719Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6978396935ab43f2",
+      "url": "https://actualite.cd/2026/12/09/ebola-lepidemie-en-rdc-risque-de-depasser-celle-dafrique-de-louest-alerte-james-swan",
+      "title": "Ebola : l'épidémie en RDC risque de dépasser celle d'Afrique de l'Ouest, alerte James Swan",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-09T16:26:07.000Z",
+      "firstSeenAt": "2026-12-10T04:09:28.719Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "863cdec7e29c9fd8",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo",
+      "title": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-09T13:40:36.000Z",
+      "firstSeenAt": "2026-12-10T04:09:28.719Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "78d6243058b3dfdd",
+      "url": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri",
+      "title": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-09T13:32:56.000Z",
+      "firstSeenAt": "2026-12-10T04:09:28.719Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "738a263e2fe2e376",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1159983",
+      "title": "Ebola en RDC : face à une épidémie hors de contrôle, l’OMS réclame six mois de trêve",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "firstSeenAt": "2026-12-10T04:09:28.719Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "2e93d9a7d18e23ca",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-ebola-en-rdc-plus-d-un-mois-sans-nouveaux-cas-dans-quatre-provinces",
@@ -146,6 +221,21 @@
       "official": false,
       "publishedAt": "2026-12-08T12:00:00.000Z",
       "firstSeenAt": "2026-12-09T00:59:32.919Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a057c8554aae1f09",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1159971",
+      "title": "Est de la RDC : les violences fragilisent la riposte contre Ebola",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "firstSeenAt": "2026-12-10T04:09:28.719Z",
       "countries": [
         "CD"
       ],
