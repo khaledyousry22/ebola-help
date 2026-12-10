@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-10T04:09:28.719Z",
+  "updatedAt": "2026-12-10T19:42:45.482Z",
   "items": [
+    {
+      "id": "72ae8951ccfffee4",
+      "url": "https://insp.cd/sitrep-n208-mve-bdbv-08-12-2026/",
+      "title": "SitRep N°208/MVE-BDBV/08/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-10T07:09:29.000Z",
+      "firstSeenAt": "2026-12-10T19:42:45.482Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "906e534dd1da2d2f",
+      "url": "https://www.rfi.fr/fr/afrique/20261210-rdc-washington-suspend-le-versement-des-primes-de-risque-vers%C3%A9es-aux-agents-de-sant%C3%A9-mobilis%C3%A9s-contre-ebola",
+      "title": "RDC: Washington suspend le versement des primes de risque versées aux agents de santé mobilisés contre Ebola",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-10T04:59:21.000Z",
+      "firstSeenAt": "2026-12-10T19:42:45.482Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "8482e5dc7b9e1d00",
       "url": "https://actualite.cd/2026/12/09/ebola-en-rdc-tedros-demande-au-conseil-de-securite-une-treve-dau-moins-six-mois",
@@ -62,6 +92,21 @@
       "alsoReportedBy": []
     },
     {
+      "id": "2caed4a74561b4f4",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "firstSeenAt": "2026-12-10T19:42:45.482Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
       "id": "738a263e2fe2e376",
       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159983",
       "title": "Ebola en RDC : face à une épidémie hors de contrôle, l’OMS réclame six mois de trêve",
@@ -71,6 +116,21 @@
       "official": false,
       "publishedAt": "2026-12-09T12:00:00.000Z",
       "firstSeenAt": "2026-12-10T04:09:28.719Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "da8d51cd3e1403e8",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542276",
+      "title": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "firstSeenAt": "2026-12-10T19:42:45.482Z",
       "countries": [
         "CD"
       ],
@@ -8332,22 +8392,6 @@
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "3fe1c0b68efd87cb",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON607",
-      "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (2026-DON607)",
-      "lang": "en",
-      "sourceId": "who-don",
-      "sourceName": "World Health Organization (WHO): Disease Outbreak News",
-      "official": true,
-      "publishedAt": "2026-06-13T08:06:15.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD",
-        "UG"
       ],
       "alsoReportedBy": []
     }
