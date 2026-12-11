@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-10T19:42:45.482Z",
+  "updatedAt": "2026-12-11T09:52:46.805Z",
   "items": [
+    {
+      "id": "b50a36b68662d29e",
+      "url": "https://www.skynewsarabia.com/world/1910503-%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-13-%D8%A3%D9%84%D9%81%D8%A7-%D9%88%D8%A7%D9%84%D9%88%D9%81%D9%8A%D8%A7%D8%AA-6500",
+      "title": "حالات إيبولا في الكونغو تتجاوز 13 ألفا والوفيات نحو 6500",
+      "lang": "ar",
+      "sourceId": "skynews-arabia",
+      "sourceName": "سكاي نيوز عربية",
+      "official": false,
+      "publishedAt": "2026-12-11T04:58:29.000Z",
+      "firstSeenAt": "2026-12-11T09:52:46.805Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "9a2174058c233799",
+      "url": "https://insp.cd/sitrep-n209-mve-bdbv-09-12-2026/",
+      "title": "SitRep N°209/MVE-BDBV/09/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-10T20:48:50.000Z",
+      "firstSeenAt": "2026-12-11T09:52:46.805Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "72ae8951ccfffee4",
       "url": "https://insp.cd/sitrep-n208-mve-bdbv-08-12-2026/",
