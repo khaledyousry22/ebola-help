@@ -197,6 +197,15 @@ describe('reading the DR Congo Ministry of Health report', () => {
     expect(parseDrcReport(spaced, report).countries[0]).toMatchObject({ confirmedCases: 12254, confirmedDeaths: 6025 });
   });
 
+  it('reads the wording the ministry uses since 7 December 2026', () => {
+    const reworded = text.replace(
+      "Depuis le début de l'épidémie, la RDC a enregistré 12254 cas confirmés, dont 6025 décès,",
+      'Depuis le début de l’épidémie, 12 254 cas confirmés, dont 6 025 décès, ont été enregistrés,',
+    );
+    expect(reworded).not.toContain('la RDC a enregistré');
+    expect(parseDrcReport(reworded, report).countries[0]).toMatchObject({ confirmedCases: 12254, confirmedDeaths: 6025 });
+  });
+
   it('refuses totals that the table does not confirm', () => {
     const typo = text.replace('12254 cas confirmés', '11254 cas confirmés');
     expect(() => parseDrcReport(typo, report)).toThrow(/no "Total" row/);

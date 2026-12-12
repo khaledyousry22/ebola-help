@@ -79,8 +79,9 @@ plain language.
   three hours in `.github/workflows/outbreak.yml`). It reads two sources, in
   this order: the DR Congo Ministry of Health's latest daily report
   (`lib/drc.ts`: RSS feed on insp.cd, PDF read with `unpdf`, DR Congo only;
-  the sentence "la RDC a enregistré … cas confirmés, dont … décès" must match
-  a "Total" row) and the CDC current-situation page (`lib/cdc.ts`, every
+  the totals sentence, "la RDC a enregistré … cas confirmés, dont … décès"
+  or, since 7 December 2026, "Depuis le début de l’épidémie, … cas confirmés,
+  dont … décès", must match a "Total" row) and the CDC current-situation page (`lib/cdc.ts`, every
   country). `scripts/outbreak/lib/plan.ts` checks each source on its own:
   totals never fall, deaths never exceed cases, no jump over 25%, no future
   date, every country a source covers must be readable, countries marked
@@ -179,6 +180,9 @@ plain language.
 - Use logical CSS (`ms-`, `pe-`, `start-`, `end-`, `border-s`), never
   `left`/`right`, so Arabic (RTL) mirrors automatically. Phone numbers and
   e-mail addresses get the `ltr-data` class.
+- Arabic wording (the editor's choice): "outbreak" is تفشي, never فاشية;
+  the plural is موجات التفشي and the map is خريطة التفشي. Adjust agreement
+  (التفشي is masculine). A unit test fails if فاشية appears on an Arabic page.
 - No web fonts except Noto Sans Arabic (Arabic pages only). Chinese uses
   system fonts.
 - Keep pages free of JavaScript unless it is essential; small inline scripts

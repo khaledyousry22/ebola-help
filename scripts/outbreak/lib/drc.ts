@@ -7,8 +7,9 @@
  * The first page of a report states the date the figures refer to ("Date de
  * rapportage : 27 novembre 2026") and the running totals in a sentence:
  * "Depuis le début de l'épidémie, la RDC a enregistré 12254 cas confirmés,
- * dont 6025 décès". The same totals appear again in the "Total" row of the
- * provinces table.
+ * dont 6025 décès" (since 7 December 2026: "Depuis le début de l’épidémie,
+ * 12 956 cas confirmés, dont 6 445 décès, ont été enregistrés"). The same
+ * totals appear again in the "Total" row of the provinces table.
  *
  * Nothing here guesses. The figures are kept only when the sentence and the
  * table agree, the report's number and dates agree with each other and with
@@ -158,9 +159,17 @@ export function parseDrcReport(text: string, report: DrcReport): DrcReading {
   const issued = /Date de publication\s*:\s*(\d{1,2}(?:er)? \p{L}+ \d{4})/iu.exec(flat);
   const published = (issued && parseFrenchDate(issued[1]!)) || asOf;
 
-  const sentence = new RegExp(`la RDC a enregistr[ée] ${NUMBER} cas confirm[ée]s,? dont ${NUMBER} d[ée]c[èe]s`, 'iu').exec(flat);
+  // The ministry has written the totals sentence in two ways:
+  // "la RDC a enregistré 12254 cas confirmés, dont 6025 décès" (to 6 December 2026)
+  // "Depuis le début de l'épidémie, 12 956 cas confirmés, dont 6 445 décès, ont été enregistrés" (from 7 December).
+  const sentence = [
+    new RegExp(`la RDC a enregistr[ée] ${NUMBER} cas confirm[ée]s,? dont ${NUMBER} d[ée]c[èe]s`, 'iu'),
+    new RegExp(`Depuis le d[ée]but de l['’] ?[ée]pid[ée]mie,? ${NUMBER} cas confirm[ée]s,? dont ${NUMBER} d[ée]c[èe]s`, 'iu'),
+  ].map((pattern) => pattern.exec(flat)).find((match) => match !== null);
   if (!sentence) {
-    throw new Error('The sentence with the totals ("la RDC a enregistré … cas confirmés, dont … décès") was not found. The wording has probably changed.');
+    throw new Error(
+      'The sentence with the totals ("la RDC a enregistré … cas confirmés, dont … décès" or "Depuis le début de l’épidémie, … cas confirmés, dont … décès") was not found. The wording has probably changed.',
+    );
   }
   const cases = toNumber(sentence[1]!);
   const deaths = toNumber(sentence[2]!);

@@ -183,3 +183,20 @@ describe('situation updates', () => {
     });
   }
 });
+
+describe('Arabic wording', () => {
+  // The site's editor asked for تفشي ("outbreak"), never فاشية, on every
+  // Arabic page, including the map's name (خريطة التفشي). News headlines are
+  // other publishers' words and are left as they are.
+  it('uses تفشي, never فاشية', () => {
+    const files = [
+      'src/i18n/messages/ar.json',
+      ...readdirSync('src/content', { recursive: true, encoding: 'utf8' })
+        .filter((path) => /(^|\/)ar\/[^/]+\.md$/.test(path))
+        .map((path) => join('src/content', path)),
+    ];
+    expect(files.length).toBeGreaterThan(10);
+    const found = files.filter((file) => readFileSync(file, 'utf8').includes('فاشي'));
+    expect(found, 'Use تفشي (and موجات التفشي for the plural) instead of فاشية').toEqual([]);
+  });
+});
