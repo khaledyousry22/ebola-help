@@ -280,12 +280,12 @@ export const SOURCES = {
     publisher: 'drcMoh',
     versions: {
       fr: {
-        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°206 (6 décembre 2026)',
-        url: 'https://insp.cd/sitrep-n206-mve-bdbv-06-12-2026/',
+        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°210 (10 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n210-mve-bdbv-10-12-2026/',
       },
     },
-    published: '2026-12-07',
-    checked: '2026-12-08',
+    published: '2026-12-11',
+    checked: '2026-12-12',
   },
   drcSitrep201: {
     publisher: 'drcMoh',
