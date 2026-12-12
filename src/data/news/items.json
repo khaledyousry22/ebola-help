@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-12T03:23:17.115Z",
+  "updatedAt": "2026-12-12T18:57:50.918Z",
   "items": [
+    {
+      "id": "6074dda009d8a5eb",
+      "url": "https://actualite.cd/2026/12/12/ebola-le-corps-medical-perd-un-autre-medecin-emporte-butembo",
+      "title": "Ebola: le corps médical perd un autre médecin emporté à Butembo",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-12T12:56:40.000Z",
+      "firstSeenAt": "2026-12-12T18:57:50.918Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "093f96c88d1bdd59",
+      "url": "https://www.rfi.fr/fr/afrique/20261212-%C3%A9pid%C3%A9mie-d-ebola-en-rdc-faire-face-%C3%A0-la-m%C3%A9fiance-des-communaut%C3%A9s-locales",
+      "title": "Épidémie d'Ebola en RDC: faire face à la méfiance des communautés locales",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-12T07:07:37.000Z",
+      "firstSeenAt": "2026-12-12T18:57:50.918Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "68893f5a98e420ea",
+      "url": "https://insp.cd/sitrep-n210-mve-bdbv-10-12-2026/",
+      "title": "SitRep N°210/MVE-BDBV/10/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-12T06:15:24.000Z",
+      "firstSeenAt": "2026-12-12T18:57:50.918Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "429c6c61252287cb",
       "url": "https://actualite.cd/2026/12/11/kikwit-les-tombes-des-victimes-debola-de-1995-menacees-par-les-erosions-des-appels",
@@ -69,6 +114,21 @@
       "official": false,
       "publishedAt": "2026-12-11T12:00:00.000Z",
       "firstSeenAt": "2026-12-12T03:23:17.115Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "9c2bbdf655f0f772",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "firstSeenAt": "2026-12-12T18:57:50.918Z",
       "countries": [
         "CD"
       ],
