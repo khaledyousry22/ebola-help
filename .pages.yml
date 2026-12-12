@@ -35,6 +35,7 @@ components:
         - { name: whoDon622, label: "WHO: Disease Outbreak News, 23 Oct 2026 (DR Congo, Kenya, Nigeria)" }
         - { name: whoVaccineTrials, label: "WHO: new candidate vaccines join trial (4 Nov 2026)" }
         - { name: africaCdcQatar, label: "Africa CDC: Qatar lifts travel restrictions on Uganda (26 Nov 2026)" }
+        - { name: africaCdcNigeriaEnd, label: "Africa CDC: Nigeria declared Ebola-free (7 Dec 2026)" }
         - { name: africaCdcKenya, label: "Africa CDC: Kenya statement (3 Nov 2026)" }
         - { name: whoDon619, label: "WHO: Disease Outbreak News (DR Congo)" }
         - { name: afroUgandaEnd, label: "WHO Africa: Uganda ends outbreak" }

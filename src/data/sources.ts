@@ -205,6 +205,17 @@ export const SOURCES = {
     published: '2026-11-26',
     checked: '2026-11-30',
   },
+  africaCdcNigeriaEnd: {
+    publisher: 'africaCdc',
+    versions: {
+      en: {
+        title: 'Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity',
+        url: 'https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/',
+      },
+    },
+    published: '2026-12-07',
+    checked: '2026-12-12',
+  },
   africaCdcKenya: {
     publisher: 'africaCdc',
     versions: {
