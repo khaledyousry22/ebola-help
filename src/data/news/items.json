@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:57:50.918Z",
+  "updatedAt": "2026-12-13T07:58:27.776Z",
   "items": [
     {
       "id": "6074dda009d8a5eb",
@@ -14,6 +14,19 @@
       "countries": [
         "CD"
       ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "3cf493b7864da891",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542286",
+      "title": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "firstSeenAt": "2026-12-13T07:58:27.776Z",
+      "countries": [],
       "alsoReportedBy": []
     },
     {
