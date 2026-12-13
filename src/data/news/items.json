@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-13T07:58:27.776Z",
+  "updatedAt": "2026-12-13T23:48:31.477Z",
   "items": [
+    {
+      "id": "40aad66e61ad95ed",
+      "url": "https://insp.cd/sitrep-n212-mve-bdbv-12-12-2026/",
+      "title": "SitRep N°212/MVE-BDBV/12/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-13T21:13:32.000Z",
+      "firstSeenAt": "2026-12-13T23:48:31.477Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "c2422385b14c1b26",
+      "url": "https://insp.cd/sitrep-n211-mve-bdbv-11-12-2026/",
+      "title": "SitRep N°211/MVE-BDBV/11/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-13T09:01:53.000Z",
+      "firstSeenAt": "2026-12-13T23:48:31.477Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "6074dda009d8a5eb",
       "url": "https://actualite.cd/2026/12/12/ebola-le-corps-medical-perd-un-autre-medecin-emporte-butembo",
@@ -8568,36 +8598,6 @@
       "countries": [
         "CD",
         "UG"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "c561bc3af7189964",
-      "url": "https://www.france24.com/es/video/20260616-aumentan-casos-de-%C3%A9bola-en-rd-congo-crisis-de-seguridad-limita-la-ayuda-m%C3%A9dica",
-      "title": "Aumentan casos de Ébola en RD Congo: crisis de seguridad limita la ayuda médica",
-      "lang": "es",
-      "sourceId": "france24-es-ebola",
-      "sourceName": "France 24",
-      "official": false,
-      "publishedAt": "2026-06-16T22:29:49.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "c1a0d2b9c6c9c400",
-      "url": "https://www.france24.com/es/salud/20260616-est%C3%A1-superando-capacidad-de-respuesta-m%C3%A1s-de-800-casos-y-192-muertes-por-%C3%A9bola-en-rep%C3%BAblica-democr%C3%A1tica-del-congo",
-      "title": "“Está superando capacidad de respuesta”: más de 800 casos y 192 muertes por ébola en República Democrática del Congo",
-      "lang": "es",
-      "sourceId": "france24-es-ebola",
-      "sourceName": "France 24",
-      "official": false,
-      "publishedAt": "2026-06-16T14:06:23.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
       ],
       "alsoReportedBy": []
     }
