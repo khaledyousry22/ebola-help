@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-13T23:48:31.477Z",
+  "updatedAt": "2026-12-14T14:06:55.520Z",
   "items": [
+    {
+      "id": "6b053492312e2efb",
+      "url": "http://www.africanews.com/2026/12/14/designer-turns-dr-congos-kivu-fashion-week-runway-into-ebola-warning/",
+      "title": "Designer turns DR Congo's Kivu Fashion Week runway into Ebola warning",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-14T11:04:26.000Z",
+      "firstSeenAt": "2026-12-14T14:06:55.520Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "40aad66e61ad95ed",
       "url": "https://insp.cd/sitrep-n212-mve-bdbv-12-12-2026/",
