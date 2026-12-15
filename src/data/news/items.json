@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-14T14:06:55.520Z",
+  "updatedAt": "2026-12-15T11:27:15.338Z",
   "items": [
+    {
+      "id": "e08120b848d86b51",
+      "url": "https://insp.cd/sitrep-n213-mve-bdbv-13-12-2026/",
+      "title": "SitRep N°213/MVE-BDBV/13/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-15T09:54:21.000Z",
+      "firstSeenAt": "2026-12-15T11:27:15.338Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2efe58341e2d6f76",
+      "url": "https://actualite.cd/2026/12/15/lubero-14-ecoles-de-laxe-katondi-kasima-dotees-de-kits-de-lavage-des-mains-pour-prevenir",
+      "title": "Lubero : 14 écoles de l’axe Katondi-Kasima dotées de kits de lavage des mains pour prévenir Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-15T08:41:44.000Z",
+      "firstSeenAt": "2026-12-15T11:27:15.338Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "02906fd9a2ed45bf",
+      "url": "https://actualite.cd/2026/12/15/sommet-du-g20-le-burundi-porte-la-voix-de-la-rdc-appelant-la-paix-dans-lest-du-pays-et",
+      "title": "Sommet du G20: le Burundi porte la voix de la RDC appelant à la paix dans l’Est du pays et au décaissement des fonds destinés à la riposte contre Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-15T08:19:31.000Z",
+      "firstSeenAt": "2026-12-15T11:27:15.338Z",
+      "countries": [
+        "BI",
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "6b053492312e2efb",
       "url": "http://www.africanews.com/2026/12/14/designer-turns-dr-congos-kivu-fashion-week-runway-into-ebola-warning/",
