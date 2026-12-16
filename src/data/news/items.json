@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-16T05:14:25.790Z",
+  "updatedAt": "2026-12-16T16:01:17.188Z",
   "items": [
+    {
+      "id": "817a828ece7d4c41",
+      "url": "https://www.afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
+      "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
+      "lang": "en",
+      "sourceId": "who-afro-en",
+      "sourceName": "WHO Regional Office for Africa",
+      "official": true,
+      "publishedAt": "2026-12-16T10:08:14.000Z",
+      "firstSeenAt": "2026-12-16T16:01:17.188Z",
+      "countries": [
+        "CD",
+        "KE",
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "5da0bce15993cece",
+      "url": "https://insp.cd/sitrep-n214-mve-bdbv-14-12-2026/",
+      "title": "SitRep N°214/MVE-BDBV/14/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-16T06:10:06.000Z",
+      "firstSeenAt": "2026-12-16T16:01:17.188Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "618c44ccada35708",
       "url": "https://actualite.cd/2026/12/15/kikwit-suite-lavancee-du-ravin-des-ossements-humains-et-des-sacs-mortuaires-des-victimes",
@@ -8686,22 +8718,6 @@
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "47f1740c50514dc0",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608",
-      "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (2026-DON608)",
-      "lang": "en",
-      "sourceId": "who-don",
-      "sourceName": "World Health Organization (WHO): Disease Outbreak News",
-      "official": true,
-      "publishedAt": "2026-06-19T12:10:23.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD",
-        "UG"
       ],
       "alsoReportedBy": []
     }
