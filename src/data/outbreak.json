@@ -5,9 +5,9 @@
   "lastReviewed": "2026-11-29",
   "headline": {
     "country": "CD",
-    "confirmedCases": 13278,
-    "confirmedDeaths": 6635,
-    "asOf": "2026-12-13",
+    "confirmedCases": 13346,
+    "confirmedDeaths": 6678,
+    "asOf": "2026-12-14",
     "source": "drcSitrep"
   },
   "moreInformation": "whoDon630",
@@ -24,7 +24,7 @@
       "figures": {
         "confirmedCases": 9,
         "confirmedDeaths": 2,
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "source": "cdcSituation"
       }
     },
