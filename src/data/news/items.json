@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T16:01:17.188Z",
+  "updatedAt": "2026-12-16T23:03:41.544Z",
   "items": [
+    {
+      "id": "61ebb99c7ab988bc",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
+      "title": "Ebola en RDC : la mode comme outil de sensibilisation",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-16T17:19:54.000Z",
+      "firstSeenAt": "2026-12-16T23:03:41.544Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "817a828ece7d4c41",
       "url": "https://www.afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
