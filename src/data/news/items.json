@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-15T11:27:15.338Z",
+  "updatedAt": "2026-12-16T05:14:25.790Z",
   "items": [
+    {
+      "id": "618c44ccada35708",
+      "url": "https://actualite.cd/2026/12/15/kikwit-suite-lavancee-du-ravin-des-ossements-humains-et-des-sacs-mortuaires-des-victimes",
+      "title": "Kikwit : suite à l’avancée du ravin, des ossements humains et des sacs mortuaires des victimes d’Ebola de 1995 exposés à ciel ouvert au cimetière",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-15T17:48:35.000Z",
+      "firstSeenAt": "2026-12-16T05:14:25.790Z",
+      "countries": [],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "ccb6448007d60488",
+      "url": "https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/",
+      "title": "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola",
+      "lang": "fr",
+      "sourceId": "africa-cdc",
+      "sourceName": "Africa CDC",
+      "official": true,
+      "publishedAt": "2026-12-15T14:05:42.000Z",
+      "firstSeenAt": "2026-12-16T05:14:25.790Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "4b72836c8ef299a8",
+      "url": "https://www.rfi.fr/fr/podcasts/priorit%C3%A9-sant%C3%A9/20261215-%C3%A9pid%C3%A9mie-d-ebola-en-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+      "title": "Épidémie d'Ebola en République démocratique du Congo",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-15T12:13:00.000Z",
+      "firstSeenAt": "2026-12-16T05:14:25.790Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "e08120b848d86b51",
       "url": "https://insp.cd/sitrep-n213-mve-bdbv-13-12-2026/",
