@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T09:59:44.216Z",
+  "updatedAt": "2026-12-17T16:35:50.903Z",
   "items": [
+    {
+      "id": "90bff228f1fb8846",
+      "url": "https://actualite.cd/2026/12/17/ebola-msf-condamne-de-nouvelles-attaques-contre-ses-structures-sanitaires-beni",
+      "title": "Ebola : MSF condamne de nouvelles attaques contre ses structures sanitaires à Beni",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-17T15:30:33.000Z",
+      "firstSeenAt": "2026-12-17T16:35:50.903Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "556a3a82d9f77964",
       "url": "https://insp.cd/sitrep-n215-mve-bdbv-15-12-2026/",
