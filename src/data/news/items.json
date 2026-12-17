@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T23:03:41.544Z",
+  "updatedAt": "2026-12-17T09:59:44.216Z",
   "items": [
+    {
+      "id": "556a3a82d9f77964",
+      "url": "https://insp.cd/sitrep-n215-mve-bdbv-15-12-2026/",
+      "title": "SitRep N°215/MVE-BDBV/15/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-17T08:07:41.000Z",
+      "firstSeenAt": "2026-12-17T09:59:44.216Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "61ebb99c7ab988bc",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
