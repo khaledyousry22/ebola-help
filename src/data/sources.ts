@@ -422,8 +422,8 @@ export const SOURCES = {
         url: 'https://www.cdc.gov/ebola/situation-summary/index.html',
       },
     },
-    published: '2026-12-14',
-    checked: '2026-12-16',
+    published: '2026-12-15',
+    checked: '2026-12-17',
   },
 } as const satisfies Record<string, Source>;
 
