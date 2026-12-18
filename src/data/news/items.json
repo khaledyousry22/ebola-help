@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-17T16:35:50.903Z",
+  "updatedAt": "2026-12-18T17:55:00.857Z",
   "items": [
+    {
+      "id": "676ac1a66040533c",
+      "url": "https://insp.cd/sitrep-n217-mve-bdbv-17-12-2026/",
+      "title": "SitRep N°217/MVE-BDBV/17/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-18T15:37:17.000Z",
+      "firstSeenAt": "2026-12-18T17:55:00.857Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e06df4f77b5ec3aa",
+      "url": "https://insp.cd/sitrep-n216-mve-bdbv-16-12-2026/",
+      "title": "SitRep N°216/MVE-BDBV/16/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-18T15:33:11.000Z",
+      "firstSeenAt": "2026-12-18T17:55:00.857Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "5cb2da843487c873",
+      "url": "https://www.who.int/fr/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "title": "Le Directeur général de l’OMS de retour en République démocratique du Congo pour souligner la nécessité de la paix dans la lutte contre Ebola",
+      "lang": "fr",
+      "sourceId": "who-news-fr",
+      "sourceName": "Organisation mondiale de la Santé (OMS)",
+      "official": true,
+      "publishedAt": "2026-12-17T19:21:26.000Z",
+      "firstSeenAt": "2026-12-18T17:55:00.857Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "90bff228f1fb8846",
       "url": "https://actualite.cd/2026/12/17/ebola-msf-condamne-de-nouvelles-attaques-contre-ses-structures-sanitaires-beni",
@@ -11,6 +56,21 @@
       "official": false,
       "publishedAt": "2026-12-17T15:30:33.000Z",
       "firstSeenAt": "2026-12-17T16:35:50.903Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "76d0caf4e4015cc9",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1160034",
+      "title": "RDC : Ebola recule dans les provinces épargnées par l’insécurité, mais persiste dans les zones de violences",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeenAt": "2026-12-18T17:55:00.857Z",
       "countries": [
         "CD"
       ],
