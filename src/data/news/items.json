@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-18T17:55:00.857Z",
+  "updatedAt": "2026-12-18T21:59:45.211Z",
   "items": [
+    {
+      "id": "c7f1a14dc7b49deb",
+      "url": "https://ria.ru/20261219/ebola-2139646770.html",
+      "title": "Смертность от Эболы в ДР Конго превысила 50 процентов",
+      "lang": "ru",
+      "sourceId": "ria",
+      "sourceName": "РИА Новости",
+      "official": false,
+      "publishedAt": "2026-12-18T21:21:24.000Z",
+      "firstSeenAt": "2026-12-18T21:59:45.211Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "f4a89a5fd2a43331",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (2026-DON636)",
+      "lang": "en",
+      "sourceId": "who-don",
+      "sourceName": "World Health Organization (WHO): Disease Outbreak News",
+      "official": true,
+      "publishedAt": "2026-12-18T18:10:06.000Z",
+      "firstSeenAt": "2026-12-18T21:59:45.211Z",
+      "countries": [
+        "CD",
+        "KE",
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "676ac1a66040533c",
       "url": "https://insp.cd/sitrep-n217-mve-bdbv-17-12-2026/",
