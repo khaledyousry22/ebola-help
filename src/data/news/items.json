@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-19T01:18:06.462Z",
+  "updatedAt": "2026-12-19T06:59:13.532Z",
   "items": [
+    {
+      "id": "a2070ee88573c47e",
+      "url": "https://www.interfax.ru/world/1137639",
+      "title": "МВФ выделил ДР Конго $755 млн на фоне вспышки вируса Эбола",
+      "lang": "ru",
+      "sourceId": "interfax",
+      "sourceName": "Интерфакс",
+      "official": false,
+      "publishedAt": "2026-12-19T01:40:00.000Z",
+      "firstSeenAt": "2026-12-19T06:59:13.532Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "25fcec958a7c5493",
       "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
