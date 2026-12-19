@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-19T13:15:03.716Z",
+  "updatedAt": "2026-12-19T17:40:43.005Z",
   "items": [
+    {
+      "id": "ef5984003324ecd5",
+      "url": "https://www.dw.com/es/la-onu-extiende-un-a%C3%B1o-m%C3%A1s-la-misi%C3%B3n-de-paz-en-rdc/a-80266779?maca=spa-rss-sp-all-1122-rdf",
+      "title": "La ONU extiende un año más la misión de paz en RDC",
+      "lang": "es",
+      "sourceId": "dw-es",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-19T16:28:00.000Z",
+      "firstSeenAt": "2026-12-19T17:40:43.005Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "3ea8387287ac20e5",
+      "url": "https://actualite.cd/2026/12/19/ebola-en-rdcaupres-de-judith-suminwa-le-dg-de-loms-insiste-sur-la-securite-et-lacces",
+      "title": "Ebola en RDC:auprès de Judith Suminwa, le DG de l’OMS insiste sur la sécurité et l’accès sans entrave des équipes sanitaires aux populations touchées",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-19T15:45:10.000Z",
+      "firstSeenAt": "2026-12-19T17:40:43.005Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6acaadd28c5d1642",
+      "url": "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
+      "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-19T14:25:39.000Z",
+      "firstSeenAt": "2026-12-19T17:40:43.005Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "d99d898f4454bc98",
       "url": "https://actualite.cd/2026/12/19/haut-uele-wamba-msf-sappuie-sur-les-leaders-communautaires-pour-renforcer-la-lutte",
