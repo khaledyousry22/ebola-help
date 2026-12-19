@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-19T17:40:43.005Z",
+  "updatedAt": "2026-12-19T20:33:02.258Z",
   "items": [
+    {
+      "id": "f85fb3e4071bf105",
+      "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+      "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-19T19:34:05.000Z",
+      "firstSeenAt": "2026-12-19T20:33:02.258Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "ef5984003324ecd5",
       "url": "https://www.dw.com/es/la-onu-extiende-un-a%C3%B1o-m%C3%A1s-la-misi%C3%B3n-de-paz-en-rdc/a-80266779?maca=spa-rss-sp-all-1122-rdf",
