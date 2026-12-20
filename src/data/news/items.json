@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:20:12.501Z",
+  "updatedAt": "2026-12-20T22:52:11.926Z",
   "items": [
     {
       "id": "8fec74d54db5ae16",
@@ -9005,21 +9005,6 @@
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "a3e388d2a3e358a6",
-      "url": "https://www.france24.com/es/video/20260623-kenia-detiene-las-obras-de-un-centro-de-cuarentena-para-el-%C3%A9bola-en-su-territorio",
-      "title": "Kenia detiene las obras de un centro de cuarentena para el ébola en su territorio",
-      "lang": "es",
-      "sourceId": "france24-es-ebola",
-      "sourceName": "France 24",
-      "official": false,
-      "publishedAt": "2026-06-23T20:19:17.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "KE"
       ],
       "alsoReportedBy": []
     }
