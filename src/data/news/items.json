@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-20T08:45:45.233Z",
+  "updatedAt": "2026-12-20T19:20:12.501Z",
   "items": [
+    {
+      "id": "8fec74d54db5ae16",
+      "url": "https://actualite.cd/2026/12/20/rdc-apres-lituri-le-chef-de-loms-beni-pour-evaluer-la-riposte-contre-ebola",
+      "title": "RDC : après l’Ituri, le chef de l’OMS à Beni pour évaluer la riposte contre Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-20T17:58:44.000Z",
+      "firstSeenAt": "2026-12-20T19:20:12.501Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "838140c267c7bf5e",
+      "url": "https://actualite.cd/2026/12/20/ebola-en-rdc-tedros-ghebreyesus-denonce-les-consequences-des-violences-sur-la-riposte",
+      "title": "Ebola en RDC : Tedros Ghebreyesus dénonce les conséquences des violences sur la riposte à Mabalako",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-20T15:11:33.000Z",
+      "firstSeenAt": "2026-12-20T19:20:12.501Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "00ee9f3fe29152be",
       "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
