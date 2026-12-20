@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-20T02:24:32.355Z",
+  "updatedAt": "2026-12-20T08:45:45.233Z",
   "items": [
+    {
+      "id": "00ee9f3fe29152be",
+      "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
+      "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-20T07:27:37.000Z",
+      "firstSeenAt": "2026-12-20T08:45:45.233Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "8fadc848232109ac",
+      "url": "https://insp.cd/sitrep-n218-mve-bdbv-18-12-2026/",
+      "title": "SitRep N°218/MVE-BDBV/18/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-20T05:01:21.000Z",
+      "firstSeenAt": "2026-12-20T08:45:45.233Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "f85fb3e4071bf105",
       "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
