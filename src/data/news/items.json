@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:33:02.258Z",
+  "updatedAt": "2026-12-20T02:24:32.355Z",
   "items": [
     {
       "id": "f85fb3e4071bf105",
@@ -8960,21 +8960,6 @@
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "KE"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "6b8daa9f7d2b120d",
-      "url": "https://www.france24.com/es/video/20260623-crisis-sanitaria-por-brote-de-%C3%A9bola-se-agudiza-en-el-norte-de-rd-congo",
-      "title": "Crisis sanitaria por brote de ébola se agudiza en el norte de RD Congo",
-      "lang": "es",
-      "sourceId": "france24-es-ebola",
-      "sourceName": "France 24",
-      "official": false,
-      "publishedAt": "2026-06-23T00:21:13.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
       ],
       "alsoReportedBy": []
     }
