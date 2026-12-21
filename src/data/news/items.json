@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-20T22:52:11.926Z",
+  "updatedAt": "2026-12-21T08:55:34.788Z",
   "items": [
+    {
+      "id": "095ea19af059b6df",
+      "url": "https://ria.ru/20261221/ebola-2140010419.html",
+      "title": "Число смертей от Эболы в ДР Конго достигло 6,8 тысячи человек",
+      "lang": "ru",
+      "sourceId": "ria",
+      "sourceName": "РИА Новости",
+      "official": false,
+      "publishedAt": "2026-12-21T08:55:34.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e148f098fae836ed",
+      "url": "https://actualite.cd/2026/12/21/ebola-en-rdc-felix-tshisekedi-donne-des-instructions-fermes-au-ministre-de-la-defense",
+      "title": "Ebola en RDC: Félix Tshisekedi donne des instructions fermes au ministre de la Défense pour renforcer la sécurité des équipes engagées dans la riposte",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-21T07:55:36.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "631e0dd2d0b7822c",
+      "url": "http://www.africanews.com/2026/12/21/ebola-treatment-centres-in-dr-congo-face-increasing-violence-workers-warn/",
+      "title": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-21T06:00:48.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "69dca02cedf88762",
+      "url": "https://actualite.cd/2026/12/21/ebola-au-nord-kivu-pres-de-1-000-contacts-haut-risque-ont-fui-apres-les-attaques-de",
+      "title": "Ebola au Nord-Kivu : près de 1 000 contacts à haut risque ont fui après les attaques de novembre à Mabalako , selon l'OMS",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-21T05:28:09.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "d522ec74829630fa",
+      "url": "https://actualite.cd/2026/12/21/rdc-ebola-et-dautres-chocs-pesent-sur-lactivite-economique-tandis-que-la-dette-publique",
+      "title": "RDC : Ebola et d’autres chocs pèsent sur l’activité économique, tandis que la dette publique demeure contenue et le risque de surendettement reste modéré (FMI)",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-21T05:07:34.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e19565767b1aec3d",
+      "url": "https://www.france24.com/es/video/20261221-rd-del-congo-ensaya-dos-nuevas-vacunas-contra-el-%C3%A9bola-ante-el-aumento-de-contagios",
+      "title": "RD del Congo ensaya dos nuevas vacunas contra el ébola ante el aumento de contagios",
+      "lang": "es",
+      "sourceId": "france24-es-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-21T02:49:44.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "8fec74d54db5ae16",
       "url": "https://actualite.cd/2026/12/20/rdc-apres-lituri-le-chef-de-loms-beni-pour-evaluer-la-riposte-contre-ebola",
@@ -238,6 +328,21 @@
       "official": true,
       "publishedAt": "2026-12-18T15:33:11.000Z",
       "firstSeenAt": "2026-12-18T17:55:00.857Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "36b62c9046b2bfb5",
+      "url": "https://www.who.int/ru/news-room/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "title": "Генеральный директор ВОЗ вновь посетил Демократическую Республику Конго, чтобы призвать к установлению мира для борьбы с эболавирусной инфекцией",
+      "lang": "ru",
+      "sourceId": "who-news-ru",
+      "sourceName": "Всемирная организация здравоохранения (ВОЗ)",
+      "official": true,
+      "publishedAt": "2026-12-17T19:21:26.000Z",
+      "firstSeenAt": "2026-12-21T08:55:34.788Z",
       "countries": [
         "CD"
       ],
