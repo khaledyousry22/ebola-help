@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-21T08:55:34.788Z",
+  "updatedAt": "2026-12-21T18:58:20.882Z",
   "items": [
+    {
+      "id": "54c8064019225406",
+      "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
+      "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-21T18:01:24.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD",
+        "LY"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "ac8e691bc1fdbed9",
+      "url": "https://actualite.cd/2026/12/21/ebola-en-rdc-au-terme-de-sa-mission-tedros-ghebreyesus-reitere-son-appel-lonu-pour-des",
+      "title": "Ebola en RDC : au terme de sa mission, Tedros Ghebreyesus réitère son appel à l’ONU pour des trêves humanitaires dans l’Est",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-21T18:01:13.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "952bc8c2eb9e211b",
+      "url": "http://www.africanews.com/2026/12/21/who-chief-warns-dr-congo-armed-violence-makes-ebola-fight-nearly-impossible/",
+      "title": "WHO chief warns DR Congo armed violence makes Ebola fight 'nearly impossible'",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-21T16:07:53.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "46b3906a0583db07",
+      "url": "https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/",
+      "title": "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
+      "lang": "en",
+      "sourceId": "africa-cdc",
+      "sourceName": "Africa CDC",
+      "official": true,
+      "publishedAt": "2026-12-21T13:50:24.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "00acb33e242d4875",
+      "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
+      "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+      "lang": "en",
+      "sourceId": "africa-cdc",
+      "sourceName": "Africa CDC",
+      "official": true,
+      "publishedAt": "2026-12-21T13:42:41.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "16977c6f9e081e41",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-rdc-le-patron-de-l-oms-%C3%A0-l-%C3%A9picentre-de-l-%C3%A9pid%C3%A9mie-d-ebola-sur-les-lieux-d-une-attaque",
+      "title": "RDC : le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-21T11:29:21.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "095ea19af059b6df",
       "url": "https://ria.ru/20261221/ebola-2140010419.html",
@@ -116,6 +207,36 @@
       "official": false,
       "publishedAt": "2026-12-20T15:11:33.000Z",
       "firstSeenAt": "2026-12-20T19:20:12.501Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "0e4541a54718b172",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1160046",
+      "title": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-20T12:00:00.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2bc0bca1252b32e0",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-20T12:00:00.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
       "countries": [
         "CD"
       ],
@@ -358,6 +479,21 @@
       "official": true,
       "publishedAt": "2026-12-17T19:21:26.000Z",
       "firstSeenAt": "2026-12-18T17:55:00.857Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "78986895b60aa498",
+      "url": "https://www.who.int/zh/news-room/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "title": "世卫组织总干事重返刚果民主共和国，强调和平对于支持抗击埃博拉疫情至关重要",
+      "lang": "zh",
+      "sourceId": "who-news-zh",
+      "sourceName": "世界卫生组织",
+      "official": true,
+      "publishedAt": "2026-12-17T19:21:26.000Z",
+      "firstSeenAt": "2026-12-21T18:58:20.882Z",
       "countries": [
         "CD"
       ],
@@ -9077,36 +9213,6 @@
       "sourceName": "France 24",
       "official": false,
       "publishedAt": "2026-06-24T19:01:22.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "8694c765d82bf6bb",
-      "url": "https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20260624-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2%D1%8B%D1%8F%D0%B2%D0%B8%D0%BB%D0%B8-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9-%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D1%8D%D0%B1%D0%BE%D0%BB%D0%BE%D0%B9-%D1%83-%D0%B2%D1%80%D0%B0%D1%87%D0%B0-%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D0%B2%D1%88%D0%B5%D0%B3%D0%BE%D1%81%D1%8F-%D0%B8%D0%B7-%D0%B4%D1%80-%D0%BA%D0%BE%D0%BD%D0%B3%D0%BE",
-      "title": "Во Франции выявили случай заболевания Эболой — у врача, вернувшегося из ДР Конго",
-      "lang": "ru",
-      "sourceId": "rfi-ru-ebola",
-      "sourceName": "RFI",
-      "official": false,
-      "publishedAt": "2026-06-24T15:33:16.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "7078066103cd3f23",
-      "url": "https://www.rfi.fr/es/francia/20260624-francia-detectado-un-primer-caso-de-%C3%A9bola-en-un-m%C3%A9dico-que-regresaba-de-rdc",
-      "title": "Francia: detectado un primer caso de ébola en un médico que regresaba de RDC",
-      "lang": "es",
-      "sourceId": "rfi-es-ebola",
-      "sourceName": "RFI",
-      "official": false,
-      "publishedAt": "2026-06-24T10:53:36.000Z",
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "CD"
