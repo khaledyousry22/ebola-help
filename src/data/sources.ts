@@ -280,12 +280,12 @@ export const SOURCES = {
     publisher: 'drcMoh',
     versions: {
       fr: {
-        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°218 (18 décembre 2026)',
-        url: 'https://insp.cd/sitrep-n218-mve-bdbv-18-12-2026/',
+        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°219 (19 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n219-mve-bdbv-19-12-2026/',
       },
     },
-    published: '2026-12-19',
-    checked: '2026-12-20',
+    published: '2026-12-20',
+    checked: '2026-12-21',
   },
   drcSitrep201: {
     publisher: 'drcMoh',
@@ -422,8 +422,8 @@ export const SOURCES = {
         url: 'https://www.cdc.gov/ebola/situation-summary/index.html',
       },
     },
-    published: '2026-12-17',
-    checked: '2026-12-19',
+    published: '2026-12-19',
+    checked: '2026-12-21',
   },
 } as const satisfies Record<string, Source>;
 
