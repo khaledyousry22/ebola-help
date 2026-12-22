@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-21T18:58:20.882Z",
+  "updatedAt": "2026-12-22T01:26:27.510Z",
   "items": [
+    {
+      "id": "5e147613b1bd4f11",
+      "url": "https://actualite.cd/2026/12/21/ituri-le-directeur-general-de-loms-inaugure-un-nouveau-site-de-letude-tumaini-contre",
+      "title": "Ituri : le directeur général de l’OMS inaugure un nouveau site de l’étude TUMAINI contre Ebola à Rwampara",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-21T19:38:00.000Z",
+      "firstSeenAt": "2026-12-22T01:26:27.510Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "54c8064019225406",
       "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
@@ -479,6 +494,21 @@
       "official": true,
       "publishedAt": "2026-12-17T19:21:26.000Z",
       "firstSeenAt": "2026-12-18T17:55:00.857Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "712dce73900d404f",
+      "url": "https://www.who.int/es/news-room/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "title": "En una nueva visita a la República Democrática del Congo, el Director General de la OMS insiste en que la paz es fundamental para combatir el ébola",
+      "lang": "es",
+      "sourceId": "who-news-es",
+      "sourceName": "Organización Mundial de la Salud (OMS)",
+      "official": true,
+      "publishedAt": "2026-12-17T19:21:26.000Z",
+      "firstSeenAt": "2026-12-22T01:26:27.510Z",
       "countries": [
         "CD"
       ],
@@ -9198,21 +9228,6 @@
       "sourceName": "France 24",
       "official": false,
       "publishedAt": "2026-06-26T20:57:33.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "1fd1177237e15a38",
-      "url": "https://www.france24.com/es/salud/20260624-francia-detecta-su-primer-caso-de-%C3%A9bola-en-un-m%C3%A9dico-que-visit%C3%B3-la-rep%C3%BAblica-democr%C3%A1tica-del-congo",
-      "title": "Francia detecta su primer caso de ébola en un médico que visitó la República Democrática del Congo",
-      "lang": "es",
-      "sourceId": "france24-es-ebola",
-      "sourceName": "France 24",
-      "official": false,
-      "publishedAt": "2026-06-24T19:01:22.000Z",
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "CD"
