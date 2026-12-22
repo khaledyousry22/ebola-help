@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-22T15:53:11.749Z",
+  "updatedAt": "2026-12-22T21:28:31.137Z",
   "items": [
+    {
+      "id": "8f44f66616e7707f",
+      "url": "https://insp.cd/sitrep-n221-mve-bdbv-21-12-2026/",
+      "title": "SitRep N°221/MVE-BDBV/21/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-22T20:09:08.000Z",
+      "firstSeenAt": "2026-12-22T21:28:31.137Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2495b2caba4977a1",
+      "url": "https://insp.cd/sitrep-n220-mve-bdbv-20-12-2026/",
+      "title": "SitRep N°220/MVE-BDBV/20/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-22T20:00:22.000Z",
+      "firstSeenAt": "2026-12-22T21:28:31.137Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e6c02a665491bcd8",
+      "url": "https://actualite.cd/2026/12/22/rdc-la-deputee-cathy-sakombi-moleka-plaide-pour-une-treve-de-noel-face-ebola",
+      "title": "RDC : la députée Cathy Sakombi Moleka plaide pour une trêve de Noël face à Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-22T15:54:01.000Z",
+      "firstSeenAt": "2026-12-22T21:28:31.137Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "a9e445340e14e07e",
       "url": "https://tass.ru/obschestvo/28443445",
@@ -132,6 +177,21 @@
       "official": true,
       "publishedAt": "2026-12-21T13:14:10.000Z",
       "firstSeenAt": "2026-12-22T07:58:38.286Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "41b0256c01dcb8f7",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542321",
+      "title": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-22T21:28:31.137Z",
       "countries": [
         "CD"
       ],
