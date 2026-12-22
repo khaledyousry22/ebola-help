@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-22T07:58:38.286Z",
+  "updatedAt": "2026-12-22T15:53:11.749Z",
   "items": [
+    {
+      "id": "a9e445340e14e07e",
+      "url": "https://tass.ru/obschestvo/28443445",
+      "title": "Глава ВОЗ призвал отменить ограничения на поездки в Уганду из-за Эболы",
+      "lang": "ru",
+      "sourceId": "tass",
+      "sourceName": "ТАСС",
+      "official": false,
+      "publishedAt": "2026-12-22T15:03:44.000Z",
+      "firstSeenAt": "2026-12-22T15:53:11.749Z",
+      "countries": [
+        "UG"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "e0e2dda63553e271",
       "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
