@@ -29,9 +29,12 @@ import { DRC_FEED_URL, findLatestReport, parseDrcReport, pdfText, type DrcReport
 import { planAll, type CombinedPlan } from './lib/plan';
 import type { Reading } from './lib/reading';
 import { updateSourceDates, updateSourceVersion } from './lib/sources-file';
+import { withHeadline } from './lib/history';
 
 export const OUTBREAK_PATH = 'src/data/outbreak.json';
 export const SOURCES_PATH = 'src/data/sources.ts';
+/** Every total the site has published, for the week-by-week page (/figures/). */
+export const HISTORY_PATH = 'src/data/figures-history.json';
 
 /**
  * The ministry publishes a report every day and the CDC every few days. If
@@ -174,6 +177,7 @@ async function main(): Promise<number> {
   const changed = combined?.data !== undefined;
   if (changed && !dry) {
     writeFileSync(OUTBREAK_PATH, JSON.stringify(combined!.data, null, 2) + '\n');
+    writeFileSync(HISTORY_PATH, withHeadline(readFileSync(HISTORY_PATH, 'utf8'), combined!.data));
     // The source under a figure must not look older than the figure itself,
     // and must link to the report the figure was read from.
     let sources = readFileSync(SOURCES_PATH, 'utf8');

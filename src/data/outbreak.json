@@ -2,7 +2,7 @@
   "$comment": "Current outbreak situation shown in the banner on every page. Every figure needs an official source (see src/data/sources.ts) and the date the figure refers to. Update the numbers, asOf and source together.",
   "virus": "bundibugyo",
   "declared": "2026-05-15",
-  "lastReviewed": "2026-11-29",
+  "lastReviewed": "2026-12-22",
   "headline": {
     "country": "CD",
     "confirmedCases": 13637,
@@ -10,7 +10,7 @@
     "asOf": "2026-12-19",
     "source": "drcSitrep"
   },
-  "moreInformation": "whoDon630",
+  "moreInformation": "whoDon636",
   "countries": [
     {
       "iso": "CD",

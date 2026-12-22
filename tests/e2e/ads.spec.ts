@@ -2,9 +2,12 @@ import { expect, test, type Page } from './fixtures';
 import { getMessages } from '../../src/i18n';
 
 const CLIENT = 'ca-pub-6667226078449577';
-const ALLOWED = ['/en/', '/en/news/', '/en/news/other-languages/', '/en/map/', '/ar/map/'];
+const ALLOWED = ['/en/', '/en/updates/', '/fr/updates/2026-12-04/', '/en/figures/', '/en/map/', '/ar/map/'];
 const NEVER = [
   '/',
+  // Headlines that link to other websites, not our own content.
+  '/en/news/',
+  '/en/news/other-languages/',
   '/en/help/',
   '/en/countries/cd/',
   '/en/health/',
@@ -53,7 +56,7 @@ for (const path of NEVER) {
 
 test('the ad script is not loaded before the reader scrolls near the ad', async ({ page }) => {
   const requested = await watchAdScript(page, 'empty');
-  await page.goto('/en/news/');
+  await page.goto('/en/');
   await page.waitForTimeout(2500);
   expect(requested).toEqual([]);
 
@@ -66,7 +69,7 @@ test('the ad script is not loaded before the reader scrolls near the ad', async 
 
 test('no empty ad box when the ad script is blocked', async ({ page }) => {
   const requested = await watchAdScript(page, 'blocked');
-  await page.goto('/en/news/');
+  await page.goto('/en/updates/');
   await page.locator('[data-ad-zone]').scrollIntoViewIfNeeded();
   await expect.poll(() => requested.length).toBeGreaterThan(0);
   await expect(page.locator('[data-ad]')).toBeHidden();
@@ -87,7 +90,7 @@ test('no ads at all when the browser asks to save data', async ({ page }) => {
   await page.addInitScript(() => {
     Object.defineProperty(navigator, 'connection', { value: { saveData: true, effectiveType: '4g' } });
   });
-  await page.goto('/en/news/');
+  await page.goto('/en/updates/');
   await page.waitForTimeout(1500);
   await page.locator('[data-ad-zone]').scrollIntoViewIfNeeded();
   await page.waitForTimeout(1500);

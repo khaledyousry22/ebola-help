@@ -133,9 +133,17 @@ plain language.
 - Map: SVG built at build time from world-atlas (Natural Earth) with d3-geo
   (`src/lib/africa-map.ts`); statuses and figures from `outbreak.json`.
   No map library is sent to visitors.
+- Figures page (`/figures/`): the outbreak week by week, worked out by
+  `src/lib/figures.ts` from `src/data/figures-history.json` (official totals,
+  one line per date; the figures job adds each new one). The home page shows
+  the last six weeks (`WeeklyBars`). Averages use the real number of days
+  between published totals; nothing is estimated.
 - Ads (Google AdSense, `ADS` in `src/config.ts`): only via `<AdSlot>` on the
-  home, news, other-languages news and map pages. Never on health, help,
-  country, About or picker pages (browser tests enforce this). `AdLoader`
+  home, situation update, figures and map pages. Never on health, help,
+  country, About or picker pages, and not on the news lists (headlines linking
+  to other sites: AdSense refused the site for "low value content" in December
+  2026, and does not want ads where the content is not ours). Browser tests
+  enforce this. `AdLoader`
   loads Google's script after page load, near the slot, and never on
   Save-Data or 2G. About page carries Google's required privacy disclosures.
 - Ezoic (`EZOIC` in `src/config.ts`, Incubator application from Dec 2026):

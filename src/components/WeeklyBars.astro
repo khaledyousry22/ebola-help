@@ -1,0 +1,30 @@
+---
+/** New cases a day for each week, as labelled bars (oldest first). Plain HTML: no script, and it mirrors in Arabic. */
+import { format, formatDate, formatNumber, getMessages, type Locale } from '../i18n';
+import type { Period } from '../lib/figures';
+
+interface Props {
+  locale: Locale;
+  /** Newest first, as weeklyPeriods() returns them. */
+  periods: readonly Period[];
+}
+const { locale, periods } = Astro.props;
+const m = getMessages(locale);
+const max = Math.max(...periods.map((p) => p.perDay));
+const rows = [...periods].reverse();
+---
+<ul class="space-y-3" data-weekly-bars>
+  {
+    rows.map((p, i) => (
+      <li class="grid gap-x-4 gap-y-1 sm:grid-cols-[17rem_minmax(0,1fr)] sm:items-center">
+        <span class="text-sm text-muted">{format(m.figures.periodRange, { from: formatDate(locale, p.from), to: formatDate(locale, p.to) })}</span>
+        <span class="flex items-center gap-3">
+          <span class="min-w-0 flex-1" aria-hidden="true">
+            <span class:list={['block h-5 rounded-sm', i === rows.length - 1 ? 'bg-teal-700' : 'bg-brand-800/40']} style={`inline-size:${((p.perDay / max) * 100).toFixed(1)}%`} />
+          </span>
+          <strong class="w-10 text-end tabular-nums">{formatNumber(locale, p.perDay)}</strong>
+        </span>
+      </li>
+    ))
+  }
+</ul>

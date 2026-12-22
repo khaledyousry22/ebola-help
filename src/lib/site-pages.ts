@@ -3,6 +3,7 @@ import { localePath, type Locale } from '../i18n';
 import { COUNTRY_PAGES, countryPath } from './country-pages';
 import { getHealthPages, splitHealthId } from './health';
 import { getUpdates, isoDay, lastChange, updatePath } from './updates';
+import { HISTORY } from './figures';
 import { getInfoPage, INFO_PAGES } from './info';
 
 export { NOINDEX_PAGES } from './indexing';
@@ -26,6 +27,7 @@ export async function localePages(locale: Locale): Promise<SitePage[]> {
     { path: '/' },
     { path: '/updates/', lastmod: updates[0] && isoDay(updates[0].data.date) },
     ...updates.map((entry) => ({ path: updatePath(entry), lastmod: lastChange(entry.data.date, entry.data.corrections) })),
+    { path: '/figures/', lastmod: HISTORY.at(-1)!.asOf },
     { path: '/map/' },
     { path: '/help/' },
     ...COUNTRY_PAGES.map((iso) => ({ path: countryPath(iso) })),

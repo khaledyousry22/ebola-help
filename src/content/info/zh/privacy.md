@@ -1,7 +1,7 @@
 ---
 title: 隐私政策
 description: "Ebola.help 及其使用的服务（Google AdSense、Ezoic、Cloudflare）收集哪些信息、哪些内容保存在您的设备上，以及您可以做出的选择。"
-updated: 2026-12-05
+updated: 2026-12-22
 ---
 
 ## 概要
@@ -22,7 +22,7 @@ Ebola.help 由 Ebola.help 团队运营。您可以发送电子邮件至 [wrongnu
 
 ## 广告（Google AdSense 和 Ezoic）
 
-首页、新闻页面和地图会显示 Google AdSense 广告。健康建议页面和求助热线页面从不显示广告。
+首页、疫情形势更新、疫情数据页面和地图会显示 Google AdSense 广告。健康建议页面和求助热线页面从不显示广告。
 
 Google 和其他广告公司使用 Cookie 展示广告，这些广告可能基于您以前访问本网站和其他网站的情况。Google 说明了[它如何使用来自使用其服务的网站的信息](https://policies.google.com/technologies/partner-sites)。
 

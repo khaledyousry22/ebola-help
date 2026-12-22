@@ -1,0 +1,83 @@
+---
+import AdSlot from '../../../components/AdSlot.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import SourceList from '../../../components/SourceList.astro';
+import WeeklyBars from '../../../components/WeeklyBars.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { format, formatDate, formatNumber, getMessages, LOCALE_CODES, localePath, type Locale } from '../../../i18n';
+import { HISTORY, weeklyPeriods } from '../../../lib/figures';
+
+export function getStaticPaths() {
+  return LOCALE_CODES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const m = getMessages(locale);
+const n = (value: number) => formatNumber(locale, value);
+const d = (iso: string) => formatDate(locale, iso);
+const periods = weeklyPeriods();
+const [latest, previous] = periods as [(typeof periods)[number], (typeof periods)[number]];
+const perDay = periods.map((p) => p.perDay);
+const share = n(Math.round((latest.totalDeaths / latest.totalCases) * 100));
+const columns = [m.figures.period, m.figures.newCases, m.figures.perDay, m.figures.newDeaths, m.figures.totalCases, m.figures.totalDeaths];
+---
+<BaseLayout locale={locale} title={m.figures.metaTitle} description={m.figures.description} ads>
+  <div slot="intro" class="prose-page">
+    <Breadcrumbs locale={locale} items={[{ label: m.nav.home, href: localePath(locale) }, { label: m.figures.title }]} />
+    <h1 class="page-title">{m.figures.title}</h1>
+    <p class="page-lead">{m.figures.intro}</p>
+  </div>
+
+  <section aria-labelledby="latest-title" class="card max-w-[52rem] p-5 sm:p-7" data-figures-latest>
+    <h2 id="latest-title" class="section-title">{m.figures.latestTitle}</h2>
+    <p class="mt-3">
+      {format(m.figures.latest, { from: d(latest.from), to: d(latest.to), cases: n(latest.newCases), deaths: n(latest.newDeaths), perDay: n(latest.perDay), previous: n(previous.perDay) })}
+    </p>
+    <p class="mt-3">{format(m.figures.range, { date: d(periods.at(-1)!.from), low: n(Math.min(...perDay)), high: n(Math.max(...perDay)) })}</p>
+    <h3 class="mt-7 font-bold">{m.figures.chartTitle}</h3>
+    <div class="mt-4"><WeeklyBars locale={locale} periods={periods} /></div>
+  </section>
+
+  <section aria-labelledby="table-title" class="mt-10">
+    <h2 id="table-title" class="section-title">{m.figures.tableTitle}</h2>
+    <div class="card mt-4 max-w-[60rem] overflow-x-auto" tabindex="0" role="region" aria-labelledby="table-title">
+      <table class="w-full min-w-[44rem] border-collapse text-start" data-figures-table>
+        <thead>
+          <tr class="border-b border-line bg-surface text-sm text-muted">
+            {columns.map((c, i) => <th scope="col" class:list={['px-4 py-3 font-semibold', i === 0 ? 'text-start' : 'text-end']}>{c}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {
+            periods.map((p) => (
+              <tr class="border-b border-line last:border-b-0">
+                <th scope="row" class="px-4 py-3 text-start text-sm font-semibold">{format(m.figures.periodRange, { from: d(p.from), to: d(p.to) })}</th>
+                {[p.newCases, p.perDay, p.newDeaths, p.totalCases, p.totalDeaths].map((value) => <td class="px-4 py-3 text-end tabular-nums">{n(value)}</td>)}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="read-title" class="prose-page mt-10 max-w-[46rem]">
+    <h2 id="read-title" class="section-title">{m.figures.readTitle}</h2>
+    <ul class="check-list mt-4">
+      <li>{m.figures.readCount}</li>
+      <li>{m.figures.readWeekly}</li>
+      <li>{format(m.figures.readDeaths, { share })}</li>
+      <li>{m.figures.readMissing}</li>
+    </ul>
+    <h2 class="section-title mt-10">{m.figures.methodTitle}</h2>
+    <p class="mt-3">{format(m.figures.method, { date: d(HISTORY[0]!.asOf) })}</p>
+    <p class="mt-5 flex flex-wrap gap-3">
+      <a href={localePath(locale, '/updates/')} class="btn btn-outline">{m.updates.all}<Icon name="arrow-right" size={18} flip /></a>
+      <a href={localePath(locale, '/map/')} class="btn btn-outline">{m.map.title}<Icon name="arrow-right" size={18} flip /></a>
+    </p>
+    <SourceList locale={locale} ids={['drcSitrep', 'cdcSituation']} />
+  </section>
+
+  <AdSlot locale={locale} />
+</BaseLayout>

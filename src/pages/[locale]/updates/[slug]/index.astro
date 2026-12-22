@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import AdSlot from '../../../../components/AdSlot.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import CitedText from '../../../../components/CitedText.astro';
 import PageCorrections from '../../../../components/PageCorrections.astro';
@@ -37,6 +38,7 @@ const published = isoDay(entry.data.date);
   locale={locale}
   title={format(m.updates.pageMetaTitle, { date: formatDate(locale, published) })}
   description={entry.data.description}
+  ads
 >
   <div slot="intro" class="prose-page">
     <Breadcrumbs
@@ -92,6 +94,8 @@ const published = isoDay(entry.data.date);
       </div>
     </aside>
   </div>
+
+  <AdSlot locale={locale} />
   <JsonLd
     data={article({
       type: 'Article',

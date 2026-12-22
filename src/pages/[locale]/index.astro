@@ -5,12 +5,14 @@ import Icon from '../../components/Icon.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import LatestUpdate from '../../components/LatestUpdate.astro';
 import NewsCard from '../../components/NewsCard.astro';
+import WeeklyBars from '../../components/WeeklyBars.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { mediaCoverage, officialUpdates } from '../../data/news';
 import { SITE_URL } from '../../config';
 import { format, formatDate, formatNumber, getMessages, LOCALE_CODES, LOCALES, localePath, type Locale } from '../../i18n';
 import { countryName } from '../../i18n/countries';
 import { OUTBREAK, OUTBREAK_YEAR } from '../../data/outbreak';
+import { weeklyPeriods } from '../../lib/figures';
 import type { IconName } from '../../lib/icons';
 import { organization, ORGANIZATION_ID } from '../../lib/structured-data';
 
@@ -75,6 +77,14 @@ const sections: { title: string; text: string; href: string; icon: IconName }[] 
   </section>
 
   <LatestUpdate locale={locale} />
+
+  <section aria-labelledby="figures-title" class="card mt-12 p-5 sm:p-7" data-home-figures>
+    <h2 id="figures-title" class="section-title">{m.figures.chartTitle}</h2>
+    <div class="mt-5 max-w-[52rem]"><WeeklyBars locale={locale} periods={weeklyPeriods().slice(0, 6)} /></div>
+    <p class="mt-5">
+      <a href={localePath(locale, '/figures/')} class="btn btn-outline">{m.figures.link}<Icon name="arrow-right" size={18} flip /></a>
+    </p>
+  </section>
 
   <div class="mt-12 grid gap-x-8 gap-y-10 lg:grid-cols-2" data-home-news>
     <section aria-labelledby="latest-official-title">

@@ -30,8 +30,10 @@ export const BUILD_TIME = new Date();
 
 /**
  * Google AdSense. Ads appear only where an <AdSlot> is placed: the home
- * page, the news pages and the map. Never on health advice, helplines,
- * country pages, About or the language picker.
+ * page, the situation updates, the figures page and the map. Never on health
+ * advice, helplines, country pages, About or the language picker, and not on
+ * the news lists: they are headlines linking to other websites, and Google
+ * does not want ads on pages without the publisher's own content.
  * Set enabled to false to remove every ad from the site.
  */
 export const ADS = {
@@ -43,7 +45,7 @@ export const ADS = {
 /**
  * Ezoic (ezoic.com), applying through its Incubator Program for smaller sites.
  * Ezoic's consent window and scripts load at the top of the <head> of the
- * pages that carry an ad slot (home, news, map) and nowhere else, as Ezoic
+ * pages that carry an ad slot (home, updates, figures, map) and nowhere else, as Ezoic
  * requires (never delayed). Ezoic shows no ads of its own yet: AdSense keeps
  * filling the ad slots until Ezoic accepts the site. Ezoic's consent window
  * is certified by Google, so AdSense uses the same consent answers.

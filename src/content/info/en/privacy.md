@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: What information Ebola.help and the services it uses (Google AdSense, Ezoic, Cloudflare) collect, what is stored on your device, and your choices.
-updated: 2026-12-05
+updated: 2026-12-22
 ---
 
 ## In short
@@ -22,7 +22,7 @@ You can delete all of this at any time by clearing your browser's data for ebola
 
 ## Advertising (Google AdSense and Ezoic)
 
-The home page, the news pages and the map show ads from Google AdSense. Pages with health advice and helplines never show ads.
+The home page, the situation updates, the outbreak figures page and the map show ads from Google AdSense. Pages with health advice and helplines never show ads.
 
 Google and other advertising companies use cookies to show ads. These ads may be based on your previous visits to this website and to other websites. Google explains [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 

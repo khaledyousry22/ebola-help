@@ -1,7 +1,7 @@
 ---
 title: Política editorial
 description: "Quién gestiona Ebola.help, qué fuentes oficiales utiliza, con qué frecuencia se actualizan las cifras, cómo se redactan y comprueban las páginas, y cómo se corrigen los errores."
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 
 ## Quiénes somos
@@ -54,7 +54,7 @@ Comprobamos cada aviso con las fuentes oficiales y corregimos los errores lo ant
 
 ## Publicidad e independencia
 
-Para cubrir sus gastos, el sitio muestra anuncios de Google AdSense en la página de inicio, las páginas de noticias y el mapa. Las páginas con consejos de salud y líneas de ayuda nunca muestran anuncios. Google elige los anuncios automáticamente. Los anunciantes no influyen en lo que publicamos, y los anuncios no son recomendaciones. Pedimos a Google que no muestre anuncios de medicamentos, drogas ni suplementos. Los lectores también pueden apoyar el sitio en [Patreon](https://www.patreon.com/c/ebolahelp/membership); quienes nos apoyan no influyen en lo que publicamos.
+Para cubrir sus gastos, el sitio muestra anuncios de Google AdSense en la página de inicio, los informes de situación, la página del brote en cifras y el mapa. Las páginas con consejos de salud y líneas de ayuda nunca muestran anuncios. Google elige los anuncios automáticamente. Los anunciantes no influyen en lo que publicamos, y los anuncios no son recomendaciones. Pedimos a Google que no muestre anuncios de medicamentos, drogas ni suplementos. Los lectores también pueden apoyar el sitio en [Patreon](https://www.patreon.com/c/ebolahelp/membership); quienes nos apoyan no influyen en lo que publicamos.
 
 ## No es consejo médico
 

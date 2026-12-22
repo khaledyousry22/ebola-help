@@ -1,4 +1,5 @@
 ---
+import AdSlot from '../../../components/AdSlot.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import Icon from '../../../components/Icon.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
@@ -13,11 +14,12 @@ const locale = Astro.params.locale as Locale;
 const m = getMessages(locale);
 const updates = await getUpdates(locale);
 ---
-<BaseLayout locale={locale} title={m.updates.metaTitle} description={m.updates.description}>
+<BaseLayout locale={locale} title={m.updates.metaTitle} description={m.updates.description} ads>
   <div slot="intro" class="prose-page">
     <Breadcrumbs locale={locale} items={[{ label: m.nav.home, href: localePath(locale) }, { label: m.updates.title }]} />
     <h1 class="page-title">{m.updates.title}</h1>
     <p class="page-lead">{m.updates.intro}</p>
+    <p class="mt-4"><a href={localePath(locale, '/figures/')} class="btn btn-outline">{m.figures.link}<Icon name="arrow-right" size={18} flip /></a></p>
   </div>
 
   <ol class="max-w-[48rem] space-y-4" data-updates-list>
@@ -40,4 +42,6 @@ const updates = await getUpdates(locale);
       ))
     }
   </ol>
+
+  <AdSlot locale={locale} />
 </BaseLayout>

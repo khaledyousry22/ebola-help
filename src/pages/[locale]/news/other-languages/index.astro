@@ -1,5 +1,4 @@
 ---
-import AdSlot from '../../../../components/AdSlot.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import NewsCard from '../../../../components/NewsCard.astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
@@ -15,7 +14,7 @@ const locale = Astro.params.locale as Locale;
 const m = getMessages(locale);
 const groups = otherLanguageNews(locale).map((group) => ({ ...group, items: group.items.slice(0, 15) }));
 ---
-<BaseLayout locale={locale} title={m.news.otherLanguages} description={m.news.otherLanguagesDescription} noindex ads>
+<BaseLayout locale={locale} title={m.news.otherLanguages} description={m.news.otherLanguagesDescription} noindex>
   <div slot="intro" class="prose-page">
     <Breadcrumbs
       locale={locale}
@@ -60,6 +59,5 @@ const groups = otherLanguageNews(locale).map((group) => ({ ...group, items: grou
     ))
   }
 
-  <AdSlot locale={locale} />
   <p class="note max-w-[44rem]">{m.news.policy}</p>
 </BaseLayout>

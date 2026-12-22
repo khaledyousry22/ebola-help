@@ -4,7 +4,7 @@ import { expect, test } from './fixtures';
 import { getMessages, LOCALE_CODES, LOCALES } from '../../src/i18n';
 import { PATREON_URL, SOCIAL_LINKS } from '../../src/config';
 
-const PAGES = ['/', '/news/', '/updates/', '/updates/2026-11-06/', '/map/', '/help/', '/health/', '/about/', '/editorial-policy/', '/privacy/', '/contact/', '/offline/'];
+const PAGES = ['/', '/news/', '/updates/', '/updates/2026-11-06/', '/figures/', '/map/', '/help/', '/health/', '/about/', '/editorial-policy/', '/privacy/', '/contact/', '/offline/'];
 
 test.describe('language picker', () => {
   test('shows all six languages by their native names', async ({ page }) => {

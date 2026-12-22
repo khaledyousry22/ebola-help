@@ -1,7 +1,7 @@
 ---
 title: Editorial policy
 description: "Who runs Ebola.help, which official sources it uses, how often figures are updated, how pages are written and checked, and how errors are corrected."
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 
 ## Who we are
@@ -54,7 +54,7 @@ We check every report against official sources and correct mistakes as quickly a
 
 ## Advertising and independence
 
-To cover its costs, the site shows ads from Google AdSense on the home page, the news pages and the map. Pages with health advice and helplines never show ads. Ads are chosen automatically by Google. Advertisers have no influence on what we publish, and ads are not recommendations. We ask Google not to show ads for medicines, drugs or supplements. Readers can also support the site on [Patreon](https://www.patreon.com/c/ebolahelp/membership); supporters have no influence on what we publish.
+To cover its costs, the site shows ads from Google AdSense on the home page, the situation updates, the outbreak figures page and the map. Pages with health advice and helplines never show ads. Ads are chosen automatically by Google. Advertisers have no influence on what we publish, and ads are not recommendations. We ask Google not to show ads for medicines, drugs or supplements. Readers can also support the site on [Patreon](https://www.patreon.com/c/ebolahelp/membership); supporters have no influence on what we publish.
 
 ## Not medical advice
 

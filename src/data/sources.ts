@@ -262,6 +262,17 @@ export const SOURCES = {
     published: '2026-11-27',
     checked: '2026-12-04',
   },
+  whoDon636: {
+    publisher: 'who',
+    versions: {
+      en: {
+        title: 'Disease Outbreak News: Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo (2026-DON636)',
+        url: 'https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636',
+      },
+    },
+    published: '2026-12-18',
+    checked: '2026-12-22',
+  },
   whoDon630: {
     publisher: 'who',
     versions: {
@@ -286,6 +297,39 @@ export const SOURCES = {
     },
     published: '2026-12-20',
     checked: '2026-12-21',
+  },
+  drcSitrep219: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°219 (19 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n219-mve-bdbv-19-12-2026/',
+      },
+    },
+    published: '2026-12-20',
+    checked: '2026-12-22',
+  },
+  drcSitrep217: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°217 (17 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n217-mve-bdbv-17-12-2026/',
+      },
+    },
+    published: '2026-12-18',
+    checked: '2026-12-22',
+  },
+  drcSitrep215: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°215 (15 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n215-mve-bdbv-15-12-2026/',
+      },
+    },
+    published: '2026-12-16',
+    checked: '2026-12-22',
   },
   drcSitrep201: {
     publisher: 'drcMoh',

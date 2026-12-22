@@ -1,5 +1,4 @@
 ---
-import AdSlot from '../../../components/AdSlot.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import Icon from '../../../components/Icon.astro';
 import NewsCard from '../../../components/NewsCard.astro';
@@ -17,7 +16,7 @@ const official = officialUpdates(locale).slice(0, 20);
 const media = mediaCoverage(locale).slice(0, 30);
 const otherCount = otherLanguageNews(locale).reduce((sum, group) => sum + group.items.length, 0);
 ---
-<BaseLayout locale={locale} title={m.news.metaTitle} description={m.news.description} noindex ads>
+<BaseLayout locale={locale} title={m.news.metaTitle} description={m.news.description} noindex>
   <div slot="intro" class="prose-page">
     <Breadcrumbs locale={locale} items={[{ label: m.nav.home, href: localePath(locale) }, { label: m.news.title }]} />
     <h1 class="page-title">{m.news.title}</h1>
@@ -50,7 +49,6 @@ const otherCount = otherLanguageNews(locale).reduce((sum, group) => sum + group.
     </section>
   </div>
 
-  <AdSlot locale={locale} />
   {
     otherCount > 0 && (
       <p class="mt-10">
