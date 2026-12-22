@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-22T01:26:27.510Z",
+  "updatedAt": "2026-12-22T07:58:38.286Z",
   "items": [
+    {
+      "id": "e0e2dda63553e271",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
+      "title": "On the front line of DR Congo's Ebola crisis",
+      "lang": "en",
+      "sourceId": "bbc-africa",
+      "sourceName": "BBC News",
+      "official": false,
+      "publishedAt": "2026-12-22T07:35:32.000Z",
+      "firstSeenAt": "2026-12-22T07:58:38.286Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "5e147613b1bd4f11",
       "url": "https://actualite.cd/2026/12/21/ituri-le-directeur-general-de-loms-inaugure-un-nouveau-site-de-letude-tumaini-contre",
@@ -89,6 +104,37 @@
       "firstSeenAt": "2026-12-21T18:58:20.882Z",
       "countries": [
         "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "5b1de266572c01be",
+      "url": "https://insp.cd/sitrep-n219-mve-bdbv-19-12-2026/",
+      "title": "SitRep N°219/MVE-BDBV/19/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-21T13:14:10.000Z",
+      "firstSeenAt": "2026-12-22T07:58:38.286Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6e2a8ff9933b0f33",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143392",
+      "title": "谭德塞呼吁刚果（金）东部停火遏制埃博拉疫情",
+      "lang": "zh",
+      "sourceId": "un-news-zh",
+      "sourceName": "联合国新闻",
+      "official": false,
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-22T07:58:38.286Z",
+      "countries": [
+        "CD",
+        "UG"
       ],
       "alsoReportedBy": []
     },
