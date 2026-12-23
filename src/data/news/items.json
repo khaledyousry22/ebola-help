@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-23T15:48:20.730Z",
+  "updatedAt": "2026-12-23T21:20:02.447Z",
   "items": [
+    {
+      "id": "3f3f9629da188ed0",
+      "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
+      "title": "Kenya declared Ebola-free after 42 days with no new infections",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-23T16:48:59.000Z",
+      "firstSeenAt": "2026-12-23T21:20:02.447Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "eb6efbf759d602b1",
       "url": "https://actualite.cd/2026/12/23/butembo-certains-habitants-considerent-les-centres-de-traitement-debola-comme-des-lieux",
@@ -101,6 +116,22 @@
       "official": false,
       "publishedAt": "2026-12-23T12:00:00.000Z",
       "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "CD",
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "978ab6dbe995ad4d",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542329",
+      "title": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T21:20:02.447Z",
       "countries": [
         "CD",
         "KE"
@@ -9579,21 +9610,6 @@
       "countries": [
         "CD",
         "UG"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "7ec83dbdbb3b1f54",
-      "url": "https://www.france24.com/es/%C3%A1frica/20260626-a-m%C3%A1s-de-un-mes-del-brote-de-%C3%A9bola-en-la-rdc-los-m%C3%A9dicos-advierten-que-la-epidemia-va-a-durar",
-      "title": "A más de un mes del brote de ébola en la RDC, los médicos advierten que \"la epidemia va a durar\"",
-      "lang": "es",
-      "sourceId": "france24-es-ebola",
-      "sourceName": "France 24",
-      "official": false,
-      "publishedAt": "2026-06-26T20:57:33.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD"
       ],
       "alsoReportedBy": []
     }
