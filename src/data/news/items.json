@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026-12-23T07:54:51.023Z",
+  "updatedAt": "2026-12-23T15:48:20.730Z",
   "items": [
+    {
+      "id": "eb6efbf759d602b1",
+      "url": "https://actualite.cd/2026/12/23/butembo-certains-habitants-considerent-les-centres-de-traitement-debola-comme-des-lieux",
+      "title": "A Butembo, certains habitants considèrent les centres de traitement d’Ebola comme des lieux de mort",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-23T14:56:48.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "23b50017a3883f43",
+      "url": "https://ria.ru/20261223/popova-2140762141.html",
+      "title": "Попова назвала эпидемию Эболы в Африке самой сильной за всю историю",
+      "lang": "ru",
+      "sourceId": "ria",
+      "sourceName": "РИА Новости",
+      "official": false,
+      "publishedAt": "2026-12-23T14:32:15.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "ea160d3846b6ebc0",
+      "url": "https://www.france24.com/fr/afrique/20261223-ebola-kenya-annonce-fin-premi%C3%A8re-%C3%A9pid%C3%A9mie-virus-sol",
+      "title": "Ebola : le Kenya annonce la fin de la première épidémie du virus sur son sol",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-23T13:57:18.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "d2dad9c92ae6119e",
+      "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+      "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+      "lang": "en",
+      "sourceId": "france24-en-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-23T13:44:43.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "CD",
+        "KE",
+        "UG"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "1561213ab59e3ee7",
+      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
+      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+      "lang": "en",
+      "sourceId": "dw-en",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-23T13:41:00.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "64c8f6aafe0fa0bd",
+      "url": "https://actualite.cd/2026/12/23/ebola-pres-de-deux-tiers-des-deces-surviennent-dans-les-communautes-butembo-alerte-msf",
+      "title": "Ebola : près de deux tiers des décès surviennent dans les communautés à Butembo, alerte MSF",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-23T12:04:11.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "50e700c662abcfd0",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
+      "title": "Ebola : le Kenya tourne la page du virus Bundibugyo, la guerre dans l’Est de la RDC complique la riposte",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "CD",
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a2c4db36c34d9e7b",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a6b04c765653b250",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "lang": "en",
+      "sourceId": "bbc-africa",
+      "sourceName": "BBC News",
+      "official": false,
+      "publishedAt": "2026-12-23T11:09:01.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "bcee9549f328b8b5",
       "url": "https://www.skynewsarabia.com/world/1913078-%D9%83%D9%8A%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%AA%D9%81%D8%B4%D9%8A-%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-42-%D9%8A%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D9%8A",
@@ -736,6 +872,21 @@
       "official": true,
       "publishedAt": "2026-12-17T19:21:26.000Z",
       "firstSeenAt": "2026-12-21T18:58:20.882Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "90813e0322981a2d",
+      "url": "https://www.who.int/ar/news-room/08-07-1448-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "title": "المدير العام لمنظّمة الصحّة العالميّة يعود إلى جمهورية الكونغو الديمقراطية للتأكيد على ضرورة إرساء السلام دعماً لجهود مكافحة الإيبولا",
+      "lang": "ar",
+      "sourceId": "who-news-ar",
+      "sourceName": "منظمة الصحة العالمية",
+      "official": true,
+      "publishedAt": "2026-12-17T19:21:26.000Z",
+      "firstSeenAt": "2026-12-23T15:48:20.730Z",
       "countries": [
         "CD"
       ],
