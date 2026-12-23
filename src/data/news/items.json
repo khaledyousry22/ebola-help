@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-22T21:28:31.137Z",
+  "updatedAt": "2026-12-23T07:54:51.023Z",
   "items": [
+    {
+      "id": "bcee9549f328b8b5",
+      "url": "https://www.skynewsarabia.com/world/1913078-%D9%83%D9%8A%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%AA%D9%81%D8%B4%D9%8A-%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-42-%D9%8A%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D9%8A",
+      "title": "كينيا تعلن انتهاء تفشي إيبولا بعد 42 يوما من العد التنازلي",
+      "lang": "ar",
+      "sourceId": "skynews-arabia",
+      "sourceName": "سكاي نيوز عربية",
+      "official": false,
+      "publishedAt": "2026-12-23T07:35:26.000Z",
+      "firstSeenAt": "2026-12-23T07:54:51.023Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "2f04c093c16efa8b",
+      "url": "https://actualite.cd/2026/12/23/rdc-djugu-11-civils-tues-drodro-de-nouvelles-attaques-entravent-la-riposte-contre-ebola",
+      "title": "RDC-Djugu: 11 civils tués à Drodro, de nouvelles attaques entravent la riposte contre Ebola, alerte l’ONU",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-23T07:14:59.000Z",
+      "firstSeenAt": "2026-12-23T07:54:51.023Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "8a60a99532040249",
+      "url": "https://tass.ru/obschestvo/28445379",
+      "title": "Минздрав Кении объявил о завершении вспышки Эболы в стране",
+      "lang": "ru",
+      "sourceId": "tass",
+      "sourceName": "ТАСС",
+      "official": false,
+      "publishedAt": "2026-12-23T06:51:00.000Z",
+      "firstSeenAt": "2026-12-23T07:54:51.023Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "78b1c8c1de307f88",
+      "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+      "title": "Kenya: Ebola outbreak over, says Health Ministry",
+      "lang": "en",
+      "sourceId": "dw-en",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-23T06:32:00.000Z",
+      "firstSeenAt": "2026-12-23T07:54:51.023Z",
+      "countries": [
+        "CD",
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "8f44f66616e7707f",
       "url": "https://insp.cd/sitrep-n221-mve-bdbv-21-12-2026/",
@@ -343,6 +404,36 @@
       "official": false,
       "publishedAt": "2026-12-20T15:11:33.000Z",
       "firstSeenAt": "2026-12-20T19:20:12.501Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a3520799fa768b7b",
+      "url": "https://www.who.int/ru/news-room/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "title": "Завершая визит в ДРК, глава ВОЗ призвал восстановить мир для прекращения эпидемии эболавирусной инфекции",
+      "lang": "ru",
+      "sourceId": "who-news-ru",
+      "sourceName": "Всемирная организация здравоохранения (ВОЗ)",
+      "official": true,
+      "publishedAt": "2026-12-20T14:20:36.000Z",
+      "firstSeenAt": "2026-12-23T07:54:51.023Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e297912ca8be885b",
+      "url": "https://www.who.int/es/news-room/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "title": "El Director General de la OMS concluye su visita a la República Democrática del Congo haciendo un llamamiento urgente a la paz para detener el ébola",
+      "lang": "es",
+      "sourceId": "who-news-es",
+      "sourceName": "Organización Mundial de la Salud (OMS)",
+      "official": true,
+      "publishedAt": "2026-12-20T14:20:36.000Z",
+      "firstSeenAt": "2026-12-23T07:54:51.023Z",
       "countries": [
         "CD"
       ],
