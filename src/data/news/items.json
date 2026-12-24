@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-24T16:30:30.244Z",
+  "updatedAt": "2026-12-24T21:11:54.810Z",
   "items": [
+    {
+      "id": "f62dc421e85d9045",
+      "url": "https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/",
+      "title": "SitRep N°223/MVE-BDBV/23/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-24T19:56:33.000Z",
+      "firstSeenAt": "2026-12-24T21:11:54.810Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "d27a4051e4ae4a86",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire",
