@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-24T01:56:22.201Z",
+  "updatedAt": "2026-12-24T08:52:21.404Z",
   "items": [
+    {
+      "id": "4666810d41d15093",
+      "url": "https://insp.cd/sitrep-n222-mve-bdbv-22-12-2026/",
+      "title": "SitRep N°222/MVE-BDBV/22/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-24T08:49:23.000Z",
+      "firstSeenAt": "2026-12-24T08:52:21.404Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "dfe5f76937fd0647",
+      "url": "https://actualite.cd/2026/12/24/ebola-alors-que-le-kenya-declare-la-fin-de-lepidemie-les-violences-entravent-la-riposte",
+      "title": "Ebola : alors que le Kenya déclare la fin de l’épidémie, les violences entravent la riposte en RDC",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-24T07:08:17.000Z",
+      "firstSeenAt": "2026-12-24T08:52:21.404Z",
+      "countries": [
+        "CD",
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "d31b2dda459b14fa",
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
@@ -255,6 +286,22 @@
       "firstSeenAt": "2026-12-23T07:54:51.023Z",
       "countries": [
         "CD",
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "9d94182461b08124",
+      "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/",
+      "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+      "lang": "en",
+      "sourceId": "africa-cdc",
+      "sourceName": "Africa CDC",
+      "official": true,
+      "publishedAt": "2026-12-23T04:56:29.000Z",
+      "firstSeenAt": "2026-12-24T08:52:21.404Z",
+      "countries": [
+        "ET",
         "KE"
       ],
       "alsoReportedBy": []
