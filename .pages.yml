@@ -23,6 +23,10 @@ components:
     options:
       values:
         - { name: drcSitrep, label: "DR Congo Ministry of Health: latest situation report (kept current automatically)" }
+        - { name: drcSitrep223, label: "DR Congo Ministry of Health: situation report 223 (23 Dec 2026)" }
+        - { name: drcSitrep222, label: "DR Congo Ministry of Health: situation report 222 (22 Dec 2026)" }
+        - { name: drcSitrep221, label: "DR Congo Ministry of Health: situation report 221 (21 Dec 2026)" }
+        - { name: drcSitrep220, label: "DR Congo Ministry of Health: situation report 220 (20 Dec 2026)" }
         - { name: drcSitrep219, label: "DR Congo Ministry of Health: situation report 219 (19 Dec 2026)" }
         - { name: drcSitrep217, label: "DR Congo Ministry of Health: situation report 217 (17 Dec 2026)" }
         - { name: drcSitrep215, label: "DR Congo Ministry of Health: situation report 215 (15 Dec 2026)" }
@@ -31,6 +35,8 @@ components:
         - { name: drcSitrep194, label: "DR Congo Ministry of Health: situation report 194 (24 Nov 2026)" }
         - { name: drcSitrep187, label: "DR Congo Ministry of Health: situation report 187 (17 Nov 2026)" }
         - { name: whoUpdatedRecommendations, label: "WHO: updated Ebola response recommendations (27 Nov 2026)" }
+        - { name: whoDgDrcVisit, label: "WHO: Director-General's visit to DR Congo (20 Dec 2026)" }
+        - { name: whoDgUganda, label: "WHO: Director-General's statement in Uganda (21 Dec 2026)" }
         - { name: whoDon636, label: "WHO: Disease Outbreak News, 18 Dec 2026 (DR Congo, Kenya, Nigeria)" }
         - { name: whoDon630, label: "WHO: Disease Outbreak News, 20 Nov 2026 (DR Congo, Kenya, Nigeria)" }
         - { name: drcSitrep173, label: "DR Congo Ministry of Health: situation report 173 (3 Nov 2026)" }
@@ -39,6 +45,8 @@ components:
         - { name: whoDon622, label: "WHO: Disease Outbreak News, 23 Oct 2026 (DR Congo, Kenya, Nigeria)" }
         - { name: whoVaccineTrials, label: "WHO: new candidate vaccines join trial (4 Nov 2026)" }
         - { name: africaCdcQatar, label: "Africa CDC: Qatar lifts travel restrictions on Uganda (26 Nov 2026)" }
+        - { name: africaCdcKenyaEnd, label: "Africa CDC: Kenya ends its outbreak (23 Dec 2026)" }
+        - { name: africaCdcDrcMission, label: "Africa CDC: joint mission with WHO to DR Congo (21 Dec 2026)" }
         - { name: africaCdcNigeriaEnd, label: "Africa CDC: Nigeria declared Ebola-free (7 Dec 2026)" }
         - { name: africaCdcKenya, label: "Africa CDC: Kenya statement (3 Nov 2026)" }
         - { name: whoDon619, label: "WHO: Disease Outbreak News (DR Congo)" }

@@ -205,6 +205,28 @@ export const SOURCES = {
     published: '2026-11-26',
     checked: '2026-11-30',
   },
+  africaCdcKenyaEnd: {
+    publisher: 'africaCdc',
+    versions: {
+      en: {
+        title: 'Kenya Ends Ebola Outbreak as Africa CDC Commends Response',
+        url: 'https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/',
+      },
+    },
+    published: '2026-12-23',
+    checked: '2026-12-24',
+  },
+  africaCdcDrcMission: {
+    publisher: 'africaCdc',
+    versions: {
+      en: {
+        title: 'Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response',
+        url: 'https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/',
+      },
+    },
+    published: '2026-12-21',
+    checked: '2026-12-24',
+  },
   africaCdcNigeriaEnd: {
     publisher: 'africaCdc',
     versions: {
@@ -262,6 +284,48 @@ export const SOURCES = {
     published: '2026-11-27',
     checked: '2026-12-04',
   },
+  whoDgDrcVisit: {
+    publisher: 'who',
+    versions: {
+      en: {
+        title: 'WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola',
+        url: 'https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola',
+      },
+      es: {
+        title: 'El Director General de la OMS concluye su visita a la República Democrática del Congo haciendo un llamamiento urgente a la paz para detener el ébola',
+        url: 'https://www.who.int/es/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola',
+      },
+      ru: {
+        title: 'Завершая визит в ДРК, глава ВОЗ призвал восстановить мир для прекращения эпидемии эболавирусной инфекции',
+        url: 'https://www.who.int/ru/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola',
+      },
+      zh: {
+        title: '世卫组织总干事结束对刚果民主共和国的访问，紧急呼吁实现和平以遏制埃博拉疫情',
+        url: 'https://www.who.int/zh/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola',
+      },
+    },
+    published: '2026-12-20',
+    checked: '2026-12-24',
+  },
+  whoDgUganda: {
+    publisher: 'who',
+    versions: {
+      en: {
+        title: 'Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo',
+        url: 'https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo',
+      },
+      es: {
+        title: 'Declaración del Director General de la OMS, Dr. Tedros Adhanom Ghebreyesus, tras reunirse con la Vicepresidenta de Uganda, Jessica Alupo',
+        url: 'https://www.who.int/es/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo',
+      },
+      ru: {
+        title: 'Заявление Генерального директора ВОЗ д-ра Тедроса Адханома Гебрейесуса по итогам встречи с вице-президентом Уганды Джессикой Алупо',
+        url: 'https://www.who.int/ru/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo',
+      },
+    },
+    published: '2026-12-21',
+    checked: '2026-12-24',
+  },
   whoDon636: {
     publisher: 'who',
     versions: {
@@ -271,7 +335,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-18',
-    checked: '2026-12-22',
+    checked: '2026-12-24',
   },
   whoDon630: {
     publisher: 'who',
@@ -291,11 +355,55 @@ export const SOURCES = {
     publisher: 'drcMoh',
     versions: {
       fr: {
-        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°222 (22 décembre 2026)',
+        title: 'Rapport de situation de la maladie à virus Ebola, SitRep N°223 (23 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/',
+      },
+    },
+    published: '2026-12-24',
+    checked: '2026-12-24',
+  },
+  drcSitrep223: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°223 (23 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/',
+      },
+    },
+    published: '2026-12-24',
+    checked: '2026-12-24',
+  },
+  drcSitrep222: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°222 (22 décembre 2026)',
         url: 'https://insp.cd/sitrep-n222-mve-bdbv-22-12-2026/',
       },
     },
     published: '2026-12-23',
+    checked: '2026-12-24',
+  },
+  drcSitrep221: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°221 (21 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n221-mve-bdbv-21-12-2026/',
+      },
+    },
+    published: '2026-12-22',
+    checked: '2026-12-24',
+  },
+  drcSitrep220: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°220 (20 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n220-mve-bdbv-20-12-2026/',
+      },
+    },
+    published: '2026-12-21',
     checked: '2026-12-24',
   },
   drcSitrep219: {
@@ -307,7 +415,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-20',
-    checked: '2026-12-22',
+    checked: '2026-12-24',
   },
   drcSitrep217: {
     publisher: 'drcMoh',

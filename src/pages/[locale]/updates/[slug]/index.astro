@@ -71,7 +71,7 @@ const published = isoDay(entry.data.date);
         <Content />
       </div>
 
-      <p class="note mt-8" data-update-disclaimer>{m.updates.disclaimer}</p>
+      <p class="note mt-8" data-update-disclaimer>{entry.data.automatic ? m.updates.disclaimerAutomatic : m.updates.disclaimer}</p>
 
       <SourceList locale={locale} ids={entry.data.sources as SourceId[]} />
 

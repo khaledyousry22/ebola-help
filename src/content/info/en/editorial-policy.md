@@ -1,7 +1,7 @@
 ---
 title: Editorial policy
 description: "Who runs Ebola.help, which official sources it uses, how often figures are updated, how pages are written and checked, and how errors are corrected."
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 ## Who we are
@@ -26,7 +26,9 @@ We do not use social media posts, blogs or unofficial figures. Each health page 
 
 We write in our own words and in plain language. We do not copy articles from other websites. In each language we use the official health terms used by WHO in that language.
 
-We use AI writing tools to help draft and translate pages. Every page is based on the official sources it cites, and all six language versions are written from the same sources. New health pages and situation updates are approved by the site's editor before they are published.
+We use AI writing tools to help draft and translate pages. Every page is based on the official sources it cites, and all six language versions are written from the same sources. New health pages are approved by the site's editor before they are published.
+
+Since 24 December 2026, our situation updates have been written and published by an AI system, without waiting for the editor. It must take every figure from the official reports and name the source after each paragraph. Automatic tests run before an update goes online and check, among other things, that the figures are the same in all six languages. When reports are unclear or contradict each other, the point is left out. The same system changes a country's status on the map when an official source declares an outbreak over or confirms cases in a new country. The editor is told about every update, remains responsible for it and corrects any mistake. Health advice is never changed this way.
 
 ## How often figures are updated
 

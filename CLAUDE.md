@@ -57,11 +57,19 @@ plain language.
   (`LatestUpdate`). Every language has the same dates, sources, links and
   number of key points (unit tests). Write only what the cited official
   reports say, with a `[[sourceId]]` link after every key point and
-  paragraph. On Mondays and Thursdays a scheduled task wakes the owner's
-  Claude chat: read the latest official reports, draft the update in six
-  languages on the working branch, run the tests, show the owner the English
-  text in the chat, and merge to main only after the owner approves there.
-  Each update ends with a Patreon note.
+  paragraph. Each update ends with a Patreon note.
+  Since 24 December 2026, at the owner's request, updates are written and
+  published without waiting for approval. On Mondays and Thursdays a scheduled
+  Claude task reads the latest official reports, writes the update in six
+  languages with `automatic: true` (the page then says that an AI system wrote
+  it), brings the country statuses in `outbreak.json` up to date, compares the
+  figures with their sources (`npm run check-update -- <date>`,
+  `scripts/updates/`), runs all the tests, pushes to main, checks the live
+  page and tells the owner what was published. `tests/unit/updates-automatic.test.ts`
+  makes sure that automatic updates give the same figures in every language
+  and name a source after every paragraph. The editorial policy tells readers
+  all this: keep it true. The task never changes health pages, contacts or
+  policy pages, and never publishes a figure that failed a check.
 - Policy pages (editorial policy, privacy, contact):
   `src/content/info/<locale>/<slug>.md`, slugs in `src/lib/info-pages.ts`,
   linked from every footer. About, editorial policy and contact say the site

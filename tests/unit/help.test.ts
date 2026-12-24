@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { countrySituations, OUTBREAK } from '../../src/data/outbreak';
+import { countrySituations, OUTBREAK, parseOutbreak } from '../../src/data/outbreak';
 import { helpEntrySchema, parseHelpFile, verifiedOnly, type HelpEntry } from '../../src/data/help-schema';
 import { phoneHref } from '../../src/data/help';
 import { loadHelpFiles, renderVerifyMe, VERIFY_ME_PATH } from '../../scripts/verify-me';
@@ -118,13 +118,20 @@ describe('VERIFY_ME.md', () => {
 });
 
 describe('country situations', () => {
+  // A saved copy of the data, so that this test still holds when a country's situation changes.
+  const saved = parseOutbreak(JSON.parse(readFileSync('tests/fixtures/outbreak-published.json', 'utf8')));
+
   it('maps outbreak data to map statuses, with figures for each country', () => {
-    const situations = countrySituations();
-    const cd = situations.find((s) => s.iso === OUTBREAK.headline.country)!;
+    const situations = countrySituations(saved);
+    const cd = situations.find((s) => s.iso === saved.headline.country)!;
     expect(cd.status).toBe('active');
-    expect(cd.figures?.confirmedCases).toBe(OUTBREAK.headline.confirmedCases);
+    expect(cd.figures?.confirmedCases).toBe(saved.headline.confirmedCases);
     expect(situations.find((s) => s.iso === 'UG')?.status).toBe('recent');
     expect(situations.find((s) => s.iso === 'KE')?.status).toBe('monitoring');
+  });
+
+  it('every country declared over has the date it was declared', () => {
+    for (const country of OUTBREAK.countries.filter((c) => c.status === 'ended')) expect(country.endedOn, country.iso).toBeTruthy();
   });
 });
 

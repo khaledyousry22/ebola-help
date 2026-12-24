@@ -1,7 +1,7 @@
 ---
 title: Politique éditoriale
 description: "Qui gère Ebola.help, quelles sources officielles il utilise, à quelle fréquence les chiffres sont mis à jour, comment les pages sont rédigées et vérifiées, et comment les erreurs sont corrigées."
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 ## Qui nous sommes
@@ -26,7 +26,9 @@ Nous n'utilisons ni publications sur les réseaux sociaux, ni blogs, ni chiffres
 
 Nous écrivons avec nos propres mots, dans un langage simple. Nous ne copions pas d'articles d'autres sites. Dans chaque langue, nous utilisons les termes de santé officiels employés par l'OMS dans cette langue.
 
-Nous utilisons des outils d'intelligence artificielle pour nous aider à rédiger et à traduire les pages. Chaque page repose sur les sources officielles qu'elle cite, et les six versions linguistiques sont rédigées à partir des mêmes sources. Les nouvelles pages de santé et les nouveaux points de situation sont approuvés par la personne qui gère le site avant leur publication.
+Nous utilisons des outils d'intelligence artificielle pour nous aider à rédiger et à traduire les pages. Chaque page repose sur les sources officielles qu'elle cite, et les six versions linguistiques sont rédigées à partir des mêmes sources. Les nouvelles pages de santé sont approuvées par la personne qui gère le site avant leur publication.
+
+Depuis le 24 décembre 2026, nos points de situation sont rédigés et publiés par un système d'intelligence artificielle, sans attendre l'accord de la personne qui gère le site. Il doit tirer chaque chiffre des rapports officiels et indiquer la source après chaque paragraphe. Des tests automatiques précèdent chaque mise en ligne et vérifient notamment que les chiffres sont les mêmes dans les six langues. Quand les rapports manquent de clarté ou se contredisent, le point concerné est laissé de côté. Le même système modifie la situation d'un pays sur la carte lorsqu'une source officielle déclare la fin d'une épidémie ou confirme des cas dans un nouveau pays. La personne qui gère le site est informée de chaque point de situation, en reste responsable et corrige toute erreur. Les conseils de santé ne sont jamais modifiés de cette façon.
 
 ## Fréquence de mise à jour des chiffres
 

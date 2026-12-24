@@ -2,12 +2,12 @@
   "$comment": "Current outbreak situation shown in the banner on every page. Every figure needs an official source (see src/data/sources.ts) and the date the figure refers to. Update the numbers, asOf and source together.",
   "virus": "bundibugyo",
   "declared": "2026-05-15",
-  "lastReviewed": "2026-12-22",
+  "lastReviewed": "2026-12-24",
   "headline": {
     "country": "CD",
-    "confirmedCases": 13828,
-    "confirmedDeaths": 6955,
-    "asOf": "2026-12-22",
+    "confirmedCases": 13875,
+    "confirmedDeaths": 6974,
+    "asOf": "2026-12-23",
     "source": "drcSitrep"
   },
   "moreInformation": "whoDon636",
@@ -19,13 +19,14 @@
     },
     {
       "iso": "KE",
-      "status": "cases",
-      "source": "cdcSituation",
+      "status": "ended",
+      "endedOn": "2026-12-23",
+      "source": "africaCdcKenyaEnd",
       "figures": {
         "confirmedCases": 9,
         "confirmedDeaths": 2,
-        "asOf": "2026-12-19",
-        "source": "cdcSituation"
+        "asOf": "2026-12-23",
+        "source": "africaCdcKenyaEnd"
       }
     },
     {

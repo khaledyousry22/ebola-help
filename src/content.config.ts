@@ -80,6 +80,11 @@ const updates = defineCollection({
     sources: z
       .array(z.string().refine(isSourceId, 'Unknown source id (see src/data/sources.ts)'))
       .min(1),
+    /**
+     * Written and published by the scheduled AI task, without the editor's
+     * approval (since 24 December 2026). The page says so under the text.
+     */
+    automatic: z.boolean().default(false),
     corrections,
   }),
 });

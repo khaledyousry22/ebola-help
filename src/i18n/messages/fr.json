@@ -117,6 +117,7 @@
     "readMore": "Lire le point de situation complet",
     "all": "Tous les points de situation",
     "disclaimer": "Ce résumé est rédigé par l'équipe d'Ebola.help à partir des rapports officiels cités ci-dessous. Les chiffres évoluent chaque jour : consultez les sources pour les informations les plus récentes.",
+    "disclaimerAutomatic": "Ce résumé a été rédigé par un système d'intelligence artificielle à partir des rapports officiels cités ci-dessous, puis publié automatiquement après avoir passé nos contrôles automatiques. Les chiffres évoluent chaque jour : consultez les sources pour les informations les plus récentes et signalez-nous toute erreur.",
     "metaTitle": "Points de situation sur Ebola : résumés de l'épidémie deux fois par semaine",
     "pageMetaTitle": "Ebola : point de situation du {date}",
     "support": "Ebola.help est gratuit, indépendant et ne reçoit aucun financement officiel. Si ces points de situation vous sont utiles, vous pouvez soutenir le site sur {patreon}."

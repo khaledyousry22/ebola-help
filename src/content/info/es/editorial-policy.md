@@ -1,7 +1,7 @@
 ---
 title: Política editorial
 description: "Quién gestiona Ebola.help, qué fuentes oficiales utiliza, con qué frecuencia se actualizan las cifras, cómo se redactan y comprueban las páginas, y cómo se corrigen los errores."
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 ## Quiénes somos
@@ -26,7 +26,9 @@ No usamos publicaciones en redes sociales, blogs ni cifras no oficiales. Cada p�
 
 Escribimos con nuestras propias palabras y en un lenguaje sencillo. No copiamos artículos de otros sitios web. En cada idioma usamos los términos de salud oficiales que utiliza la OMS en ese idioma.
 
-Usamos herramientas de inteligencia artificial para ayudarnos a redactar y traducir las páginas. Cada página se basa en las fuentes oficiales que cita, y las seis versiones lingüísticas se redactan a partir de las mismas fuentes. Las nuevas páginas de salud y los nuevos informes de situación los aprueba la persona responsable del sitio antes de publicarse.
+Usamos herramientas de inteligencia artificial para ayudarnos a redactar y traducir las páginas. Cada página se basa en las fuentes oficiales que cita, y las seis versiones lingüísticas se redactan a partir de las mismas fuentes. Las nuevas páginas de salud las aprueba la persona responsable del sitio antes de publicarse.
+
+Desde el 24 de diciembre de 2026, nuestros informes de situación los redacta y publica un sistema de inteligencia artificial, sin esperar la aprobación de la persona responsable del sitio. Debe tomar cada cifra de los informes oficiales e indicar la fuente después de cada párrafo. Antes de cada publicación se realizan pruebas automáticas que comprueban, entre otras cosas, que las cifras sean iguales en los seis idiomas. Cuando los informes no son claros o se contradicen, el punto en cuestión se omite. El mismo sistema cambia la situación de un país en el mapa cuando una fuente oficial declara el fin de un brote o confirma casos en un país nuevo. La persona responsable del sitio recibe aviso de cada informe, sigue siendo responsable de él y corrige cualquier error. Los consejos de salud nunca se modifican de esta forma.
 
 ## Con qué frecuencia se actualizan las cifras
 

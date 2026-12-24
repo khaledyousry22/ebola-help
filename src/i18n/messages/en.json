@@ -117,6 +117,7 @@
     "readMore": "Read the full update",
     "all": "All situation updates",
     "disclaimer": "This summary is written by the Ebola.help Team from the official reports listed below. Figures change every day: check the sources for the latest information.",
+    "disclaimerAutomatic": "This summary was written by an AI system from the official reports listed below and published automatically, once it had passed our automatic checks. Figures change every day: check the sources for the latest information, and please report any error.",
     "metaTitle": "Ebola situation updates: outbreak summaries twice a week",
     "pageMetaTitle": "Ebola situation update, {date}",
     "support": "Ebola.help is free, independent and receives no official funding. If these updates are useful to you, you can support the site on {patreon}."

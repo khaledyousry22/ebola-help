@@ -68,7 +68,7 @@ export function frenchDate(iso: string): string {
 }
 
 /** Finds the PDF embedded in a feed entry (the address is base64 inside the viewer's link). */
-function embeddedPdf(content: string): string | undefined {
+export function embeddedPdf(content: string): string | undefined {
   for (const [, data] of content.matchAll(/pdfemb-data=([A-Za-z0-9_-]+)/g)) {
     try {
       const url: unknown = JSON.parse(Buffer.from(data!, 'base64url').toString('utf8')).url;
@@ -81,7 +81,7 @@ function embeddedPdf(content: string): string | undefined {
 }
 
 /** Only a PDF on the ministry's own site is read. */
-function isMinistryPdf(address: string): boolean {
+export function isMinistryPdf(address: string): boolean {
   try {
     const url = new URL(address);
     return url.protocol === 'https:' && url.host === SITE_HOST && url.pathname.startsWith('/wp-content/uploads/') && /\.pdf$/i.test(url.pathname);

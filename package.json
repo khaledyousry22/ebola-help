@@ -17,6 +17,7 @@
     "test:e2e": "playwright test",
     "news": "tsx scripts/news/ingest.ts",
     "outbreak": "tsx scripts/outbreak/update.ts",
+    "check-update": "tsx scripts/updates/check.ts",
     "verify-me": "tsx scripts/verify-me.ts",
     "images": "tsx scripts/images.ts"
   },
