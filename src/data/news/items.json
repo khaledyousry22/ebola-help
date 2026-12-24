@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-23T21:20:02.447Z",
+  "updatedAt": "2026-12-24T01:56:22.201Z",
   "items": [
+    {
+      "id": "d31b2dda459b14fa",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+      "title": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-23T21:44:19.000Z",
+      "firstSeenAt": "2026-12-24T01:56:22.201Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "3f3f9629da188ed0",
       "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
@@ -103,6 +118,21 @@
       "firstSeenAt": "2026-12-23T15:48:20.730Z",
       "countries": [
         "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "3e74b624d4c9bbf4",
+      "url": "https://news.un.org/feed/view/ru/story/2026/12/1469374",
+      "title": "Кения официально объявлена страной, свободной от Эболы",
+      "lang": "ru",
+      "sourceId": "un-news-ru",
+      "sourceName": "Новости ООН",
+      "official": false,
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:56:22.201Z",
+      "countries": [
+        "KE"
       ],
       "alsoReportedBy": []
     },
@@ -601,6 +631,21 @@
       "official": true,
       "publishedAt": "2026-12-20T14:20:36.000Z",
       "firstSeenAt": "2026-12-23T07:54:51.023Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e5705f9cfdf18004",
+      "url": "https://www.who.int/zh/news-room/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "title": "世卫组织总干事结束对刚果民主共和国的访问，紧急呼吁实现和平以遏制埃博拉疫情",
+      "lang": "zh",
+      "sourceId": "who-news-zh",
+      "sourceName": "世界卫生组织",
+      "official": true,
+      "publishedAt": "2026-12-20T14:20:36.000Z",
+      "firstSeenAt": "2026-12-24T01:56:22.201Z",
       "countries": [
         "CD"
       ],
