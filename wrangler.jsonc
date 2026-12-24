@@ -1,16 +1,21 @@
 // Hosting on Cloudflare (Workers static assets, free plan). Cloudflare
 // rebuilds the site from GitHub on every change (build command
-// "npm run build") and serves the dist/ folder. There is no server code.
+// "npm run build") and serves the dist/ folder. The only code is the timer
+// that starts the news and figures jobs (worker/index.ts).
 // Setup steps for the site owner: DEPLOY.md.
 {
   "name": "ebola-help",
   "compatibility_date": "2026-10-22",
+  "main": "worker/index.ts",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     // /en serves /en/ (folders with a trailing slash, like the site's own links).
     "html_handling": "auto-trailing-slash",
     // Unknown addresses get the multilingual "page not found" page.
     "not_found_handling": "404-page"
   },
+  // UTC. News every hour, figures every three hours: the same list as JOBS in worker/timer.ts.
+  "triggers": { "crons": ["7 * * * *", "25 */3 * * *"] },
   "observability": { "enabled": false }
 }

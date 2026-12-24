@@ -164,7 +164,24 @@ must go into Cloudflare, not GoDaddy, and it replaces this forwarding.
 3. **Sitemaps** → enter `sitemap.xml` → **Submit**. (If you submitted
    `sitemap-index.xml` before, leave it: it now points to `sitemap.xml`.)
 
-## Step 9: Check that everything works
+## Step 9: Start the news and figures jobs on time (5 minutes)
+
+GitHub starts its scheduled jobs late, often by hours. A timer on Cloudflare
+(`worker/index.ts`) starts them on time: news every hour, figures every three
+hours. It needs a GitHub key that can only start jobs in this repository.
+
+1. Open [this GitHub page](https://github.com/settings/personal-access-tokens/new?name=Ebola.help+timer&description=Starts+the+news+and+figures+jobs+on+time&target_name=khaledyousry22&expires_in=366&actions=write);
+   the form is already filled in. Under **Repository access**, choose **Only
+   select repositories** → `ebola-help`. Then **Generate token** and copy it.
+2. In Cloudflare: **Workers & Pages** → **ebola-help** → **Settings** →
+   **Variables and Secrets** → **Add**. Type: **Secret**. Name:
+   `GITHUB_KEY`. Value: paste the key. **Deploy** (or **Save**).
+
+Never put the key in a file, an e-mail or a chat. It lasts one year: make a new
+one the same way before it ends. Without a valid key the site keeps working,
+only with later news.
+
+## Step 10: Check that everything works
 
 - [ ] https://ebola.help shows the language picker; choosing a language
       opens the site in that language.
@@ -178,8 +195,8 @@ must go into Cloudflare, not GoDaddy, and it replaces this forwarding.
       the helplines page again: it still works.
 
 **Is the free plan enough?** Yes. Visits to the pages are free and
-unlimited. Building the site uses about 1 to 2 minutes each time, about 25
-times a day, which is roughly a third of the 3,000 free build minutes per
+unlimited. Building the site uses about 1 to 2 minutes each time, about 30
+times a day, which is roughly half of the 3,000 free build minutes per
 month.
 
 If anything fails, Claude can read the build messages if you copy them from
