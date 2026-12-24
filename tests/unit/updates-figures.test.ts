@@ -1,8 +1,6 @@
 /**
- * Situation updates written and published by the scheduled AI task
- * (`automatic: true`, since 24 December 2026) reach the site without the
- * editor's approval, so these tests stand in for part of that reading. The
- * editorial policy tells readers about them: keep both in step.
+ * Checks on every situation update since 24 December 2026: the same figures
+ * in all six languages, and a source after every paragraph.
  */
 import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
@@ -13,23 +11,15 @@ import { citedIds } from '../../src/lib/citations';
 const slugs = readdirSync(`${UPDATES}/en`)
   .filter((file) => file.endsWith('.md'))
   .map((file) => file.replace(/\.md$/, ''))
-  .filter((slug) => LOCALE_CODES.some((locale) => readUpdate(locale, slug).data.automatic))
+  .filter((slug) => slug >= '2026-12-24')
   .sort();
 
-describe('automatic situation updates', () => {
-  it('are recognised', () => {
-    expect(slugs[0]).toBe('2026-12-24');
-  });
-
+describe('situation updates since 24 December 2026', () => {
   for (const slug of slugs) {
     const en = readUpdate('en', slug);
 
     for (const locale of LOCALE_CODES) {
       const page = readUpdate(locale, slug);
-
-      it(`${locale}/${slug} tells readers it was written automatically`, () => {
-        expect(page.data.automatic).toBe(true);
-      });
 
       it(`${locale}/${slug} gives the same figures as English, in the same places`, () => {
         expect(page.blocks.length).toBe(en.blocks.length);

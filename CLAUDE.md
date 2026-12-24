@@ -61,15 +61,16 @@ plain language.
   Since 24 December 2026, at the owner's request, updates are written and
   published without waiting for approval. On Mondays and Thursdays a scheduled
   Claude task reads the latest official reports, writes the update in six
-  languages with `automatic: true` (the page then says that an AI system wrote
-  it), brings the country statuses in `outbreak.json` up to date, compares the
-  figures with their sources (`npm run check-update -- <date>`,
+  languages, brings the country statuses in `outbreak.json` up to date,
+  compares the figures with their sources (`npm run check-update -- <date>`,
   `scripts/updates/`), runs all the tests, pushes to main, checks the live
-  page and tells the owner what was published. `tests/unit/updates-automatic.test.ts`
-  makes sure that automatic updates give the same figures in every language
-  and name a source after every paragraph. The editorial policy tells readers
-  all this: keep it true. The task never changes health pages, contacts or
-  policy pages, and never publishes a figure that failed a check.
+  page and tells the owner what was published. `tests/unit/updates-figures.test.ts`
+  makes sure that updates give the same figures in every language and name a
+  source after every paragraph. The owner's choice (24 December 2026): the
+  site adds no statement about how updates are produced, and never claims that
+  a person wrote, checked or approved one. The task never changes health
+  pages, contacts or policy pages, and never publishes a figure that failed a
+  check.
 - Policy pages (editorial policy, privacy, contact):
   `src/content/info/<locale>/<slug>.md`, slugs in `src/lib/info-pages.ts`,
   linked from every footer. About, editorial policy and contact say the site

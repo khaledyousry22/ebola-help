@@ -1,7 +1,7 @@
 /**
  * Reading situation updates (src/content/updates/<locale>/<date>.md) for the
- * checks that stand between an automatic update and the live site: the unit
- * tests (tests/unit/updates-automatic.test.ts) and `npm run check-update`.
+ * checks made before an update goes on the live site: the unit
+ * tests (tests/unit/updates-figures.test.ts) and `npm run check-update`.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -10,7 +10,7 @@ import { parse } from 'yaml';
 export const UPDATES = 'src/content/updates';
 
 export interface UpdateFile {
-  data: { sources: string[]; keyPoints: string[]; automatic?: boolean };
+  data: { sources: string[]; keyPoints: string[] };
   /** Key points, then every paragraph and list item, in order. */
   blocks: string[];
 }
