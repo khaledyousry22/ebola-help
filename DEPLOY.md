@@ -170,16 +170,21 @@ GitHub starts its scheduled jobs late, often by hours. A timer on Cloudflare
 (`worker/index.ts`) starts them on time: news every hour, figures every three
 hours. It needs a GitHub key that can only start jobs in this repository.
 
-1. Open [this GitHub page](https://github.com/settings/personal-access-tokens/new?name=Ebola.help+timer&description=Starts+the+news+and+figures+jobs+on+time&target_name=khaledyousry22&expires_in=366&actions=write);
+1. Open [this GitHub page](https://github.com/settings/personal-access-tokens/new?name=Ebola.help+timer&description=Starts+the+news+and+figures+jobs+on+time&target_name=khaledyousry22&expires_in=none&actions=write);
    the form is already filled in. Under **Repository access**, choose **Only
    select repositories** → `ebola-help`. Then **Generate token** and copy it.
-2. In Cloudflare: **Workers & Pages** → **ebola-help** → **Settings** →
-   **Variables and Secrets** → **Add**. Type: **Secret**. Name:
-   `GITHUB_KEY`. Value: paste the key. **Deploy** (or **Save**).
+   GitHub shows it only once.
+2. In Cloudflare: **Workers & Pages** → **ebola-help** → **Settings**. At the
+   top, under **Runtime variables and secrets** (not the list further down
+   under **Builds**, which the timer cannot read), press **Add variable**.
+   Key: `GITHUB_KEY`. Value: paste the key and tick **Secret**. Then press
+   **Add 1 variable and deploy**.
+3. To check it: at 7 minutes past the next hour, a new "News update" run
+   appears on the repository's **Actions** page.
 
-Never put the key in a file, an e-mail or a chat. It lasts one year: make a new
-one the same way before it ends. Without a valid key the site keeps working,
-only with later news.
+Never put the key in a file, an e-mail or a chat. It has no end date: if it
+ever leaks, delete it on GitHub and make a new one the same way. Without a
+valid key the site keeps working, only with later news.
 
 ## Step 10: Check that everything works
 
