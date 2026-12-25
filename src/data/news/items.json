@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-25T01:52:10.477Z",
+  "updatedAt": "2026-12-25T16:36:06.132Z",
   "items": [
+    {
+      "id": "067a9d365443081f",
+      "url": "http://www.africanews.com/2026/12/25/catholics-in-congos-ebola-epicenter-attend-christmas-eve-mass/",
+      "title": "Catholics in Congo’s Ebola epicenter attend Christmas Eve mass",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-25T09:46:28.000Z",
+      "firstSeenAt": "2026-12-25T16:36:06.132Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "d1c759ddd613bf58",
+      "url": "https://www.france24.com/fr/afrique/20261225-ebola-vaincu-au-kenya-accord-entre-le-fmi-et-dakar-la-monusco-prolong%C3%A9e-d-un-an-l-hebdo-afrique",
+      "title": "Ebola vaincu au Kenya, accord entre le FMI et Dakar, la Monusco prolongée d'un an : l'hebdo Afrique",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-25T09:14:18.000Z",
+      "firstSeenAt": "2026-12-25T16:36:06.132Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "3cbcd1f37f960e24",
       "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31",
