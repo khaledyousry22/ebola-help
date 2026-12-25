@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T21:11:54.810Z",
+  "updatedAt": "2026-12-25T01:52:10.477Z",
   "items": [
+    {
+      "id": "3cbcd1f37f960e24",
+      "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31",
+      "title": "WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - /06/31",
+      "lang": "en",
+      "sourceId": "who-afro-en",
+      "sourceName": "WHO Regional Office for Africa",
+      "official": true,
+      "publishedAt": "2026-12-24T22:33:50.000Z",
+      "firstSeenAt": "2026-12-25T01:52:10.477Z",
+      "countries": [
+        "CD",
+        "KE",
+        "NG"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "f62dc421e85d9045",
       "url": "https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/",
