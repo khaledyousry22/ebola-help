@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-26T13:07:35.806Z",
+  "updatedAt": "2026-12-26T15:07:40.297Z",
   "items": [
+    {
+      "id": "d106f875568b7346",
+      "url": "https://www.dw.com/ru/%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5-7000-%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%BF%D0%BE%D0%B3%D0%B8%D0%B1%D0%BB%D0%B8-%D0%B2-%D1%85%D0%BE%D0%B4%D0%B5-%D0%B2%D1%81%D0%BF%D1%8B%D1%88%D0%BA%D0%B8-%D1%8D%D0%B1%D0%BE%D0%BB%D1%8B-%D0%B2-%D0%B4%D1%80-%D0%BA%D0%BE%D0%BD%D0%B3%D0%BE/a-80298099?maca=rus-rss-ru-all-1126-rdf",
+      "title": "Более 7000 человек погибли в ходе вспышки Эболы в ДР Конго",
+      "lang": "ru",
+      "sourceId": "dw-ru",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-26T14:29:00.000Z",
+      "firstSeenAt": "2026-12-26T15:07:40.297Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e5c5f9d24a3323fe",
+      "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
+      "title": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-26T14:23:20.000Z",
+      "firstSeenAt": "2026-12-26T15:07:40.297Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "334fb5d8108b1d17",
       "url": "https://actualite.cd/2026/12/26/beni-un-enseignant-decede-debola-apres-la-mort-de-trois-autres-membres-de-sa-famille",
