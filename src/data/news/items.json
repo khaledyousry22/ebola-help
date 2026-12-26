@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-26T10:07:35.623Z",
+  "updatedAt": "2026-12-26T11:07:43.974Z",
   "items": [
+    {
+      "id": "f234b117885047bb",
+      "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+      "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "lang": "en",
+      "sourceId": "dw-en",
+      "sourceName": "DW",
+      "official": false,
+      "publishedAt": "2026-12-26T10:48:00.000Z",
+      "firstSeenAt": "2026-12-26T11:07:43.974Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a4ca52688bd9490d",
+      "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261226-%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-7-%D8%A2%D9%84%D8%A7%D9%81-%D9%82%D8%AA%D9%8A%D9%84-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9",
+      "title": "حصيلة ضحايا فيروس إيبولا تتجاوز عتبة 7 آلاف وفاة في جمهورية الكونغو الديمقراطية",
+      "lang": "ar",
+      "sourceId": "france24-ar",
+      "sourceName": "فرانس 24",
+      "official": false,
+      "publishedAt": "2026-12-26T10:26:54.000Z",
+      "firstSeenAt": "2026-12-26T11:07:43.974Z",
+      "countries": [
+        "CD",
+        "GN",
+        "LR",
+        "SL"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "8ad3595d5d11b68a",
+      "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+      "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+      "lang": "en",
+      "sourceId": "france24-en-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-26T10:12:49.000Z",
+      "firstSeenAt": "2026-12-26T11:07:43.974Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "1f9f74fc5a928ea4",
       "url": "https://actualite.cd/2026/12/26/kisangani-les-autorites-confirment-des-cas-debola-sur-lile-kisanga-apres-plus-de-30",
