@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-26T07:07:43.892Z",
+  "updatedAt": "2026-12-26T08:40:01.004Z",
   "items": [
+    {
+      "id": "9b50751f726b0bc8",
+      "url": "https://insp.cd/sitrep-n224-mve-bdbv-24-12-2026/",
+      "title": "SitRep N°224/MVE-BDBV/24/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-26T08:11:41.000Z",
+      "firstSeenAt": "2026-12-26T08:40:01.004Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "dfc4a544629017bb",
       "url": "https://actualite.cd/2026/12/26/ebola-au-nord-kivu-les-traumatismes-de-la-riposte-de-2018-2020-continuent-dalimenter-la",
