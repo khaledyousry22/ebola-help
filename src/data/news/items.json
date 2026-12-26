@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-25T16:36:06.132Z",
+  "updatedAt": "2026-12-26T07:07:43.892Z",
   "items": [
+    {
+      "id": "dfc4a544629017bb",
+      "url": "https://actualite.cd/2026/12/26/ebola-au-nord-kivu-les-traumatismes-de-la-riposte-de-2018-2020-continuent-dalimenter-la",
+      "title": "Ebola au Nord-Kivu : les traumatismes de la riposte de 2018-2020 continuent d'alimenter la méfiance à Butembo",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-26T06:48:48.000Z",
+      "firstSeenAt": "2026-12-26T07:07:43.892Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "08035a6a37dfdd8a",
+      "url": "https://actualite.cd/2026/12/26/ebola-beni-apres-la-mort-de-plus-de-120-apprenants-et-dune-dizaine-denseignants-le-syeco",
+      "title": "Ebola à Beni : après la mort de plus de 120 apprenants et d'une dizaine d'enseignants, le SYECO menace de suspendre la reprise des cours prévue le 11 janvier 2027",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-26T06:39:36.000Z",
+      "firstSeenAt": "2026-12-26T07:07:43.892Z",
+      "countries": [],
+      "alsoReportedBy": []
+    },
     {
       "id": "067a9d365443081f",
       "url": "http://www.africanews.com/2026/12/25/catholics-in-congos-ebola-epicenter-attend-christmas-eve-mass/",
