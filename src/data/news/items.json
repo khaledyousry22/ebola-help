@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-26T17:07:34.935Z",
+  "updatedAt": "2026-12-26T22:07:52.017Z",
   "items": [
+    {
+      "id": "160b3f8bd9871094",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
+      "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-26T21:33:03.000Z",
+      "firstSeenAt": "2026-12-26T22:07:52.017Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "1daa00846594b7f7",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
+      "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
+      "lang": "zh",
+      "sourceId": "rfi-cn",
+      "sourceName": "法广 RFI",
+      "official": false,
+      "publishedAt": "2026-12-26T21:28:20.000Z",
+      "firstSeenAt": "2026-12-26T22:07:52.017Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "5c29f7eb8a18f30a",
       "url": "https://actualite.cd/2026/12/26/ebola-beni-nouvelle-tentative-dincendie-dun-hopital-7-jeunes-interpelles-par-la-police",
