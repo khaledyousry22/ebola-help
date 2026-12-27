@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-26T22:07:52.017Z",
+  "updatedAt": "2026-12-27T07:07:37.401Z",
   "items": [
+    {
+      "id": "3853d997e7d41994",
+      "url": "https://actualite.cd/2026/12/27/ituri-les-violences-armees-entravent-la-riposte-contre-ebola-lonu-appelle-la-paix-pour",
+      "title": "Ituri: les violences armées entravent la riposte contre Ebola, l’ONU appelle à la paix pour permettre aux agents de santé de travailler sans crainte",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-27T06:59:46.000Z",
+      "firstSeenAt": "2026-12-27T07:07:37.401Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "160b3f8bd9871094",
       "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
