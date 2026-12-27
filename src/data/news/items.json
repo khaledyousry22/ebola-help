@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-27T07:07:37.401Z",
+  "updatedAt": "2026-12-27T08:07:57.796Z",
   "items": [
+    {
+      "id": "e63835789d8a4f2c",
+      "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/",
+      "title": "SitRep N°225/MVE-BDBV/25/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-27T07:58:58.000Z",
+      "firstSeenAt": "2026-12-27T08:07:57.796Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "3853d997e7d41994",
       "url": "https://actualite.cd/2026/12/27/ituri-les-violences-armees-entravent-la-riposte-contre-ebola-lonu-appelle-la-paix-pour",
