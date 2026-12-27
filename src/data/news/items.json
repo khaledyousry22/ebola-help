@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-27T19:07:38.258Z",
+  "updatedAt": "2026-12-27T22:07:38.151Z",
   "items": [
+    {
+      "id": "65942b2ab3084743",
+      "url": "https://actualite.cd/2026/12/27/ebola-la-rdc-reste-le-principal-pays-touche-lepidemie-franchit-le-cap-des-7-000-deces",
+      "title": "Ebola: la RDC reste le principal pays touché, l’épidémie franchit le cap des 7 000 décès sur près de 14 000 cas confirmés, avec un taux de létalité de 50,3 %",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-27T21:16:09.000Z",
+      "firstSeenAt": "2026-12-27T22:07:38.151Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "872a0e344d75b235",
       "url": "https://actualite.cd/2026/12/27/beni-encore-un-autre-medecin-decede-debola-mutwanga",
