@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-27T13:07:37.615Z",
+  "updatedAt": "2026-12-27T16:38:57.169Z",
   "items": [
+    {
+      "id": "5436d1a3acbd94c8",
+      "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+      "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-27T16:07:59.000Z",
+      "firstSeenAt": "2026-12-27T16:38:57.169Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "9a76e81018cfe612",
       "url": "https://tass.ru/obschestvo/28457551",
