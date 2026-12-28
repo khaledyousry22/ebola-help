@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-27T22:07:38.151Z",
+  "updatedAt": "2026-12-28T00:07:57.020Z",
   "items": [
+    {
+      "id": "0851c164643ec215",
+      "url": "https://www.france24.com/es/video/20261227-rd-congo-supera-los-14-000-casos-de-%C3%A9bola-preocupan-nuevos-focos",
+      "title": "RD Congo supera los 14.000 casos de ébola; preocupan nuevos focos",
+      "lang": "es",
+      "sourceId": "france24-es-ebola",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-27T23:35:52.000Z",
+      "firstSeenAt": "2026-12-28T00:07:57.020Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "65942b2ab3084743",
       "url": "https://actualite.cd/2026/12/27/ebola-la-rdc-reste-le-principal-pays-touche-lepidemie-franchit-le-cap-des-7-000-deces",
