@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-28T12:07:35.056Z",
+  "updatedAt": "2026-12-28T13:07:40.344Z",
   "items": [
+    {
+      "id": "cf27634c7619a55e",
+      "url": "https://africacdc.org/news-item/their-recovery-his-greatest-victory/",
+      "title": "Their Recovery, His Greatest Victory",
+      "lang": "en",
+      "sourceId": "africa-cdc",
+      "sourceName": "Africa CDC",
+      "official": true,
+      "publishedAt": "2026-12-28T12:37:57.000Z",
+      "firstSeenAt": "2026-12-28T13:07:40.344Z",
+      "countries": [],
+      "alsoReportedBy": []
+    },
     {
       "id": "115d62b57dd2b355",
       "url": "http://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/",
