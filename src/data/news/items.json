@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-28T08:07:59.425Z",
+  "updatedAt": "2026-12-28T09:07:38.580Z",
   "items": [
+    {
+      "id": "4ec736f3fd49a82c",
+      "url": "https://www.interfax.ru/world/1139331",
+      "title": "Вирусом Эбола в ДР Конго с мая заболели более 14 тыс. человек, половина умерла",
+      "lang": "ru",
+      "sourceId": "interfax",
+      "sourceName": "Интерфакс",
+      "official": false,
+      "publishedAt": "2026-12-28T08:45:00.000Z",
+      "firstSeenAt": "2026-12-28T09:07:38.580Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "2c195511c98ffcfb",
       "url": "https://actualite.cd/2026/12/28/butembo-des-relais-communautaires-mobilises-contre-ebola-sans-remuneration-deplore-msf",
