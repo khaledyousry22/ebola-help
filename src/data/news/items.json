@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-28T09:07:38.580Z",
+  "updatedAt": "2026-12-28T12:07:35.056Z",
   "items": [
+    {
+      "id": "115d62b57dd2b355",
+      "url": "http://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/",
+      "title": "Ebola resurfaces on DR Congo island as 30 deaths reported in a month",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-28T12:02:20.000Z",
+      "firstSeenAt": "2026-12-28T12:07:35.056Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "4ec736f3fd49a82c",
       "url": "https://www.interfax.ru/world/1139331",
