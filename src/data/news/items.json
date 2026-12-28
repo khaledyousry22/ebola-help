@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-28T00:07:57.020Z",
+  "updatedAt": "2026-12-28T06:36:50.140Z",
   "items": [
+    {
+      "id": "f942ccc020a5f1dd",
+      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261228-ebola-nous-ne-sommes-pas-encore-suffisamment-organis%C3%A9s-pour-pr%C3%A9venir-les-%C3%A9pid%C3%A9mies-regrette-michel-sidib%C3%A9",
+      "title": "Ebola: «Nous ne sommes pas encore suffisamment organisés pour prévenir» les épidémies, regrette Michel Sidibé",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-28T06:36:27.000Z",
+      "firstSeenAt": "2026-12-28T06:36:50.140Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a46b1895b11d488f",
+      "url": "https://actualite.cd/2026/12/28/ebola-en-rdc-quatre-provinces-franchissent-le-cap-des-42-jours-sans-nouveau-cas-loms",
+      "title": "Ebola en RDC : quatre provinces franchissent le cap des 42 jours sans nouveau cas, l’OMS insiste sur la vigilance et appelle à la paix pour enrayer l’épidémie",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-28T06:19:17.000Z",
+      "firstSeenAt": "2026-12-28T06:36:50.140Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "0851c164643ec215",
       "url": "https://www.france24.com/es/video/20261227-rd-congo-supera-los-14-000-casos-de-%C3%A9bola-preocupan-nuevos-focos",
