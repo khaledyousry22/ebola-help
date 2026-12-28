@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-28T13:07:40.344Z",
+  "updatedAt": "2026-12-28T16:07:39.575Z",
   "items": [
+    {
+      "id": "77d56648a25f8ce8",
+      "url": "https://actualite.cd/2026/12/28/ebola-en-rdc-le-decalage-entre-les-financements-annonces-et-les-besoins-sur-le-terrain",
+      "title": "Ebola en RDC : le décalage entre les financements annoncés et les besoins sur le terrain fait parler",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-28T15:38:23.000Z",
+      "firstSeenAt": "2026-12-28T16:07:39.575Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "213096dc0b78fcf2",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni",
+      "title": "Ebola en RDC : un centre de santé vandalisé à Beni",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-28T15:00:58.000Z",
+      "firstSeenAt": "2026-12-28T16:07:39.575Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "cf27634c7619a55e",
       "url": "https://africacdc.org/news-item/their-recovery-his-greatest-victory/",
