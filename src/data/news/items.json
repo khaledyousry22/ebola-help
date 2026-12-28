@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-28T06:36:50.140Z",
+  "updatedAt": "2026-12-28T08:07:59.425Z",
   "items": [
+    {
+      "id": "2c195511c98ffcfb",
+      "url": "https://actualite.cd/2026/12/28/butembo-des-relais-communautaires-mobilises-contre-ebola-sans-remuneration-deplore-msf",
+      "title": "Butembo : des relais communautaires mobilisés contre Ebola sans rémunération, déplore MSF",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-28T08:01:44.000Z",
+      "firstSeenAt": "2026-12-28T08:07:59.425Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "f942ccc020a5f1dd",
       "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261228-ebola-nous-ne-sommes-pas-encore-suffisamment-organis%C3%A9s-pour-pr%C3%A9venir-les-%C3%A9pid%C3%A9mies-regrette-michel-sidib%C3%A9",
