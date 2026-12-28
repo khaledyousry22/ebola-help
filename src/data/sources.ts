@@ -152,6 +152,17 @@ export const SOURCES = {
     published: '2026-10-20',
     checked: '2026-11-19',
   },
+  afroSitrep31: {
+    publisher: 'whoAfro',
+    versions: {
+      en: {
+        title: 'Bundibugyo virus disease outbreak: Weekly External Situation Report 31, data as of 13 December 2026',
+        url: 'https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31',
+      },
+    },
+    published: '2026-12-24',
+    checked: '2026-12-28',
+  },
   whoDon622: {
     publisher: 'who',
     versions: {
@@ -335,7 +346,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-18',
-    checked: '2026-12-24',
+    checked: '2026-12-28',
   },
   whoDon630: {
     publisher: 'who',
@@ -362,6 +373,28 @@ export const SOURCES = {
     published: '2026-12-26',
     checked: '2026-12-27',
   },
+  drcSitrep225: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°225 (25 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/',
+      },
+    },
+    published: '2026-12-26',
+    checked: '2026-12-28',
+  },
+  drcSitrep224: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°224 (24 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n224-mve-bdbv-24-12-2026/',
+      },
+    },
+    published: '2026-12-25',
+    checked: '2026-12-28',
+  },
   drcSitrep223: {
     publisher: 'drcMoh',
     versions: {
@@ -371,7 +404,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-24',
-    checked: '2026-12-24',
+    checked: '2026-12-28',
   },
   drcSitrep222: {
     publisher: 'drcMoh',

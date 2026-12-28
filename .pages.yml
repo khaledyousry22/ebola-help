@@ -23,6 +23,8 @@ components:
     options:
       values:
         - { name: drcSitrep, label: "DR Congo Ministry of Health: latest situation report (kept current automatically)" }
+        - { name: drcSitrep225, label: "DR Congo Ministry of Health: situation report 225 (25 Dec 2026)" }
+        - { name: drcSitrep224, label: "DR Congo Ministry of Health: situation report 224 (24 Dec 2026)" }
         - { name: drcSitrep223, label: "DR Congo Ministry of Health: situation report 223 (23 Dec 2026)" }
         - { name: drcSitrep222, label: "DR Congo Ministry of Health: situation report 222 (22 Dec 2026)" }
         - { name: drcSitrep221, label: "DR Congo Ministry of Health: situation report 221 (21 Dec 2026)" }
@@ -50,6 +52,7 @@ components:
         - { name: africaCdcNigeriaEnd, label: "Africa CDC: Nigeria declared Ebola-free (7 Dec 2026)" }
         - { name: africaCdcKenya, label: "Africa CDC: Kenya statement (3 Nov 2026)" }
         - { name: whoDon619, label: "WHO: Disease Outbreak News (DR Congo)" }
+        - { name: afroSitrep31, label: "WHO Africa: weekly situation report 31 (data to 13 Dec 2026)" }
         - { name: afroUgandaEnd, label: "WHO Africa: Uganda ends outbreak" }
         - { name: afroNigeria, label: "WHO Africa: Nigeria confirms imported case" }
         - { name: cdcSituation, label: "CDC: current situation" }
