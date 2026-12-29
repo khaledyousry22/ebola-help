@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-29T10:02:41.373Z",
+  "updatedAt": "2026-12-29T11:07:43.058Z",
   "items": [
+    {
+      "id": "d3292e4dcca87ebd",
+      "url": "http://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/",
+      "title": "Ebola detected on DR Congo island after 30 deaths reported",
+      "lang": "en",
+      "sourceId": "africanews-en",
+      "sourceName": "Africanews",
+      "official": false,
+      "publishedAt": "2026-12-29T09:37:51.000Z",
+      "firstSeenAt": "2026-12-29T11:07:43.058Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "855450018d1549c3",
       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261229-%C3%A0-la-une-ebola-toujours-plus-de-morts-en-rdc",
