@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-29T01:07:36.959Z",
+  "updatedAt": "2026-12-29T10:02:41.373Z",
   "items": [
+    {
+      "id": "855450018d1549c3",
+      "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261229-%C3%A0-la-une-ebola-toujours-plus-de-morts-en-rdc",
+      "title": "À la Une: Ebola, toujours plus de morts en RDC",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2026-12-29T09:30:54.000Z",
+      "firstSeenAt": "2026-12-29T10:02:41.373Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "c5a583d0aa8226e7",
       "url": "https://insp.cd/sitrep-n227-mve-bdbv-27-12-2026/",
