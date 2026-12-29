@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-28T16:07:39.575Z",
+  "updatedAt": "2026-12-29T01:07:36.959Z",
   "items": [
+    {
+      "id": "c5a583d0aa8226e7",
+      "url": "https://insp.cd/sitrep-n227-mve-bdbv-27-12-2026/",
+      "title": "SitRep N°227/MVE-BDBV/27/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-29T00:16:35.000Z",
+      "firstSeenAt": "2026-12-29T01:07:36.959Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "e0c343481cafa5d8",
+      "url": "https://insp.cd/sitrep-n226-mve-bdbv-26-12-2026/",
+      "title": "SitRep N°226/MVE-BDBV/26/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-29T00:12:27.000Z",
+      "firstSeenAt": "2026-12-29T01:07:36.959Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "77d56648a25f8ce8",
       "url": "https://actualite.cd/2026/12/28/ebola-en-rdc-le-decalage-entre-les-financements-annonces-et-les-besoins-sur-le-terrain",
