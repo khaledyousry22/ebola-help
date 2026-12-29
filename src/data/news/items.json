@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-29T11:07:43.058Z",
+  "updatedAt": "2026-12-29T15:07:38.371Z",
   "items": [
+    {
+      "id": "aaaa7e56e62b842e",
+      "url": "https://actualite.cd/2026/12/29/ituri-un-seul-cas-confirme-debola-encore-pris-en-charge-mongbwalu-les-analyses",
+      "title": "Ituri : un seul cas confirmé d’Ebola encore pris en charge à Mongbwalu, les analyses laboratoires maintenues et renforcées",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-29T13:28:56.000Z",
+      "firstSeenAt": "2026-12-29T15:07:38.371Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "d3292e4dcca87ebd",
       "url": "http://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/",
@@ -26,6 +41,21 @@
       "official": false,
       "publishedAt": "2026-12-29T09:30:54.000Z",
       "firstSeenAt": "2026-12-29T10:02:41.373Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "23717c5b3d5137a0",
+      "url": "https://actualite.cd/2026/12/29/ebola-en-rdc-plus-de-700-deces-communautaires-beni-la-reticence-et-le-refus-du-suivi-des",
+      "title": "Ebola en RDC : plus de 700 décès communautaires à Beni, la réticence et le refus du suivi des contacts compliquent la riposte",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-29T09:05:50.000Z",
+      "firstSeenAt": "2026-12-29T15:07:38.371Z",
       "countries": [
         "CD"
       ],
