@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-30T18:43:21.321Z",
+  "updatedAt": "2026-12-30T22:07:38.552Z",
   "items": [
+    {
+      "id": "d9ad554b00c5f23d",
+      "url": "https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026",
+      "title": "WHO Kenya EPR Bulletin, December 2026",
+      "lang": "en",
+      "sourceId": "who-afro-en",
+      "sourceName": "WHO Regional Office for Africa",
+      "official": true,
+      "publishedAt": "2026-12-30T21:48:07.000Z",
+      "firstSeenAt": "2026-12-30T22:07:38.552Z",
+      "countries": [
+        "KE"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "678b1d12be065e36",
       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160087",
