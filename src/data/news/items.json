@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:07:50.981Z",
+  "updatedAt": "2026-12-30T16:07:40.421Z",
   "items": [
     {
       "id": "e03692cc47e95345",
@@ -10388,22 +10388,6 @@
       "firstSeenAt": "2026-10-21T21:42:25.955Z",
       "countries": [
         "CD"
-      ],
-      "alsoReportedBy": []
-    },
-    {
-      "id": "e1d3cec72cb1c667",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON612",
-      "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (2026-DON612)",
-      "lang": "en",
-      "sourceId": "who-don",
-      "sourceName": "World Health Organization (WHO): Disease Outbreak News",
-      "official": true,
-      "publishedAt": "2026-07-03T15:13:57.000Z",
-      "firstSeenAt": "2026-10-21T21:42:25.955Z",
-      "countries": [
-        "CD",
-        "UG"
       ],
       "alsoReportedBy": []
     }
