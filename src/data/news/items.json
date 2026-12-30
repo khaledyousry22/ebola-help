@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-30T16:07:40.421Z",
+  "updatedAt": "2026-12-30T18:43:21.321Z",
   "items": [
+    {
+      "id": "678b1d12be065e36",
+      "url": "https://news.un.org/feed/view/fr/story/2026/12/1160087",
+      "title": "RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts",
+      "lang": "fr",
+      "sourceId": "un-news-fr",
+      "sourceName": "ONU Info",
+      "official": false,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-30T18:43:21.321Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "e03692cc47e95345",
       "url": "https://actualite.cd/2026/12/30/mambasa-trois-nouveaux-cas-debola-confirmes-katanga-larrivee-tardive-des-malades-aux",
