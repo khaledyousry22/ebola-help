@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-29T15:07:38.371Z",
+  "updatedAt": "2026-12-30T10:07:40.320Z",
   "items": [
+    {
+      "id": "b5f3ce7051ac60bd",
+      "url": "https://actualite.cd/2026/12/30/rdc-plus-de-32-millions-de-voyageurs-depistes-dans-les-postes-de-controle-ebola-du-parc",
+      "title": "RDC : plus de 3,2 millions de voyageurs dépistés dans les postes de contrôle Ebola du parc des Virunga",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-30T09:42:48.000Z",
+      "firstSeenAt": "2026-12-30T10:07:40.320Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "6b171119fa679b38",
+      "url": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
+      "title": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-30T09:10:48.000Z",
+      "firstSeenAt": "2026-12-30T10:07:40.320Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "aaaa7e56e62b842e",
       "url": "https://actualite.cd/2026/12/29/ituri-un-seul-cas-confirme-debola-encore-pris-en-charge-mongbwalu-les-analyses",
