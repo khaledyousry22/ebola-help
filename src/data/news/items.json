@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:07:38.552Z",
+  "updatedAt": "2026-12-30T23:07:48.393Z",
   "items": [
     {
       "id": "d9ad554b00c5f23d",
@@ -26,6 +26,36 @@
       "official": false,
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "firstSeenAt": "2026-12-30T18:43:21.321Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "7c3e543170cfb95b",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542342",
+      "title": "El brote de ébola supera los 14.000 casos y las 7000 muertes en la República Democrática del Congo",
+      "lang": "es",
+      "sourceId": "un-news-es",
+      "sourceName": "Noticias ONU",
+      "official": false,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-30T23:07:48.393Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "8cc02f2c67942b7f",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145945",
+      "title": "تفشي الإيبولا في الكونغو الديمقراطية يتجاوز 14 ألف إصابة و7 آلاف وفاة",
+      "lang": "ar",
+      "sourceId": "un-news-ar",
+      "sourceName": "أخبار الأمم المتحدة",
+      "official": false,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-30T23:07:48.393Z",
       "countries": [
         "CD"
       ],
