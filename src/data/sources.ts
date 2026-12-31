@@ -152,6 +152,21 @@ export const SOURCES = {
     published: '2026-10-20',
     checked: '2026-11-19',
   },
+  afroRapidResponse: {
+    publisher: 'whoAfro',
+    versions: {
+      en: {
+        title: 'How Rapid Response Teams are reinforcing Ebola response',
+        url: 'https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response',
+      },
+      fr: {
+        title: 'Les équipes d’intervention rapide renforcent la réponse à Ebola',
+        url: 'https://www.afro.who.int/fr/countries/democratic-republic-of-congo/news/les-equipes-dintervention-rapide-renforcent-la-reponse-ebola',
+      },
+    },
+    published: '2026-12-28',
+    checked: '2026-12-31',
+  },
   afroSitrep31: {
     publisher: 'whoAfro',
     versions: {
@@ -161,7 +176,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-24',
-    checked: '2026-12-28',
+    checked: '2026-12-31',
   },
   whoDon622: {
     publisher: 'who',
@@ -173,6 +188,17 @@ export const SOURCES = {
     },
     published: '2026-10-23',
     checked: '2026-11-19',
+  },
+  whoErveboGuidance: {
+    publisher: 'who',
+    versions: {
+      en: {
+        title: 'WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak: interim guidance, 29 December 2026',
+        url: 'https://iris.who.int/handle/10665/388401',
+      },
+    },
+    published: '2026-12-29',
+    checked: '2026-12-31',
   },
   whoVaccineTrials: {
     publisher: 'who',
@@ -346,7 +372,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-18',
-    checked: '2026-12-28',
+    checked: '2026-12-31',
   },
   whoDon630: {
     publisher: 'who',
@@ -373,6 +399,39 @@ export const SOURCES = {
     published: '2026-12-28',
     checked: '2026-12-29',
   },
+  drcSitrep228: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°228 (28 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n228-mve-bdbv-28-12-2026/',
+      },
+    },
+    published: '2026-12-29',
+    checked: '2026-12-31',
+  },
+  drcSitrep227: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°227 (27 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n227-mve-bdbv-27-12-2026/',
+      },
+    },
+    published: '2026-12-28',
+    checked: '2026-12-31',
+  },
+  drcSitrep226: {
+    publisher: 'drcMoh',
+    versions: {
+      fr: {
+        title: 'Rapport de situation de la 17e épidémie de la maladie à virus Ebola, SitRep N°226 (26 décembre 2026)',
+        url: 'https://insp.cd/sitrep-n226-mve-bdbv-26-12-2026/',
+      },
+    },
+    published: '2026-12-27',
+    checked: '2026-12-31',
+  },
   drcSitrep225: {
     publisher: 'drcMoh',
     versions: {
@@ -382,7 +441,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-26',
-    checked: '2026-12-28',
+    checked: '2026-12-31',
   },
   drcSitrep224: {
     publisher: 'drcMoh',
@@ -393,7 +452,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-25',
-    checked: '2026-12-28',
+    checked: '2026-12-31',
   },
   drcSitrep223: {
     publisher: 'drcMoh',
@@ -437,7 +496,7 @@ export const SOURCES = {
       },
     },
     published: '2026-12-21',
-    checked: '2026-12-24',
+    checked: '2026-12-31',
   },
   drcSitrep219: {
     publisher: 'drcMoh',

@@ -23,6 +23,9 @@ components:
     options:
       values:
         - { name: drcSitrep, label: "DR Congo Ministry of Health: latest situation report (kept current automatically)" }
+        - { name: drcSitrep228, label: "DR Congo Ministry of Health: situation report 228 (28 Dec 2026)" }
+        - { name: drcSitrep227, label: "DR Congo Ministry of Health: situation report 227 (27 Dec 2026)" }
+        - { name: drcSitrep226, label: "DR Congo Ministry of Health: situation report 226 (26 Dec 2026)" }
         - { name: drcSitrep225, label: "DR Congo Ministry of Health: situation report 225 (25 Dec 2026)" }
         - { name: drcSitrep224, label: "DR Congo Ministry of Health: situation report 224 (24 Dec 2026)" }
         - { name: drcSitrep223, label: "DR Congo Ministry of Health: situation report 223 (23 Dec 2026)" }
@@ -45,6 +48,7 @@ components:
         - { name: drcSitrep166, label: "DR Congo Ministry of Health: situation report 166 (27 Oct 2026)" }
         - { name: drcSitrep158, label: "DR Congo Ministry of Health: situation report 158" }
         - { name: whoDon622, label: "WHO: Disease Outbreak News, 23 Oct 2026 (DR Congo, Kenya, Nigeria)" }
+        - { name: whoErveboGuidance, label: "WHO: guidance on the licensed Ebola vaccine (29 Dec 2026)" }
         - { name: whoVaccineTrials, label: "WHO: new candidate vaccines join trial (4 Nov 2026)" }
         - { name: africaCdcQatar, label: "Africa CDC: Qatar lifts travel restrictions on Uganda (26 Nov 2026)" }
         - { name: africaCdcKenyaEnd, label: "Africa CDC: Kenya ends its outbreak (23 Dec 2026)" }
@@ -52,6 +56,7 @@ components:
         - { name: africaCdcNigeriaEnd, label: "Africa CDC: Nigeria declared Ebola-free (7 Dec 2026)" }
         - { name: africaCdcKenya, label: "Africa CDC: Kenya statement (3 Nov 2026)" }
         - { name: whoDon619, label: "WHO: Disease Outbreak News (DR Congo)" }
+        - { name: afroRapidResponse, label: "WHO Africa: rapid response teams (28 Dec 2026)" }
         - { name: afroSitrep31, label: "WHO Africa: weekly situation report 31 (data to 13 Dec 2026)" }
         - { name: afroUgandaEnd, label: "WHO Africa: Uganda ends outbreak" }
         - { name: afroNigeria, label: "WHO Africa: Nigeria confirms imported case" }
