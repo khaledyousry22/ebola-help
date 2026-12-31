@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-31T10:07:38.972Z",
+  "updatedAt": "2026-12-31T20:08:01.192Z",
   "items": [
+    {
+      "id": "bded578311fe3435",
+      "url": "https://insp.cd/sitrep-n230-mve-bdbv-30-12-2026/",
+      "title": "SitRep N°230/MVE-BDBV/30/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-31T19:30:01.000Z",
+      "firstSeenAt": "2026-12-31T20:08:01.192Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "36fe136ebc900f6a",
+      "url": "https://insp.cd/sitrep-n229-mve-bdbv-29-12-2026/",
+      "title": "SitRep N°229/MVE-BDBV/29/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2026-12-31T19:26:26.000Z",
+      "firstSeenAt": "2026-12-31T20:08:01.192Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "cb0b1c5b427529a8",
       "url": "https://actualite.cd/2026/12/31/ebola-si-sa-mort-pouvait-servir-par-steward-muhindo-kalyamughuma-activiste-de-la-lucha",
