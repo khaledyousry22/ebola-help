@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-31T04:07:37.009Z",
+  "updatedAt": "2026-12-31T08:07:35.066Z",
   "items": [
+    {
+      "id": "daf84c6b7c7f302c",
+      "url": "https://actualite.cd/2026/12/31/butembo-une-militante-de-la-lucha-decedee-debola",
+      "title": "Butembo : une militante de la Lucha décédée d’Ebola",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-31T07:18:08.000Z",
+      "firstSeenAt": "2026-12-31T08:07:35.066Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "a6ec3ea4f927dd8d",
+      "url": "https://actualite.cd/2026/12/31/agression-rwandaise-ebola-pauvrete-et-inondations-comment-accepter-que-le-congo-soit",
+      "title": "Agression rwandaise, Ebola, pauvreté et inondations: « Comment accepter que le Congo soit devenu une terre de souffrance et de désespoir ?», s’interroge Fayulu",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-31T07:09:45.000Z",
+      "firstSeenAt": "2026-12-31T08:07:35.066Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "d9ad554b00c5f23d",
       "url": "https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026",
