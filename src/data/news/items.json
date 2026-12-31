@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-31T08:07:35.066Z",
+  "updatedAt": "2026-12-31T10:07:38.972Z",
   "items": [
+    {
+      "id": "cb0b1c5b427529a8",
+      "url": "https://actualite.cd/2026/12/31/ebola-si-sa-mort-pouvait-servir-par-steward-muhindo-kalyamughuma-activiste-de-la-lucha",
+      "title": "Ebola: Si sa mort pouvait servir (par Steward Muhindo Kalyamughuma, activiste de la LUCHA)",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2026-12-31T09:19:05.000Z",
+      "firstSeenAt": "2026-12-31T10:07:38.972Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "daf84c6b7c7f302c",
       "url": "https://actualite.cd/2026/12/31/butembo-une-militante-de-la-lucha-decedee-debola",
