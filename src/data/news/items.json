@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T20:08:01.192Z",
+  "updatedAt": "2026-12-31T22:07:53.567Z",
   "items": [
+    {
+      "id": "4f98f2ae03fb22c1",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+      "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2026-12-31T21:46:37.000Z",
+      "firstSeenAt": "2026-12-31T22:07:53.567Z",
+      "countries": [
+        "CD",
+        "CM"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "bded578311fe3435",
       "url": "https://insp.cd/sitrep-n230-mve-bdbv-30-12-2026/",
