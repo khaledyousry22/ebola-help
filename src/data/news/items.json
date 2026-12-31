@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:07:37.452Z",
+  "updatedAt": "2026-12-31T04:07:37.009Z",
   "items": [
     {
       "id": "d9ad554b00c5f23d",
@@ -71,6 +71,21 @@
       "official": false,
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "firstSeenAt": "2026-12-30T23:07:48.393Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "fba1a4765b2a184a",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143427",
+      "title": "刚果（金）埃博拉疫情确诊病例超1.4万例，死亡人数超7000人",
+      "lang": "zh",
+      "sourceId": "un-news-zh",
+      "sourceName": "联合国新闻",
+      "official": false,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-31T04:07:37.009Z",
       "countries": [
         "CD"
       ],
