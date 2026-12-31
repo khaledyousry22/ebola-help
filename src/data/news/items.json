@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:07:48.393Z",
+  "updatedAt": "2026-12-31T02:07:37.452Z",
   "items": [
     {
       "id": "d9ad554b00c5f23d",
@@ -13,6 +13,21 @@
       "firstSeenAt": "2026-12-30T22:07:38.552Z",
       "countries": [
         "KE"
+      ],
+      "alsoReportedBy": []
+    },
+    {
+      "id": "48b27590804b6f8a",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "lang": "en",
+      "sourceId": "un-news-en",
+      "sourceName": "UN News",
+      "official": false,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-31T02:07:37.452Z",
+      "countries": [
+        "CD"
       ],
       "alsoReportedBy": []
     },
