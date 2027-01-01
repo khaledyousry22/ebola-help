@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-31T22:07:53.567Z",
+  "updatedAt": "2027-01-01T06:07:31.308Z",
   "items": [
+    {
+      "id": "3b62bc253ca369e7",
+      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270101-rdc-ebola-continue-de-se-propager-vers-de-nouvelles-zones-o%C3%B9-les-structures-sanitaires-sont-peu-pr%C3%A9par%C3%A9es",
+      "title": "RDC: «Ebola continue de se propager vers de nouvelles zones où les structures sanitaires sont peu préparées»",
+      "lang": "fr",
+      "sourceId": "rfi-fr-ebola",
+      "sourceName": "RFI",
+      "official": false,
+      "publishedAt": "2027-01-01T06:01:06.000Z",
+      "firstSeenAt": "2027-01-01T06:07:31.308Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "4f98f2ae03fb22c1",
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
