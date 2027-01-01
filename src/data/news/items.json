@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2027-01-01T06:07:31.308Z",
+  "updatedAt": "2027-01-01T12:07:35.901Z",
   "items": [
+    {
+      "id": "5f468804156bd802",
+      "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+      "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+      "lang": "fr",
+      "sourceId": "france24-fr-afrique",
+      "sourceName": "France 24",
+      "official": false,
+      "publishedAt": "2027-01-01T11:18:55.000Z",
+      "firstSeenAt": "2027-01-01T12:07:35.901Z",
+      "countries": [
+        "CD",
+        "ET",
+        "SD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "3b62bc253ca369e7",
       "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270101-rdc-ebola-continue-de-se-propager-vers-de-nouvelles-zones-o%C3%B9-les-structures-sanitaires-sont-peu-pr%C3%A9par%C3%A9es",
