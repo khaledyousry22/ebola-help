@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2027-01-02T08:07:32.977Z",
+  "updatedAt": "2027-01-02T10:07:31.515Z",
   "items": [
+    {
+      "id": "8c056f0c3fb1aa25",
+      "url": "https://insp.cd/sitrep-n231-mve-bdbv-31-12-2026/",
+      "title": "SitRep N°231/MVE-BDBV/31/12/2026",
+      "lang": "fr",
+      "sourceId": "drc-insp",
+      "sourceName": "Institut National de Santé Publique (RDC)",
+      "official": true,
+      "publishedAt": "2027-01-02T09:48:47.000Z",
+      "firstSeenAt": "2027-01-02T10:07:31.515Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "f44d0a9910d045b2",
       "url": "https://actualite.cd/2027/01/02/rdc-face-ebola-le-dg-de-loms-appelle-prolonger-la-pause-humanitaire-et-letendre-la",
