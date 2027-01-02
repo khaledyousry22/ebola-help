@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2027-01-01T18:07:31.814Z",
+  "updatedAt": "2027-01-02T08:07:32.977Z",
   "items": [
+    {
+      "id": "f44d0a9910d045b2",
+      "url": "https://actualite.cd/2027/01/02/rdc-face-ebola-le-dg-de-loms-appelle-prolonger-la-pause-humanitaire-et-letendre-la",
+      "title": "RDC: Face à Ebola, le DG de l'OMS appelle à prolonger la pause humanitaire et à l'étendre à la province de l'Ituri",
+      "lang": "fr",
+      "sourceId": "actualite-cd",
+      "sourceName": "Actualite.cd",
+      "official": false,
+      "publishedAt": "2027-01-02T07:19:22.000Z",
+      "firstSeenAt": "2027-01-02T08:07:32.977Z",
+      "countries": [
+        "CD"
+      ],
+      "alsoReportedBy": []
+    },
     {
       "id": "788cef4793f47076",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
